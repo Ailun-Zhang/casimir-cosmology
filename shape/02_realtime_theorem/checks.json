@@ -4,7 +4,7 @@
   {
    "id": "C137",
    "what": "C137 shape gate",
-   "paper": "PRD App. E 2",
+   "paper": "PRD App. C 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:r1/state_selection/run01/C137_results.json"
@@ -45,7 +45,7 @@
   {
    "id": "C137b",
    "what": "C137b best case",
-   "paper": "PRD App. E 2",
+   "paper": "PRD App. C 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:r1/state_selection/run02/C137b_results.json"
@@ -86,7 +86,7 @@
   {
    "id": "C137c",
    "what": "G(t_x) table",
-   "paper": "PRD Eq. eq:s-Gtx; App. E 2; report Table 24",
+   "paper": "PRD Eq. eq:s-Gtx; App. C 2; report Table 24",
    "mode": "tree",
    "computed": {
     "file": "WORK:r1/state_selection/run03/C137c_results.json"
@@ -142,7 +142,7 @@
   {
    "id": "natural_over_floor",
    "what": "natural state / floor = 1.000485",
-   "paper": "PRD Sec. VII D (FLOOR-10)",
+   "paper": "PRD Sec. IV D (FLOOR-10)",
    "computed": {
     "file": "WORK:r1/state_selection/run03/C137c_results.json",
     "key": "rows/0/adiabatic_over_floor"
@@ -157,7 +157,7 @@
   {
    "id": "C153_linear",
    "what": "D125 linear layer",
-   "paper": "PRD Sec. VII C\u2013D; App. E 2",
+   "paper": "PRD Sec. IV C-D; App. C 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/linear/C153_linear.json"
@@ -198,7 +198,7 @@
   {
    "id": "K_19p32",
    "what": "K(19.3237) = 24.5630",
-   "paper": "PRD App. E 2 (FLOOR-02)",
+   "paper": "PRD App. C 2 (FLOOR-02)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/linear/C153_linear.json",
     "key": [
@@ -221,7 +221,7 @@
   {
    "id": "Ginf",
    "what": "G(inf) = 2 calG = 1348.5",
-   "paper": "PRD Sec. VII D (TX-07)",
+   "paper": "PRD Sec. IV D (TX-07)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/linear/C153_linear.json",
     "key": [
@@ -244,7 +244,7 @@
   {
    "id": "C153_nl_summary",
    "what": "run01 analysis (S2 grid, t_*, families)",
-   "paper": "PRD Sec. VII D; report Table 25 (Sec. 15)",
+   "paper": "PRD Sec. IV D; report Table 25 (Sec. 15)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/C153_nl_summary.json"
@@ -300,7 +300,7 @@
   {
    "id": "C153_run02",
    "what": "run02 analysis (N = 2048)",
-   "paper": "PRD Sec. VII D, F; report Sec. 15",
+   "paper": "PRD Sec. IV D, E; report Sec. 15",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json"
@@ -341,7 +341,7 @@
   {
    "id": "tstar99",
    "what": "t_*(99%) = 0.237/h",
-   "paper": "PRD Sec. VII D (TX-19)",
+   "paper": "PRD Sec. IV D (TX-19)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "lo_t/t_star_linear_interp/0.99/central"
@@ -356,7 +356,7 @@
   {
    "id": "tstar90_logit",
    "what": "t_*(90%) logistic = 0.352/h (0.355 from the run02/run01 node interpolation, D125 table A3)",
-   "paper": "PRD Sec. VII D (TX-20)",
+   "paper": "PRD Sec. IV D (TX-20)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "lo_t/t_star_logistic/t_star/0.9"
@@ -371,7 +371,7 @@
   {
    "id": "tstar99_next",
    "what": "next-order t_*(99%) = 0.265/h",
-   "paper": "PRD Sec. VII D (TX-22)",
+   "paper": "PRD Sec. IV D (TX-22)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "nx_t/t_star_linear_interp/0.99/central"

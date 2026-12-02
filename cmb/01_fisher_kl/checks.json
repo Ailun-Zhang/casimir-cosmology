@@ -4,7 +4,7 @@
   {
    "id": "C59_units",
    "what": "harmonics / half lattice unit checks",
-   "paper": "PRD App. F",
+   "paper": "report Sec. 17.3",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/obs_fisher/validate/C59_validate_units.json"
@@ -64,7 +64,7 @@
   {
    "id": "C59_parity",
    "what": "parity-block structure",
-   "paper": "PRD App. F",
+   "paper": "report Sec. 17.3",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/obs_fisher/validate/C59_validate_parity.json"
@@ -124,7 +124,7 @@
   {
    "id": "KL_TE_fresh",
    "what": "exact KL D(T+E), fresh free fossil vs fresh cube, L0 = 1.07 d_LSS, l <= 30",
-   "paper": "PRD Sec. VIII B (v11 window inputs)",
+   "paper": "PRD Sec. VI B (v11 window inputs)",
    "computed": {
     "file": "WORK:checks/kl_quick.json",
     "key": "D_TE_fresh_fresh"
@@ -142,7 +142,7 @@
   {
    "id": "KL_T_fresh",
    "what": "exact KL D(T only), same pair",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "computed": {
     "file": "WORK:checks/kl_quick.json",
     "key": "D_T_fresh_fresh"
@@ -160,7 +160,7 @@
   {
    "id": "C75_summary",
    "what": "v11 window summary",
-   "paper": "PRD Sec. VIII B (v11 values, superseded by cmb/02)",
+   "paper": "PRD Sec. VI B (v11 values, superseded by cmb/02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C75/C75_summary.json"
@@ -222,7 +222,7 @@
   {
    "id": "C59_fisher",
    "what": "shape Fisher / KL tables",
-   "paper": "PRD Sec. VIII B (CMB-23)",
+   "paper": "report Sec. 17.3 (CMB-23)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/obs_fisher/C59_shape_fisher.json"
@@ -285,7 +285,7 @@
   {
    "id": "C75_results",
    "what": "v11 readability window",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C75/C75_results.json"

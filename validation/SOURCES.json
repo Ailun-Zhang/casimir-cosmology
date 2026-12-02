@@ -2501,6 +2501,391 @@
    "sha256": "950155d025d8ee4010fccd49105cba9339b74472bc9d263d3a473d2e2fd078de",
    "bytes": 7259,
    "mtime_utc": "2026-10-22T06:24:07Z"
+  },
+  "size_independent/code/calc_baseline_and_2dwdw.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_baseline_and_2dwdw.py",
+   "sha256": "bd7fad71b093e83eec6f9d5d9afda67a3fad2979b064e79fe9f6e995d9205ddd",
+   "bytes": 8112,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_cigar_cap.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_cigar_cap.py",
+   "sha256": "1d2c1ad7d1b67b002dd5ed678227511f682bbab2ba782c1669f60ab25c332ead",
+   "bytes": 8140,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_final_checks.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_final_checks.py",
+   "sha256": "8751c03f676d5ee95eff143874d024cfe046f02bf23052be983356188f4d840b",
+   "bytes": 16909,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_higgs_shift_check.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_higgs_shift_check.py",
+   "sha256": "3674d47b2401af34eaf9f13f0c8b3175ec434d1e70a0871c8374787ee34ff613",
+   "bytes": 6294,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_route3_jordan_rg.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_route3_jordan_rg.py",
+   "sha256": "6d53a4e69a8304b7b8ad958c4d38350f42ce6da933fbfc97ade28c7828c7e2d1",
+   "bytes": 20238,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_route4_hilltop.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_route4_hilltop.py",
+   "sha256": "4a31bb0de6d16f887126b97b19169672cff0b1cb1588b2a6b5f0642085e3234a",
+   "bytes": 16944,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/code/calc_route5_highr_and_bounds.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/gemini/calc_route5_highr_and_bounds.py",
+   "sha256": "909935314a4b99fe591af9a54709f57866f5070dda31f2cb847e9d604d01c7bd",
+   "bytes": 10319,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "size_independent/results/RESULT.md": {
+   "source": "04_calculations/results/20261201_restructure/SIZE_problem/gemini/RESULT_neon.md",
+   "sha256": "79636ff91212c6afa022dfdcb7673c8ff6aca27b7d61db2c967eb14e4976a4ab",
+   "bytes": 51994,
+   "mtime_utc": "2026-12-01T23:47:07Z",
+   "hash_in_blind_record": "not recorded (second route, not blind)"
+  },
+  "E3_crosscheck/code/e3_common.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_common.py",
+   "sha256": "188a1b5cb29611d5728ea3a81dc2a75f3667cc4ff2e3027dd2502bd2c68d8d23",
+   "bytes": 1424,
+   "mtime_utc": "2026-12-01T22:35:48Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line and path substitutions; copy_sha256 7eeb1ee5f7dfe4e487688a2f0de745273355e8a9af3e3f481eeae06576ef57a1 (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/e3_escape.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_escape.py",
+   "sha256": "ca68d269d3054dcb4987638c5a47f3e13bc8f90f7a0afdd35503df7700c779d8",
+   "bytes": 12489,
+   "mtime_utc": "2026-12-01T23:51:28Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line; copy_sha256 dd5e7a9ad96053aa75280f183085fe2ea7c5ea7d61b970e37f7086f7ddca476a (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/e3_modes.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_modes.py",
+   "sha256": "254e8dc62c26a91d0942ca0a1ae4e3966a6b3c3daf84b9426bbdfa4fd50d77b5",
+   "bytes": 8774,
+   "mtime_utc": "2026-12-01T23:22:04Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line; copy_sha256 417226c0da2f2fb64c2ddfd229f8ca2aa2186a918ff3261f69c92a1d980537b4 (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/e3_post.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_post.py",
+   "sha256": "a6b7f66ee2f692546b6178d149da56e88e3548ba0ba3907de7cdc12268e15b64",
+   "bytes": 3111,
+   "mtime_utc": "2026-12-01T22:55:04Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line; copy_sha256 b1098101b6f3b6aed35041196bc33b618cc4e06060e3c429a23f3de49f62c60f (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/e3_rerun.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_rerun.py",
+   "sha256": "38463ec57eb02e0a584185aef66bdbe7e7c3fb052aee634a8ea58219bafa98ce",
+   "bytes": 2602,
+   "mtime_utc": "2026-12-01T22:35:58Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line; copy_sha256 f6c9688f88988a9e65b6fb3626c217a082bcbf552d3b4f85c01cc9c96bf42e5e (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/e3_variance.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_variance.py",
+   "sha256": "a1012e8aed9a2efa7887590fb9b629cd3185a11bcaa587d57ff368e0d34d1106",
+   "bytes": 3578,
+   "mtime_utc": "2026-12-01T23:22:04Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line; copy_sha256 698d9c132041000a1c3aed91cefcbf7fc7f884f72c37f39f559be395888dfc6b (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/code/run_all.sh": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/run_all.sh",
+   "sha256": "571e188a1277f5de5a587ef842607b5e04a059c8f4f5b5da7c9e8b5d610a5e19",
+   "bytes": 683,
+   "mtime_utc": "2026-12-01T23:22:04Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)",
+   "package_copy": "PROVENANCE line and path substitutions; copy_sha256 cca588787783edd7439ac3c46f0a108de70447a42c1e4365c6e04d56876ffd7b (PACKAGE_PATCHES.json)"
+  },
+  "E3_crosscheck/results/README.md": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/README.md",
+   "sha256": "693e4818f3a9dec49be1613d4f0ae768dfc0f66b8547d13a8893574b1980e5dd",
+   "bytes": 10037,
+   "mtime_utc": "2026-12-02T01:23:37Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/post_log.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/post_log.txt",
+   "sha256": "7ea473db3064679ad7a7717d9e34de44348c005a3b16f89f833bc1573a215599",
+   "bytes": 2338,
+   "mtime_utc": "2026-12-02T01:22:49Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/rerun_log.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/rerun_log.txt",
+   "sha256": "1b35c24e5a7c613b2fc881577d7b89af5b8439607857ae7f6d7b28e90fe9e952",
+   "bytes": 1126,
+   "mtime_utc": "2026-12-01T22:36:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/rerun_summary.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/rerun_summary.json",
+   "sha256": "dcb8f080a54f69d6b479a35039954313e4be5aee34d9c45e7267725e00140f4b",
+   "bytes": 1279,
+   "mtime_utc": "2026-12-01T22:36:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/results.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/results.json",
+   "sha256": "a173870890543297aef95dd537ac7a7d12229b12120d49190c409e04a432a245",
+   "bytes": 8039,
+   "mtime_utc": "2026-12-02T01:23:17Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/variance.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/variance.json",
+   "sha256": "befc73dda6ea319ae07cc11aac05c173946a4a0827f6f8260bb7e02e4f020db4",
+   "bytes": 30190,
+   "mtime_utc": "2026-12-02T01:07:48Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/variance_log.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/variance_log.txt",
+   "sha256": "7f1ddfd7fc3d0b70a2c06d273c617cca5d56b42082a3d6c58b4c0c9cc010fbf4",
+   "bytes": 2394,
+   "mtime_utc": "2026-12-02T01:07:48Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0400_L.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0400_L.json",
+   "sha256": "b7cf509dc1f689a5a042ca7ee79b88bb29d248fefc9e665b955e80733391a5b0",
+   "bytes": 5589,
+   "mtime_utc": "2026-12-02T00:37:38Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0400_phi.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0400_phi.json",
+   "sha256": "fb0ec36b348845137e2e363c4ea694baf37b40dbba7735afefdf558dfb1e8a6b",
+   "bytes": 5608,
+   "mtime_utc": "2026-12-02T00:44:05Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0740_L.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0740_L.json",
+   "sha256": "172ef7aaf482463f7d8448666eb8bfa903ce2a57bfb0898f7bbc6cd694e64dd4",
+   "bytes": 5573,
+   "mtime_utc": "2026-12-02T01:20:50Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0740_phi.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0740_phi.json",
+   "sha256": "a04b8eb7632c81cc4796dc0797789b041e32475069d5336ac9806d74c231d7bb",
+   "bytes": 5573,
+   "mtime_utc": "2026-12-02T01:22:49Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0800_L.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0800_L.json",
+   "sha256": "f25fc06187885270d50f8d39e3448475862426bad1e275939746d45391e773f3",
+   "bytes": 5570,
+   "mtime_utc": "2026-12-02T00:08:25Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.0800_phi.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.0800_phi.json",
+   "sha256": "31015fcb9908f88b82c8315ff27b539021a345c20d34720eb1701dacf216ac13",
+   "bytes": 5579,
+   "mtime_utc": "2026-12-02T00:11:06Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.1200_L.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.1200_L.json",
+   "sha256": "e846284c50fb5d7f26eea7f02a86277917c8f3e3c5f11cbd52bd7d0f19d15f3a",
+   "bytes": 5569,
+   "mtime_utc": "2026-12-02T00:54:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.1200_phi.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.1200_phi.json",
+   "sha256": "fcd6199f69b8142bbb240034a432a7266db5a2e559a1ac5d11e7f42f17ec6ae4",
+   "bytes": 5575,
+   "mtime_utc": "2026-12-02T00:57:07Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.1667_L.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.1667_L.json",
+   "sha256": "6097d0e71e4fe2524ae2789e8bb1d85ff6fba0cac8546bae05f5bde4052b9212",
+   "bytes": 5571,
+   "mtime_utc": "2026-12-02T01:05:25Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/escape/escape_xi0.1667_phi.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/escape/escape_xi0.1667_phi.json",
+   "sha256": "1e9c0be07812d23f5c550a38cbca1d5e1a25bf80ad1fc35394a67c10e9b399c0",
+   "bytes": 5553,
+   "mtime_utc": "2026-12-02T01:06:44Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.04_L.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.04_L.txt",
+   "sha256": "da1450d9d4cb7cba0be7b4550157de7f2e1f2e891cf286f621a63dfab1d552d0",
+   "bytes": 5709,
+   "mtime_utc": "2026-12-02T00:37:38Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.04_phi.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.04_phi.txt",
+   "sha256": "bfb963ad58a161e9e0ef06fccaa2dc5d746855fe9f14b0eb53380ee6e90441b5",
+   "bytes": 7375,
+   "mtime_utc": "2026-12-02T00:44:05Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.074_L.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.074_L.txt",
+   "sha256": "7719d5b449902a7d98c75f6ac37249af8e9a73614d1519ab5081762bb7ed7513",
+   "bytes": 5623,
+   "mtime_utc": "2026-12-02T01:20:50Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.074_phi.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.074_phi.txt",
+   "sha256": "265f1266b2733745429daf58064e1b454aa20ae78aba3a68a50a3a0f5fc7c86a",
+   "bytes": 7228,
+   "mtime_utc": "2026-12-02T01:22:49Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.08_L.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.08_L.txt",
+   "sha256": "4c93835aa6adce91509774f767693d4ff415ca587cfbda2bbc9faf2a10563774",
+   "bytes": 5601,
+   "mtime_utc": "2026-12-02T00:08:25Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.08_phi.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.08_phi.txt",
+   "sha256": "bafd4336ff9213265c7221a21bc937b92dec3bd6bc2ec3187464b57b5be0f4e2",
+   "bytes": 7197,
+   "mtime_utc": "2026-12-02T00:11:06Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.12_L.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.12_L.txt",
+   "sha256": "d2af82c28d8edd99e4b9a2c19be6a7bf5dae4e4822a54d92cdeb78d0ed063447",
+   "bytes": 5517,
+   "mtime_utc": "2026-12-02T00:54:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.12_phi.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.12_phi.txt",
+   "sha256": "f08efa091883a7245f2f3e149ce135cfb15e39fcfc27a6119e2dd1cc93111321",
+   "bytes": 7166,
+   "mtime_utc": "2026-12-02T00:57:07Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.166_L.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.166_L.txt",
+   "sha256": "2909ebcb926b456d8e7033eec086799bd0dc454c2efde306c44cb99652da027d",
+   "bytes": 5478,
+   "mtime_utc": "2026-12-02T01:05:25Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/esc_0.166_phi.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/esc_0.166_phi.txt",
+   "sha256": "f186a289858e322ce13d0aed8851091cc285fd660dfc81f0a51c5cc9e9daae01",
+   "bytes": 7052,
+   "mtime_utc": "2026-12-02T01:06:44Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/logs/run_all.txt": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/logs/run_all.txt",
+   "sha256": "5c91bc5fb3c4c9ab3cc8ceee39df4d1ff7bb892e5eb34ed8f809873d8f1dd969",
+   "bytes": 8,
+   "mtime_utc": "2026-12-02T01:07:48Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/part2/p2_e3_mt172.60_xi0.0400.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/part2/p2_e3_mt172.60_xi0.0400.json",
+   "sha256": "3e46f81a84d5c51cfc131a717e7ba5f5ce4e5f42544b9722d13ee6d04bd05966",
+   "bytes": 2313,
+   "mtime_utc": "2026-12-01T22:36:18Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/part2/p2_e3_mt172.60_xi0.0740.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/part2/p2_e3_mt172.60_xi0.0740.json",
+   "sha256": "1d34d70a8e80e9afd7c62129c836a026704d062c5601bf9475a85e43cf106e30",
+   "bytes": 2312,
+   "mtime_utc": "2026-12-01T22:36:17Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/part2/p2_e3_mt172.60_xi0.0800.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/part2/p2_e3_mt172.60_xi0.0800.json",
+   "sha256": "59113dcb3a6d006050dc4e7923684f04b870174d61bcaa8fd6320e83b55d937b",
+   "bytes": 2318,
+   "mtime_utc": "2026-12-01T22:36:32Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/part2/p2_e3_mt172.60_xi0.1200.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/part2/p2_e3_mt172.60_xi0.1200.json",
+   "sha256": "2fd58b27d3bbe72d084ba0232da3a90544805530ebaf0206fe5601d984c29e15",
+   "bytes": 2319,
+   "mtime_utc": "2026-12-01T22:36:32Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/part2/p2_e3_mt172.60_xi0.1667.json": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/part2/p2_e3_mt172.60_xi0.1667.json",
+   "sha256": "a1db08dbb91ab5d3fca9926ce2bb3975717ea349709f51061df149d3dd9e56b2",
+   "bytes": 2342,
+   "mtime_utc": "2026-12-01T22:36:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/samples/wigner_mt172.60_xi0.0400.npz": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/samples/wigner_mt172.60_xi0.0400.npz",
+   "sha256": "1a6a153c04b9a99388d50a12f81af4b7bd2aba609a35923def39e6534e8e285f",
+   "bytes": 500634,
+   "mtime_utc": "2026-12-01T22:36:18Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/samples/wigner_mt172.60_xi0.0740.npz": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/samples/wigner_mt172.60_xi0.0740.npz",
+   "sha256": "ccc874236fc6521153202a84a5f6b1fd8952c13d82f9f5c09f315dc71c819f51",
+   "bytes": 502887,
+   "mtime_utc": "2026-12-01T22:36:17Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/samples/wigner_mt172.60_xi0.0800.npz": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/samples/wigner_mt172.60_xi0.0800.npz",
+   "sha256": "5fd95fc32bb66d5e13cd2a425143ccad26d09f41e55bdc1553d839debe04fa58",
+   "bytes": 503429,
+   "mtime_utc": "2026-12-01T22:36:32Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/samples/wigner_mt172.60_xi0.1200.npz": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/samples/wigner_mt172.60_xi0.1200.npz",
+   "sha256": "e8b34771bfbb16c02abb183f565308754e3c91acf7d01f70f39f0c77d2646f37",
+   "bytes": 503492,
+   "mtime_utc": "2026-12-01T22:36:32Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "E3_crosscheck/results/samples/wigner_mt172.60_xi0.1667.npz": {
+   "source": "04_calculations/results/20261201_restructure/E3_joint_modes/samples/wigner_mt172.60_xi0.1667.npz",
+   "sha256": "9d5cc854b1895652be75ae9593e590d7d5a41e1c7776056bbd25f62cd4f39f3b",
+   "bytes": 503903,
+   "mtime_utc": "2026-12-01T22:36:42Z",
+   "hash_in_blind_record": "not recorded (second calculation, not blind)"
+  },
+  "supplement_interface/expected/numbers_c170.tex": {
+   "source": "06_paper_draft/versions/v13/PRL/numbers_c170.tex",
+   "sha256": "a7b74ad198c2ece308282611487c810ff98d1769fcbcf0c9c2785a2d11609bb8",
+   "bytes": 6064,
+   "mtime_utc": "2026-12-01T21:57:02Z",
+   "hash_in_blind_record": "not applicable (reference output of the Letter's TeX source for the supplement interface check)"
   }
  }
 }

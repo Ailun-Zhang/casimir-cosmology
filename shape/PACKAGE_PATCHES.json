@@ -654,6 +654,364 @@
      "new": "OUT = WP.wdir('r5/C64_plateau_ns_r')"
     }
    ]
+  },
+  "07_entropy_bound/e0_entropy_bound.py": {
+   "source": "04_calculations/code/20261201_restructure/E0_entropy_bound/e0_entropy_bound.py",
+   "source_sha256": "12fb220aab0b34ce4233ecb5785a65079bf4ad71d569bbfc5b5eb13cfdae8ab7",
+   "copy_sha256": "d6e749838902c86fbf094bc76fe8b14e90da7b7d880a197239f0ed0db28cf735",
+   "substitutions": [
+    {
+     "line": 120,
+     "old": "    res = pathlib.Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E0_entropy_bound'\n",
+     "new": "    import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\n    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))\n    import _shape_paths as WP\n    res = WP.wdir('v13/E0_entropy_bound')\n"
+    }
+   ]
+  },
+  "08_survival_bound/e2lib.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/e2lib.py",
+   "source_sha256": "ee1adec8dfa7ac9d7e70e6d9184a8f21202356c28df5e8ac0f574a85eea66909",
+   "copy_sha256": "e192ca9f89d4a54c5d0def9ad2bfb882af1aa15a182a3d77a646d8c933136c8b",
+   "substitutions": [
+    {
+     "line": 15,
+     "old": "ROOT = Path(\"<RESEARCH_ROOT>\")\n",
+     "new": "ROOT = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 16,
+     "old": "RES = ROOT / \"04_calculations/results/20261201_restructure/E2_survival_bound\"\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nRES = WP.wdir(\"v13/E2_survival_bound\")\n"
+    },
+    {
+     "line": 21,
+     "old": "os.environ[\"DNEC_SHAPE_WORK\"] = str(RES / \"_worktree\")\n",
+     "new": "pass  # package: DNEC_SHAPE_WORK is the work tree set by run.py\n"
+    },
+    {
+     "line": 22,
+     "old": "os.environ[\"DNEC_OUT\"] = str(RES / \"_worktree_out\")\n",
+     "new": "pass  # package: DNEC_OUT is left as set by the caller\n"
+    },
+    {
+     "line": 23,
+     "old": "LIB = ROOT / \"08_release/casimir-cosmology/shape/shapelib\"\n",
+     "new": "LIB = Path(__file__).resolve().parents[1] / \"shapelib\"  # package: shape/shapelib of this package\n"
+    }
+   ]
+  },
+  "08_survival_bound/a_fatemap.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/a_fatemap.py",
+   "source_sha256": "154a4894ae58ccd80c8e0b84e32e7e815c3ae40b849d4cdbd1a2d118f2e7737f",
+   "copy_sha256": "bf193a594f777c9d876d1aa38e7c49d0c187ed20c3642380b239894c982cf498",
+   "substitutions": []
+  },
+  "08_survival_bound/b_lowG.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/b_lowG.py",
+   "source_sha256": "529eae0a17c1ade155d09e8f59494141ce54e369ddb8b7b86791e7bbdedaec2d",
+   "copy_sha256": "635de8e727b5f962f832029b77809298dab15f3730d53e730d0b4e8418cb6955",
+   "substitutions": []
+  },
+  "08_survival_bound/t0_check.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/t0_check.py",
+   "source_sha256": "fb11b9360aacc171ed40b085b2394b1e2262d546572930aea588da9a1eddfaec",
+   "copy_sha256": "1d8b47f3a55b9ce8e058b6530c0fd3a05e35eb15b81514f29828a086de3e411f",
+   "substitutions": []
+  },
+  "08_survival_bound/b_eigen.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/b_eigen.py",
+   "source_sha256": "c8bebaea23c5a69af15b1918729d6a15bba84802883f9c229bed7d78d263a12e",
+   "copy_sha256": "4ae205c9099b69725492717d1e4a9e935c47e86cab58788566eee93b10ca1e86",
+   "substitutions": [
+    {
+     "line": 28,
+     "old": "RES = __import__(\"pathlib\").Path(\"<RESEARCH_ROOT>/04_calculations/results/20261201_restructure/E2_survival_bound\")\n",
+     "new": "from e2lib import RES  # noqa: E402  (package: work tree of this step, see e2lib.py)\n"
+    }
+   ]
+  },
+  "08_survival_bound/cd_analysis.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/cd_analysis.py",
+   "source_sha256": "b8d5f6ab4ed2e375057fa1f8f4d7b2eeecc795e4f6479814c84da003dbb0e25c",
+   "copy_sha256": "0120086a75da5fdcfc8c3aabb22809ba3f8a828350f80467142645cbe5060c08",
+   "substitutions": [
+    {
+     "line": 18,
+     "old": "ZIP = E.ROOT / \"08_release/casimir-cosmology/shape/02_realtime_theorem/expected/r3/shape_hardening/run02/draws.zip\"\n",
+     "new": "ZIP = os.path.join(os.path.dirname(HERE), \"02_realtime_theorem\", \"expected\", \"r3\", \"shape_hardening\", \"run02\",\n                   \"draws.zip\")  # package: archived draws of shape/02\n"
+    }
+   ]
+  },
+  "08_survival_bound/d_run01_check.py": {
+   "source": "04_calculations/code/20261201_restructure/E2_survival_bound/d_run01_check.py",
+   "source_sha256": "2fa897b66aa8250af0aa79e48887c897645ad4bf7b307ae0dfc92ad25b25069d",
+   "copy_sha256": "3ffd7a4cd67bd57fa545575db41ac220b258472b99a977ac22664ed83fc82655",
+   "substitutions": [
+    {
+     "line": 11,
+     "old": "ZIP = E.ROOT / \"08_release/casimir-cosmology/shape/02_realtime_theorem/expected/r3/shape_hardening/run01/draws.zip\"\n",
+     "new": "ZIP = os.path.join(os.path.dirname(HERE), \"02_realtime_theorem\", \"expected\", \"r3\", \"shape_hardening\", \"run01\",\n                   \"draws.zip\")  # package: archived draws of shape/02\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t1_verify_bcc.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t1_verify_bcc.py",
+   "source_sha256": "4e7f0d191c48f2b7d894a4596b32cdc2dc51de1ad43fcd762e5b3c8ff0448e50",
+   "copy_sha256": "92d9f6b168ff572146bb2752feba0ef4fbad22871e812ce8aeb69bc54762bca7",
+   "substitutions": [
+    {
+     "line": 24,
+     "old": "OUT = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t2_search.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t2_search.py",
+   "source_sha256": "6cd4f04f3039335eadbbb2f5ef26f8706fd2984666c678d63e6696178d462bbc",
+   "copy_sha256": "a1852f9a2de01b09a5629b1fa5910ef97a652223bea3aad53a36f42be8595cf3",
+   "substitutions": [
+    {
+     "line": 28,
+     "old": "OUT = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t2b_sign.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t2b_sign.py",
+   "source_sha256": "b21afd7b65b66a05b4860de6c484f7e3b24ffd126212c6235435316b46d3229e",
+   "copy_sha256": "c35302ddf686062ee461de79841da024eb48922d17a09397662882149197f455",
+   "substitutions": [
+    {
+     "line": 17,
+     "old": "OUT = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t3_zero_modes.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t3_zero_modes.py",
+   "source_sha256": "0f24730725cfff840034061470a389511ebceaab46c6dc2a7ae43c463e6a9c8a",
+   "copy_sha256": "9f5443c0acd17857488b90835a193955ee4fbeee54bc848723dea904dd4d443e",
+   "substitutions": [
+    {
+     "line": 23,
+     "old": "RES = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nRES = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t4_holonomy.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t4_holonomy.py",
+   "source_sha256": "267c667f70bb6bbd4ed488ad0cbf8394ca97312d57f2a49b8367431d5cc04e5a",
+   "copy_sha256": "e8482e9a38345b7b9847f7e0e908a063ffba51f64fd62d28b9f8387e7897886d",
+   "substitutions": [
+    {
+     "line": 36,
+     "old": "OUT = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/t5_shear_holonomy.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t5_shear_holonomy.py",
+   "source_sha256": "ecc1ffdd089f7abef10ece8e27f191ffc6c574514a6a27ff258b329e8a6c6044",
+   "copy_sha256": "3b574e34b7d6063e1777ff104378f20cf2d8e57a841695e1ae2c0656d1c0fb2f",
+   "substitutions": [
+    {
+     "line": 18,
+     "old": "OUT = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/make_results.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/make_results.py",
+   "source_sha256": "c84b3c2428a0d0f3369fab491b172d0c9c3c8ffe2341ab4531aa1464c9990df0",
+   "copy_sha256": "bb03380f1bec69ee26564940f8e551886f31f8df03e334bc921f7ed36f6a0271",
+   "substitutions": [
+    {
+     "line": 5,
+     "old": "RES = Path(__file__).resolve().parents[3] / 'results' / '20261201_restructure' / 'E8_shape_landscape'\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nRES = WP.wdir('v13/E8_shape_landscape')\n"
+    }
+   ]
+  },
+  "09_shape_landscape/e8_core.py": {
+   "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/e8_core.py",
+   "source_sha256": "fc0177ab4456269fdf999b15f7eb2203f2412e74f37e6a86c433aa1cc736473c",
+   "copy_sha256": "b44a8a87d211e1c755785e03c6949c448158b30462e07ed157b359c29a7113ee",
+   "substitutions": []
+  },
+  "09_shape_landscape/explore_landscape.py": {
+   "source": "00_HANDOFF/20261201_Claude_Restructure/research/E8_shape_landscape/explore_landscape.py",
+   "source_sha256": "056ec203802e605117f31a8314a36273384cac2f8aaa32761e24a677c486bd03",
+   "copy_sha256": "fec578510a6049748d0a45abd7a8a37c3937a5421e938410da52b788ba938dde",
+   "substitutions": [],
+   "note": "exploratory scan that preceded E8; writes landscape_explore.json into the current directory (run.py runs it in the work tree)"
+  },
+  "10_beginnings/p1_products.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p1_products.py",
+   "source_sha256": "59ff218435a4f3a8f235ebef852707a1de25ad46046cac153dcfabb162cf5231",
+   "copy_sha256": "565a7dee96de8009a86f6b29ed39636e0dc90401f6f2c93f52f77ea5b708ab4e",
+   "substitutions": [
+    {
+     "line": 13,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p2_tetragonal.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p2_tetragonal.py",
+   "source_sha256": "425fcd34cfffd968109aaa3a26f834ee9e84e2f55535580e05c251c8b67a3187",
+   "copy_sha256": "cf4545a5bd43fbe2f909290106bf6fb15c013d80fc49c58213a8f3f128279426",
+   "substitutions": [
+    {
+     "line": 10,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p3_aspect_map.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p3_aspect_map.py",
+   "source_sha256": "bde038d97afc8d45f581455b39516bfab466a1f0f6a4684c6e97b5d74acd65dc",
+   "copy_sha256": "2990d6d3ea04d6118938670b98fbb19ca2e00af074840664b8346a7a62280a11",
+   "substitutions": [
+    {
+     "line": 18,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p4_rhombo_bcc.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p4_rhombo_bcc.py",
+   "source_sha256": "5ea30553c0d0baadbc7f266a25e0652aa177f7e2e589a16d8ce481aaa648ffda",
+   "copy_sha256": "eba645057a673ba76e6a7f5f184b0c7f518a0e169735ca841b814ffe4918c546",
+   "substitutions": [
+    {
+     "line": 18,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p6_euclid_inflaton.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p6_euclid_inflaton.py",
+   "source_sha256": "2a13e2ad5dbd093c6c4b11a2a08d4c16fb44808d7ced16737743e5cc2a8c8724",
+   "copy_sha256": "3b0f5ea45737852f6ede096c8afb9af0818b8a298c3796dbe9477188194f9946",
+   "substitutions": [
+    {
+     "line": 15,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p7_edge_checks.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p7_edge_checks.py",
+   "source_sha256": "d3a2361c1fa6a28c65beadf329342d17a36f306b2a5ec0621c587a744157a9e6",
+   "copy_sha256": "013872f53cf0f998f798cdd6b065a78cc83df994c14d8ec0ee3c68f480fe6ce9",
+   "substitutions": [
+    {
+     "line": 13,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    }
+   ]
+  },
+  "10_beginnings/p5_quantum.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/p5_quantum.py",
+   "source_sha256": "a134cf4e9c803eae001f7970a33888f7fcde928f3bab8de39ff0406bda0eb077",
+   "copy_sha256": "c7ea033c528159aa84f1cffc01ad36f4c6beb3ee2720ac66f22551a2000a1c13",
+   "substitutions": [
+    {
+     "line": 20,
+     "old": "HERE = os.path.dirname(os.path.abspath(__file__))\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nHERE = str(WP.wdir('v13/E9_beginnings'))  # package: outputs go to the work tree\n"
+    },
+    {
+     "line": 24,
+     "old": "ROOT = \"<RESEARCH_ROOT>\"\n",
+     "new": "ROOT = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 71,
+     "old": "os.path.join(ROOT, \"04_calculations/results/20261201_restructure/E2_survival_bound/A_fatemap.csv\")",
+     "new": "str(WP.find_archived(\"v13/E2_survival_bound/A_fatemap.csv\"))"
+    }
+   ]
+  },
+  "10_beginnings/t0_checks.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/t0_checks.py",
+   "source_sha256": "ecaba0acaa824e0a9f2f2e07c78f4d0d4052c780d11849ad6deeb60515ef0174",
+   "copy_sha256": "8d99305bad7d84f9df5ba59987c717001cb8d710f26240055bfe38cf597ec109",
+   "substitutions": [
+    {
+     "line": 124,
+     "old": "json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), \"t0_checks.json\"), \"w\"), indent=1, default=float)",
+     "new": "sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # package: shape chain shim\nimport _shape_paths as WP  # noqa: E402\njson.dump(out, open(os.path.join(str(WP.wdir(\"v13/E9_beginnings\")), \"t0_checks.json\"), \"w\"), indent=1, default=float)"
+    }
+   ]
+  },
+  "10_beginnings/e9lib.py": {
+   "source": "04_calculations/code/20261201_restructure/E9_beginnings/e9lib.py",
+   "source_sha256": "c3099e2a63a8a0bcd7509b7e51b6f6dc6266883322674811ff4fd81574011f26",
+   "copy_sha256": "ed814055f99bf87ce9f31c8665428bf3ff47de119cec29da82128e76bba2ccce",
+   "substitutions": []
+  },
+  "07_entropy_bound/e0b_budget_shapes.py": {
+   "source": "04_calculations/code/20261201_restructure/E0_entropy_bound/e0b_budget_shapes.py",
+   "source_sha256": "2bfd630d50a949c2e0975282679ba3462b911aa7bd9270eaaeaa7fc4d7d15789",
+   "copy_sha256": "64cde2eaeace74de2331036397b21af57c39855ad9bd24e98c1212be1244f31a",
+   "substitutions": [
+    {
+     "line": 23,
+     "old": "sys.path.insert(0, str(HERE.parent / \"E8_shape_landscape\"))\n",
+     "new": "sys.path.insert(0, str(HERE.parent / \"09_shape_landscape\"))  # package: E8 core of shape/09\n"
+    },
+    {
+     "line": 26,
+     "old": "OUT = HERE.parents[2] / \"results\" / \"20261201_restructure\" / \"E0_entropy_bound\" / \"e0b_budget_shapes.json\"\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wfile(\"v13/E0_entropy_bound/e0b_budget_shapes.json\")\n"
+    },
+    {
+     "line": 64,
+     "old": "    e9 = HERE.parents[2] / \"results\" / \"20261201_restructure\" / \"E9_beginnings\" / \"p3_aspect_map.json\"\n",
+     "new": "    e9 = WP.find_archived(\"v13/E9_beginnings/p3_aspect_map.json\") or HERE / \"missing\"  # package: archive of shape/10\n"
+    }
+   ]
+  },
+  "07_entropy_bound/e0c_entropy_shapes.py": {
+   "source": "04_calculations/code/20261201_restructure/E0_entropy_bound/e0c_entropy_shapes.py",
+   "source_sha256": "fde07abc2e7021364d2cc8a9a46f41c7be015f2773f1324db9c31805cc06b955",
+   "copy_sha256": "6c4b6459093bfd4d1dc183ae7b7171a06012461d7840f5439b6bc4905f2e4b1b",
+   "substitutions": [
+    {
+     "line": 19,
+     "old": "sys.path.insert(0, str(HERE.parent / \"E8_shape_landscape\"))\n",
+     "new": "sys.path.insert(0, str(HERE.parent / \"09_shape_landscape\"))  # package: E8 core of shape/09\n"
+    },
+    {
+     "line": 24,
+     "old": "OUT = HERE.parents[2] / \"results\" / \"20261201_restructure\" / \"E0_entropy_bound\" / \"e0c_entropy_shapes.json\"\n",
+     "new": "import sys  # package: work-tree path shim of the shape chain (shape/_shape_paths.py)\nsys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[1]))\nimport _shape_paths as WP  # noqa: E402\nOUT = WP.wfile(\"v13/E0_entropy_bound/e0c_entropy_shapes.json\")\n"
+    }
+   ]
+  }
+ },
+ "additions": {
+  "v1.3.0": {
+   "built_utc": "2026-12-02T01:10:58Z",
+   "steps": [
+    "07_entropy_bound",
+    "08_survival_bound",
+    "09_shape_landscape",
+    "10_beginnings"
+   ],
+   "rule": "algorithms and numerics unchanged; only the listed line substitutions"
   }
  }
 }

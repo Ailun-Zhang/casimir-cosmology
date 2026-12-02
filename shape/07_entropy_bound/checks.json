@@ -1,0 +1,247 @@
+{
+ "step": "07_entropy_bound",
+ "checks": [
+  {
+   "id": "E0",
+   "what": "state counts and Gibbs entropies (SM f0 = 0.30 and free fields)",
+   "paper": "PRD abstract, Secs. I, III, VII",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "n_states",
+   "what": "Fock states of the non-zero modes below the bound at f0 = 0.30: 5.3e12",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/n_states_nonzero"
+   },
+   "expected": {
+    "value": 5300000000000.0
+   },
+   "tol_abs": 50000000050.00001,
+   "tol_rel": null
+  },
+  {
+   "id": "ln_n_states",
+   "what": "entropy bound ln N = 29",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/ln_n_states"
+   },
+   "expected": {
+    "value": 29
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "S_gibbs",
+   "what": "Gibbs state at the bound (mean-energy constraint): S_max = 33",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/gibbs_nonzero_only/S_total"
+   },
+   "expected": {
+    "value": 33
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "S_zero_modes",
+   "what": "with the zero modes as oscillators: S_max = 44",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/gibbs_with_zero_mode_oscillators/gap_x1.0/S_total"
+   },
+   "expected": {
+    "value": 44
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "S_zero_modes_gaps_x2",
+   "what": "all gaps doubled: 37",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/gibbs_with_zero_mode_oscillators/gap_x2.0/S_total"
+   },
+   "expected": {
+    "value": 37
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "S_zero_modes_gaps_x0.5",
+   "what": "all gaps halved: 55",
+   "paper": "PRD Sec. III B (sec:v13-entropy)",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0_entropy_bound.json",
+    "key": "SM_f0_0.30/gibbs_with_zero_mode_oscillators/gap_x0.5/S_total"
+   },
+   "expected": {
+    "value": 55
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "E0b",
+   "what": "emptiness budget over the surviving time-symmetric shapes",
+   "paper": "PRD Sec. III A",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0b_budget_shapes.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E0_entropy_bound/e0b_budget_shapes.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E0c",
+   "what": "largest entropy at the surviving shapes",
+   "paper": "PRD Sec. III B",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0c_entropy_shapes.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E0_entropy_bound/e0c_entropy_shapes.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "budget_10pct",
+   "what": "budget exceeds the cubic value by at most about 10% outside the three spikes: largest ratio outside them 1.1153 on the boundary ray at 32.5 deg (31 deg: 1.1152; 45 deg and beyond: <= 1.044)",
+   "paper": "PRD Sec. III A",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0b_budget_shapes.json",
+    "key": "aspect_boundary_last_surviving/32.5/budget_ratio"
+   },
+   "expected": {
+    "value": 1.1
+   },
+   "tol_abs": 0.020000000020000002,
+   "tol_rel": null
+  },
+  {
+   "id": "budget_spike",
+   "what": "1.9 times the cubic value at the tip of a spike (c/a = 2.03)",
+   "paper": "PRD Sec. III A",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0b_budget_shapes.json",
+    "key": "spike_tip_2.03"
+   },
+   "expected": {
+    "value": 1.9
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "entropy_low",
+   "what": "entropy between 29 (BCC) ...",
+   "paper": "PRD Sec. III B",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0c_entropy_shapes.json",
+    "key": "bcc/S_gibbs"
+   },
+   "expected": {
+    "value": 29
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "entropy_high",
+   "what": "... and 55 (tip of a rod spike)",
+   "paper": "PRD Sec. III B",
+   "computed": {
+    "file": "WORK:v13/E0_entropy_bound/e0c_entropy_shapes.json",
+    "key": [
+     "rod_spike_tip_c/a=2.03",
+     "S_gibbs"
+    ]
+   },
+   "expected": {
+    "value": 55
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  }
+ ]
+}

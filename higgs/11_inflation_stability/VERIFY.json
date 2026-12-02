@@ -18,7 +18,7 @@
    {
     "id": "repro_tree",
     "what": "MMR 2021 reproduction xi_EW = 0.05946 (target 0.05938), MMR 2022 R^2",
-    "paper": "PRD Sec. V H",
+    "paper": "PRD Sec. V C; report Sec. 12.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "xi_EW_172p6",
     "what": "xi_inf (EW reading), m_t = 172.6, alpha_s = 0.118",
-    "paper": "PRL one sentence; PRD Sec. V H (0.05512)",
+    "paper": "PRL 'Top-quark criterion'; PRD Sec. V C; report Sec. 19.7 (0.05512)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -49,7 +49,7 @@
    {
     "id": "xi_mub_172p6",
     "what": "xi_inf (mu_b reading), m_t = 172.6",
-    "paper": "PRD Sec. V H (0.03781)",
+    "paper": "PRD Sec. V C (0.038; 0.03781)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -63,7 +63,7 @@
    {
     "id": "C155_rows",
     "what": "xi_inf rows for all (m_t, alpha_s)",
-    "paper": "PRD Sec. V H table",
+    "paper": "PRD Sec. V C, Fig. 7 (0.030/0.038/0.044)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -80,7 +80,7 @@
    {
     "id": "C155_reproduction",
     "what": "reproduction block of the summary",
-    "paper": "PRD Sec. V H",
+    "paper": "PRD Sec. V C; report Sec. 12.6",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -134,7 +134,7 @@
    {
     "id": "repro_tree",
     "what": "MMR 2021 reproduction xi_EW = 0.05946 (target 0.05938), MMR 2022 R^2",
-    "paper": "PRD Sec. V H",
+    "paper": "PRD Sec. V C; report Sec. 12.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -150,7 +150,7 @@
    {
     "id": "xi_EW_172p6",
     "what": "xi_inf (EW reading), m_t = 172.6, alpha_s = 0.118",
-    "paper": "PRL one sentence; PRD Sec. V H (0.05512)",
+    "paper": "PRL 'Top-quark criterion'; PRD Sec. V C; report Sec. 19.7 (0.05512)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -164,7 +164,7 @@
    {
     "id": "xi_mub_172p6",
     "what": "xi_inf (mu_b reading), m_t = 172.6",
-    "paper": "PRD Sec. V H (0.03781)",
+    "paper": "PRD Sec. V C (0.038; 0.03781)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -178,7 +178,7 @@
    {
     "id": "C155_rows",
     "what": "xi_inf rows for all (m_t, alpha_s)",
-    "paper": "PRD Sec. V H table",
+    "paper": "PRD Sec. V C, Fig. 7 (0.030/0.038/0.044)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -194,7 +194,7 @@
    {
     "id": "C155_reproduction",
     "what": "reproduction block of the summary",
-    "paper": "PRD Sec. V H",
+    "paper": "PRD Sec. V C; report Sec. 12.6",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -210,7 +210,7 @@
    {
     "id": "full_shard_sample",
     "what": "scan recomputed: xi_compare",
-    "paper": "PRD Sec. V H",
+    "paper": "PRD Sec. V C",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",

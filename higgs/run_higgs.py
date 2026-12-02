@@ -17,7 +17,8 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 STEPS = ["01_sm_mapping", "02_finite_volume_matching", "03_zero_mode_2d", "04_cross_terms", "05_fulldim_validation",
          "06_hazard_criterion", "07_realtime_xi", "08_robustness_w0", "09_claims", "10_universality",
-         "11_inflation_stability", "12_two_branch"]
+         "11_inflation_stability", "12_two_branch", "13_lifetime",
+         "14_joint_modes", "15_scope"]  # 13-15: version 1.3.0
 
 
 def main():

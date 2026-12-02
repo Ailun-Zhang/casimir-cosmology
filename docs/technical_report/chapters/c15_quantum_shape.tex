@@ -445,7 +445,7 @@ where $\kappa_E$ also depends on the field content.
 At fixed content this relates a measurement of the tensor ratio to the predicted shape: measuring $\rT\simeq0.004$ to $\pm10^{-3}$ fixes $\sigma_E$ to $\tfrac18\times\tfrac14=3.1\%$. %
 
 \paragraph{Fossil anisotropy.}
-The net change of the shape between the far past and the far future, $\beta_+-\beta_-$, is the fossil anisotropy that Ref.~\cite{Zhou:2026szo} introduced for anisotropic flat cosmologies.
+The net change of the shape between the far past and the far future, $\beta_+-\beta_-$, is the analogue, for a turning point, of the fossil anisotropy that Ref.~\cite{Zhang:2026gva} discusses for finite anisotropic episodes; the bound of that reference on the net change (its Proposition~9) needs static ends and does not apply here, because both ends of the turning point inflate.
 Here it is computed for a quantum state; since $\beta_-$ and $\beta_+$ are nearly uncorrelated and have equal variances by time symmetry, its rms is $1.39\,\sigma_E$ per aspect mode, close to $\sqrt2\,\sigma_E$. %
 
 \paragraph{Next order.}
@@ -623,8 +623,545 @@ A direct integration toward $\tau_0$ reproduces the predicted number of sign cha
 Since some $\kappa_A\geq8/5$, every Casimir turning point has such a mode, and the Euclidean continuation of the isotropic turning point selects no shape state.
 Real tunneling geometries, compact Euclidean geometries joined to Lorentzian ones across a surface of vanishing extrinsic curvature, carry the no-boundary predictions for the large-scale topology~\cite{Gibbons:1990ns}; the turning point has $K_{ij}=0$, but its singular Euclidean continuation is not of this kind.
 
-The no-boundary saddles of a three-torus found in Ref.~\cite{Godet:2026gqw} are complex, cap one cycle smoothly and have no turning point.
+The no-boundary proposal on flat compact three-manifolds was formulated in Ref.~\cite{Louko:1989up}; the no-boundary saddles of a three-torus found in Ref.~\cite{Godet:2026gqw} are complex, cap one cycle smoothly and have no turning point.
 Joining such a cap to the Casimir turning point needs the one-loop stress on a cigar times a two-torus, where the homogeneous Casimir formula fails.
 That failure marks the precision of the homogeneous model rather than an obstruction: the stress in the flat core is finite, and on a curved cigar the negative aspect kernel keeps its sign (Sec.~\ref{rep:v-conditional}).
 Whether a self-consistent capped saddle exists, and where it would center the shape, remains open.
 A classical offset of the mean shape grows by $m_{11}=10.6$ through the turn, so it must stay below about $0.01$, or $1.4$ quantum widths of the natural state ($\beta_{\rm rms}=0.0071$), for the quantum fossil to dominate. %
+
+\subsection{A survival bound for all time-symmetric states}
+\label{rA:s-lp}
+
+The thresholds of Theorem~\ref{thm:rA-conditional} refer to Gaussian states.
+Here we remove that restriction: the fate of a history is decided by its outgoing linear amplitude, and an uncertainty relation between the outgoing amplitudes of the two branches bounds the survival of every time-symmetric state.
+
+\subsubsection{Time-symmetric states and conjugate amplitudes}
+\label{rA:s-lp-derivation}
+
+Let $\mathsf K$ be complex conjugation in the $\beta$ representation at $t_x$, so that $\mathsf K\beta_A\mathsf K=\beta_A$ and $\mathsf K\Pi_A\mathsf K=-\Pi_A$.
+We call a state time-symmetric about $t_x$ if it is invariant under $\mathsf K$: a pure state with a real wave function at $t_x$, or a mixture with a real density matrix.
+Such a state has $C(t_x)=0$ and is real at $t_x$ in the sense of Sec.~\ref{rA:s-realmoment}, so by Theorem~\ref{thm:rA-real} it is time-symmetric about at most one instant.
+
+Let $M$ be the transfer of an aspect mode from $t_x$ to the end of the branch that crosses the turn, and let
+\begin{equation}
+X_A=M_{11}\beta_A+M_{12}\Pi_A,\qquad Y_A=\mathsf KX_A\mathsf K=M_{11}\beta_A-M_{12}\Pi_A,
+\label{eq:rA-XY}
+\end{equation}
+with $\beta_A$ and $\Pi_A$ taken at $t_x$.
+$X_A$ is the outgoing linear amplitude of mode $A$ on the crossing branch, and $Y_A$ is the same amplitude for the time-reversed state.
+For a time-symmetric state $\bm X$ and $\bm Y$ therefore have the same distribution.
+With Eq.~\eqref{eq:rA-delta},
+\begin{equation}
+[Y_A,X_B]=M_{11}M_{12}\big([\beta_A,\Pi_B]-[\Pi_A,\beta_B]\big)=4iM_{11}M_{12}\,\delta\,\delta_{AB}=2i\,G(|t_x|)\,\sfloor^2\,\delta_{AB},
+\label{eq:rA-XYcomm}
+\end{equation}
+where the last step uses $G(|t_x|)=M_{11}M_{12}/m_{11}m_{12}$ from Eq.~\eqref{eq:rA-Gtx} and $\sfloor^2=\delta\rATm_{12}=2m_{11}m_{12}\delta$.
+The two outgoing amplitudes are thus conjugate variables, $[Y_A,X_B]=i\hbar_x\delta_{AB}$, with the effective Planck constant $\hbar_x=2G(|t_x|)\sfloor^2$, which grows with $|t_x|$ from $2\sfloor^2$ at the turn to $2\times1348\,\sfloor^2$ far from it. %
+
+Let $D$ be the region of the aspect plane of outgoing amplitudes in which the shape survives (Sec.~\ref{rA:s-lp-fatemap}), and let $P$ and $Q=\mathsf KP\mathsf K$ be the projectors on $\bm X\in D$ and on $\bm Y\in D$.
+
+\begin{rAprop}[Survival bound for time-symmetric states]\label{prop:rA-lp}
+For every state that is time-symmetric about $t_x$, pure or mixed,
+\begin{equation}
+P(\bm X\in D)\leq B(G)\equiv\tfrac12\bigl[1+\sqrt{\lambda_0(G)}\,\bigr],
+\label{eq:rA-lpbound}
+\end{equation}
+where $\lambda_0=\|PQ\|^2$ is the largest eigenvalue of $PQP$, a function of $G=G(|t_x|)$ and of $D$.
+\end{rAprop}
+
+\begin{rAproof}
+For a unit vector $\psi$ the angles between $\psi$ and the ranges of two projectors obey the inequality of Landau and Pollak~\cite{LandauPollak1961},
+\begin{equation}
+\arccos\|P\psi\|+\arccos\|Q\psi\|\geq\arccos\|PQ\| .
+\end{equation}
+If $\mathsf K\psi=\psi$, then $\|Q\psi\|=\|\mathsf KP\mathsf K\psi\|=\|P\psi\|=p^{1/2}$ with $p=P(\bm X\in D)$, because the antiunitary $\mathsf K$ preserves norms.
+Hence $2\arccos p^{1/2}\geq\arccos\lambda_0^{1/2}$, that is $p\leq\cos^2(\tfrac12\arccos\lambda_0^{1/2})=\tfrac12(1+\lambda_0^{1/2})$.
+A real density matrix is a real symmetric operator in the $\beta$ representation, so its eigenvectors can be chosen real; the bound holds for each of them and therefore for their mixture.
+\end{rAproof}
+
+The bound never falls below $1/2$.
+It cannot, since the superposition of a state with $\bm X$ in $D$ and of its time reverse is time-symmetric and has $P(\bm X\in D)\to1/2$ when the two components are nearly orthogonal, however large $G$ is.
+There is therefore no state-independent statement at the $50\%$ level.
+
+\paragraph{The operator $PQP$.}
+In the $\bm X$ representation Eq.~\eqref{eq:rA-XYcomm} gives $\bm Y=i\hbar_x\nabla_{\bm X}+\bm f(\bm X)$, where the function $\bm f$ depends on the phase convention of the eigenstates of $\bm X$.
+It is removed by a phase factor that depends on $\bm X$ alone and commutes with $P$, so $PQP$ is unitarily equivalent to $P\tilde QP$, where $\tilde Q$ projects on $i\hbar_x\nabla_{\bm X}\in D$.
+Its eigenvalues are those of the integral operator on $L^2(D)$ with kernel
+\begin{equation}
+K(\bm x,\bm x')=\frac{1}{(2\pi\hbar_x)^2}\int_Dd^2y\;e^{i\bm y\cdot(\bm x-\bm x')/\hbar_x},
+\label{eq:rA-lpkernel}
+\end{equation}
+the concentration operator of a region that is limited both in $\bm X$ and in its conjugate.
+For a disk of radius $a$ it is the operator of the two-dimensional prolate spheroidal functions~\cite{Slepian1964}, whose largest eigenvalue depends only on $c=a^2/\hbar_x$ and tends to $(c/2)^2$ for small $c$, the square of the phase-space area $\pi a^2$ in units of $2\pi\hbar_x$.
+
+\subsubsection{The fate map}
+\label{rA:s-lp-fatemap}
+
+\paragraph{Method.}
+We evolved single histories from the turning point with the production nonlinear equations for the volume and the five shape moduli of Sec.~\ref{rA:s-nonlinear}: the AAA Standard Model at $\fzm=0.30$ with twisted Ewald forces, integrated with an eighth-order Dormand--Prince method at relative tolerance $10^{-11}$.
+A history survives if the volume re-expands, $H>0.9h$ at the end, and the smallest eigenvalue of the shape matrix stays above $10^{-3}$; otherwise one cycle pinches.
+Each history starts at the turn on the linear solution with zero incoming amplitude, $\beta_-=0$, the angle modes at rest and prescribed outgoing linear amplitudes $\bm b=(\beta_{d,+},\beta_{d2,+})$ of the two aspect modes, the deformations $X_d$ and $X_{d2}$ of Sec.~\ref{rA:sh-robust}.
+The fate map and the eigenvalue computation use the leading background in units of $1/h$, in which $\delta=2.0772\times10^{-4}$ and $\sfloor^2=0.010823$ (item S10 of Part~III); there $G=2.3954$, $8.2649$, $45.113$ and $313.96$ at $h|t_x|=0.1$, $0.25$, $0.5$ and $1$, against the values of Table~\ref{tab:rA-G}. %
+
+Along $12$ rays from $|\bm b|=0.2$ to $3.0$, with $36$ radii each, the fate is monotone: each ray has one transition from survival to pinching.
+In $48$ directions, $7.5^\circ$ apart, we located the transition by bisection to brackets of at most $0.5\%$, and we refined the boundary near the cusps described below with $9$ further directions, mapped to the equivalent cusps by symmetry and checked at $3$ of them.
+The map took $1458$ trajectories, $1.1$\,s each in the median, and $37$ CPU minutes in total. %
+
+\paragraph{The region $D$.}
+Measured by the angle $\theta$ from the $+X_d$ toward the $+X_{d2}$ direction, the boundary radius $a_{\rm crit}(\theta)$ is smallest, $0.794$ ($7.63\,\sfloor$), at $\theta=90^\circ$, $210^\circ$ and $330^\circ$, the three directions in which one cycle shrinks (slab-like deformations).
+It is $0.939$ ($9.03\,\sfloor$) at $\theta=0^\circ,60^\circ,\ldots$, between them, and it rises to $2.457$ ($23.6\,\sfloor$) at $\theta=30^\circ$, $150^\circ$ and $270^\circ$, the three directions in which one cycle grows (rod-like deformations), where the boundary has a cusp: $1.50$ at $7.5^\circ$ from a cusp and $2.35$ at $0.125^\circ$. %
+The region has the threefold symmetry of the cube, rotations by $120^\circ$ and reflections through the $+X_{d2}$ axis, exactly at the level of the bisection; inversion $\bm b\to-\bm b$ is not a symmetry, because it exchanges rods and slabs.
+Its area is $4.028=372\,\sfloor^2$; the $48$ directions without the cusp refinement give $4.289$. %
+
+\paragraph{Convergence.}
+Changing the relative tolerance from $10^{-11}$ to $10^{-9}$, or extending the Ewald cutoff to $60$, moves $a_{\rm crit}$ by less than $0.05\%$ in $6$ directions, well inside the bisection brackets. %
+
+\paragraph{Dependence on the other data.}
+The fate depends on the outgoing amplitudes $\bm b$ alone only approximately.
+We repeated the bisection in $8$ directions with incoming amplitudes $\beta_-=\pm1$ and $\pm3\,\sfloor$, parallel and perpendicular to $\bm b$, and with the angle modes set to $1$ and $3$ times their natural rms values.
+Away from the cusps, for incoming amplitudes up to three floors and angle amplitudes up to three natural widths, the boundary moves by at most $3.5\%$: in every case but one the fate does not change within $\pm3\%$ of $a_{\rm crit}$, and the exception, $\theta=0$ with the angle data at three times their rms, moves it by $-3.1$ to $-3.5\%$.
+At the rod cusp ($\theta=270^\circ$) the boundary moves by up to $5\%$ outward and up to $11\%$ inward: by $+5.0$ to $+5.4\%$ and $-4.6$ to $-5.0\%$ for $\beta_-=\pm3\,\sfloor$ parallel to $\bm b$, by $-5.3$ to $-5.7\%$ and $-10.3$ to $-10.6\%$ for $\beta_-=\pm1$ and $\pm3\,\sfloor$ perpendicular to it, and by $-6.1$ to $-7.1\%$ for angle data at three times their rms; each range is the bisection bracket. %
+Every surviving history among these tests lies inside the region $1.05\,D$, enlarged radially by $5\%$, which we use as the necessary region of survival.
+For time-symmetric Gaussian states at $t_x<0$ the archived draws have rms incoming amplitudes of only $0.24$--$0.52\,\sfloor$, so the relevant $\beta_-$ are small. %
+
+\subsubsection{The concentration eigenvalue}
+\label{rA:s-lp-eigen}
+
+We discretized the kernel~\eqref{eq:rA-lpkernel} on the polygon of the fate map by a Nystr\"om method, with Gauss--Legendre panels in angle between the boundary knots and Gauss--Legendre nodes in radius, and computed the largest eigenvalue $\lambda_0$.
+For a disk the same code reproduces the Hankel form of the prolate operator to $10^{-6}$, the floor of its single-precision arithmetic, for $c=0.1$ to $8$, and approaches $(c/2)^2$ at small $c$. %
+Increasing the resolution by a factor $1.5$ ($1.25$ for $G<8$) changes $\lambda_0$ by at most $10^{-5}$.
+The cusp refinement changes $B$ by at most $0.007$ ($0.0066$ at $G=101$, $0.0057$ at $G=45$) and by at most $0.003$ near the thresholds below, and the $0.5\%$ brackets of the boundary are worth about $\pm0.002$ in $B$. %
+For $G<8.26$, where $\lambda_0$ approaches one, a finer panel set was used, and the disk inscribed in $D$ gives a lower bound on $\lambda_0$. %
+Table~\ref{tab:rA-lp} lists the result.
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{15.A}\renewcommand{\theHtable}{rA.15.A}
+\centering
+\caption{Largest eigenvalue $\lambda_0$ of $PQP$ for the survival region $D$ and the bound $B=\tfrac12(1+\sqrt{\lambda_0})$ of Eq.~\eqref{eq:rA-lpbound} on the survival of every state time-symmetric about $t_x$, against $G(|t_x|)$ (leading background, units of $1/h$). The value at $G=1$ is the limit given by the inscribed disk. This table is numbered within Sec.~\ref{rep:quantum-shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-lp}
+\begin{tabular}{lcc@{\hspace{3em}}lcc}
+\toprule
+$G$ & $\lambda_0$ & $B$ & $G$ & $\lambda_0$ & $B$\\ %
+\midrule
+1 & $1-10^{-12}$ & 1.0000 & 20 & 0.73940 & 0.92994\\
+2.395 & $1-10^{-8}$ & 1.0000 & 25 & 0.60855 & 0.89005\\
+5.55 & 0.99992 & 0.99998 & 45.1 & 0.29720 & 0.77258\\
+8.263 & 0.99536 & 0.99884 & 101 & 0.07794 & 0.63959\\
+12 & 0.95212 & 0.98788 & 313.8 & 0.00882 & 0.54695\\
+15 & 0.88155 & 0.96946 & 400 & 0.00545 & 0.53691\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\paragraph{Thresholds.}
+The bound exceeds $0.99$ for $h|t_x|\leq0.293$ and $0.90$ for $h|t_x|\leq0.396$; for the necessary region $1.05\,D$ the two limits are $0.306$ and $0.411$. %
+Survival on both branches implies survival on the crossing branch, so survival on both branches with probability $99\%$ ($90\%$) requires $h|t_x|\leq0.31$ ($0.41$) for every time-symmetric state, pure or mixed, Gaussian or not, whose survival is decided by its outgoing amplitude, as tested for amplitudes on the other branch up to three floors.
+The Gaussian states of Sec.~\ref{rA:s-conditional} reach $0.237$ ($0.355$), so the restriction to Gaussian states costs at most $0.07$ in $h|t_x|$. %
+At the $50\%$ level the bound gives no restriction, as shown above, while the Gaussian states cross it at $0.631$. %
+
+\paragraph{The consequence for the shape.}
+Combining Theorem~\ref{thm:rA-real} with Proposition~\ref{prop:rA-lp} and the count of Sec.~\ref{rA:s-lp-count}: \emph{the states of the two aspect modes that keep both branches regular span about $9\times10^2$ dimensions; a shape state can be time-symmetric about at most one instant $t_x$; if it is, and if it survives on both branches with probability of at least $90\%$ ($99\%$), then $h|t_x|\leq0.41$ ($0.31$) on either side of the turning point for every state whose survival is decided by $D$, and $h|t_x|\lesssim0.36$ ($0.24$) if the state is Gaussian.}
+The uniqueness, the linear bound, the count and the inequality~\eqref{eq:rA-lpbound} are proved for the linear outgoing amplitudes; the region $D$, its enlargement by $5\%$ and the Gaussian thresholds are numerical.
+The statement does not say that a surviving state must be time-symmetric; Sec.~\ref{rA:s-lp-notsym} gives surviving states that are not.
+
+\subsubsection{Comparison with the Gaussian ensembles and the archived histories}
+\label{rA:s-lp-checks}
+
+For the time-symmetric Gaussian of optimal width the outgoing amplitudes are Gaussian with known variance, and the probability that $\bm X$ lies in $D$ can be computed exactly.
+Table~\ref{tab:rA-lp-check} compares it with the survival $S_2$ of the nonlinear ensembles of Table~\ref{tab:rA-S2} and with the bound.
+The two agree to within the statistical errors of the ensembles: at $h|t_x|=0.35$, $0.9082$ against $0.9087$.
+At $h|t_x|=0.5$ the difference $0.652$ against $0.609$ is sampling noise of the $256$ draws: in the same draws $156$ histories survive and $158$ have $\bm X$ in $D$. %
+The bound lies above every archived $S_2$.
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{15.B}\renewcommand{\theHtable}{rA.15.B}
+\centering
+\caption{Survival region and survival: rms outgoing linear amplitude $\sigma_X$ per aspect mode of the optimal time-symmetric Gaussian at $t_x$, its exact probability $P(\bm X\in D)$, the archived two-branch survival $S_2$ of Table~\ref{tab:rA-S2}, and the bound $B$ for $D$ and for $1.05\,D$. This table is numbered within Sec.~\ref{rep:quantum-shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-lp-check}
+\begin{tabular}{lcccccc}
+\toprule
+$h|t_x|$ & $G$ & $\sigma_X$ & $P(\bm X\in D)$ & $S_2$ & $B(D)$ & $B(1.05\,D)$\\
+\midrule
+0.20 & 5.548 & 0.245 & 0.9984 & 0.9990 & 1.0000 & 1.0000\\ %
+0.25 & 8.265 & 0.299 & 0.9891 & 0.9868 & 0.9988 & 0.9995\\
+0.30 & 12.09 & 0.362 & 0.9613 & 0.9604 & 0.9874 & 0.9922\\
+0.35 & 17.35 & 0.433 & 0.9082 & 0.9087 & 0.9515 & 0.9640\\
+0.50 & 45.11 & 0.699 & 0.652 & 0.609 & 0.773 & 0.792\\
+1.00 & 313.96 & 1.843 & 0.165 & 0.152 & 0.547 & 0.552\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\paragraph{History by history.}
+We also tested the identification of survival with $\bm X\in D$ on the archived production draws themselves, about $22\,000$ histories: the sets of real Gaussian states at $h|t_x|=0$ to $1.1$ and with half and twice the optimal width, the $2048$-draw sets at $h|t_x|=0.15$--$0.35$ on both sides of the turn, and the sets at the turn with amplitudes $s=2.5$--$3.5$ times the natural one, whose incoming amplitudes are $2.5$--$3.5\,\sfloor$ rms.
+In each set survival and $\bm X\in D$ disagree for at most $1.4\%$ of the draws.
+Almost all disagreements are histories that died with $\bm X$ just inside $D$, at $0.91\leq|\bm X|/a_{\rm crit}(\theta)<1$; five histories survived with $\bm X$ outside $D$, those of the $2048$-draw sets at $|\bm X|/a_{\rm crit}\leq1.013$. %
+Survival is therefore the event $\bm X\in D$ to the accuracy with which the boundary of $D$ depends on the other data.
+
+\subsubsection{Classical histories}
+\label{rA:s-lp-classical}
+
+The same region measures the tuning of a classical history, which is the kind of history a genuine contracting past would supply (Sec.~\ref{rep:gate}).
+A classical history with incoming amplitude $\beta_-$ and incoming momentum $\Pi_-$ leaves with $\beta_+=\rATm_{11}\beta_-+\rATm_{12}\Pi_-$, with $\rATm_{11}=674.3$ and $\rATm_{12}=52.1$ (Sec.~\ref{rA:sh-gains}).
+For the shape to survive, $\beta_+$ must lie in $D$, whose smallest radius is $0.794$.
+A history without incoming momentum therefore needs $|\beta_-|\lesssim0.794/674.3=1.2\times10^{-3}$: its incoming shape must agree with the cube to about one part in a thousand.
+A history without incoming deformation needs $|\Pi_-|\lesssim0.794/52.1=0.015$.
+By time symmetry the transfer from the far past to the turn is $\mathsf RM^{-1}\mathsf R$, so for $\beta_-=0$ the momentum at the turn is $\Pi_0=m_{11}\Pi_-$, with $m_{11}=10.554$.
+At the turn $L=\Lb$ and $\dot\beta_A=c\,\Pi_A$ with $c=3/2^{3/2}$, and the shear is $S=\sum_A\dot\beta_A^2$, so the turning criterion~\eqref{eq:rA-exact-criterion}, $S_b<12h^2$, reads $|\Pi_0|<\sqrt{12}/c=3.27$, that is $|\Pi_-|<0.31$.
+Survival of the shape thus requires an incoming shear about twenty times smaller than the turning criterion allows, $0.015/0.31=0.05$. %
+
+\subsubsection{Caveats}
+\label{rA:s-lp-caveats}
+
+The inequality $P_{\rm surv}\leq P(\bm X\in D)$ needs survival to be a function of $\bm X$ alone, so that the projector on $\bm X\in D$ is the survival projector.
+The residual dependence of the fate on the incoming amplitudes and on the angle modes is covered by the enlarged region $1.05\,D$ in the tested range; outside that range, and at the level of single trajectories, the identification is exact only for states whose Wigner function is non-negative.
+As in the archived ensembles, the draws are evolved from $t_x$ to the turn with the full nonlinear equations, whereas $\bm X$ is the linear outgoing amplitude.
+The volume and the inflaton are classical, as everywhere in this chapter.
+
+\subsubsection{The number of states that survive on both branches}
+\label{rA:s-lp-count}
+
+At $t_x=0$ the two amplitudes of Eq.~\eqref{eq:rA-XY} are the outgoing amplitudes of the two branches, $\bm X=\bm\beta_+$ and $\bm Y=\bm\beta_-$, with $\hbar_x=2\sfloor^2$: by Eq.~\eqref{eq:rA-Tsym}, $[\beta_{-,A},\beta_{+,B}]=2i\delta\rATm_{12}\delta_{AB}=2i\sfloor^2\delta_{AB}$ in any state, whatever its symmetry.
+Both branches survive if $\bm\beta_+\in D$ and $\bm\beta_-\in D$, so the projectors $P$ on $\bm\beta_+\in D$ and $Q$ on $\bm\beta_-\in D$ bound the space of states that survive on both branches.
+Its dimension is measured by
+\begin{equation}
+N_D={\rm Tr}\,PQ=\int_Dd^2x\,K(\bm x,\bm x)=\Bigl(\frac{{\rm Area}\,D}{2\pi\hbar_x}\Bigr)^2=\Bigl(\frac{{\rm Area}\,D}{4\pi\sfloor^2}\Bigr)^2,
+\label{eq:rA-ND}
+\end{equation}
+with the kernel~\eqref{eq:rA-lpkernel}: the surviving set has the phase-space volume $({\rm Area}\,D)^2$, and a state of the two aspect modes occupies $(2\pi\hbar_x)^2$.
+The eigenvalues of $PQP$ lie between $0$ and $1$ and sum to $N_D$; up to the states near the boundary of $D$, whose eigenvalues lie between, $N_D$ is the number of eigenvalues close to one, which estimates the number of orthogonal states of the two aspect modes that survive on both branches.
+Since $P$ and $Q$ do not commute, no state survives on both branches with certainty; the count estimates the number of states that survive with probability close to one.
+With ${\rm Area}\,D=372.2\,\sfloor^2$ and $\sfloor^2$ of the fate map (leading background, $\delta=2.0772\times10^{-4}$), $N_D=877$; with $\sfloor^2=\delta\rATm_{12}$ and $\delta=2.0653\times10^{-4}$ of Sec.~\ref{rA:s-floor} it is $887$. %
+Nonsingularity on both branches thus leaves the two unstable aspect modes about $9\times10^2$ states, whatever their symmetry.
+The count refers to the linear outgoing amplitudes and to the region $D$, which holds when the amplitude on the other branch is at most a few floors (Sec.~\ref{rA:s-lp-fatemap}); the enlarged region $1.05\,D$ gives $N_D\approx1.07\times10^3$.
+The count is one of phase-space cells.
+It does not include the three angle modes, which are stable at the cube and which survival does not confine: their surviving range, edge angles within about $30^\circ$ of a right angle, is some sixty times their quantum width (Sec.~\ref{rA:s-beg-quantum}).
+Nor does it include thin slivers along the three rod axes, where histories with large and nearly equal amplitudes on both branches survive outside $D$, up to $|\bm b|\approx6$ (Sec.~\ref{rA:s-beg-set}); the identification of survival with $\bm X\in D$ was tested for amplitudes on the other branch up to three floors.
+
+\subsubsection{Survival without time symmetry}
+\label{rA:s-lp-notsym}
+
+Survival on both branches does not force time symmetry.
+A state that is time-symmetric about $t_x$ has $C(t_x)=0$, but a vanishing correlation is necessary for time symmetry, not sufficient, and states that are time-symmetric about no instant survive on both branches with high probability.
+We evaluated their survival with the region $D$ and the linear outgoing amplitudes.
+\begin{itemize}
+\item A Gaussian of natural width whose outgoing mean on one branch is displaced, $\langle\bm\beta_+\rangle=0$ and $\langle\bm\beta_-\rangle=(0.35,0)$, has a mean momentum that never vanishes, so it is time-symmetric about no instant; both branches survive with probability above $99.999\%$.
+\item The aspect plane is invariant under rotations at linear order, so the angular momentum $\beta_d\Pi_{d2}-\beta_{d2}\Pi_d$ is conserved, and momentum reversal changes its sign. A state of non-zero angular momentum, for example $\propto r^{|m|}e^{im\theta}e^{-r^2/4s_*}$ at the turn, is therefore orthogonal to its time reverse at all times; for $m=3$ and $10$ both branches survive with probability above $99.998\%$.
+\item A centered Gaussian whose two aspect modes are time-symmetric about different instants, $ht_x=+0.15$ for $\beta_d$ and $-0.15$ for $\beta_{d2}$, has no single instant of time symmetry; both branches survive with probability $0.99999$.
+\item A small admixture of a distant state can make the correlation positive at all times without changing the survival appreciably: $(1-\epsilon)^{1/2}\psi_{\rm nat}+\epsilon^{1/2}\psi_{\rm far}$ with $\epsilon=10^{-3}$ and $C_{\rm far}(-\infty)=+10^6\delta$ has $C(-\infty)\approx+326\,\delta>0$, so $C$ never vanishes, while it survives on both branches with probability above $99.9\%$.
+\end{itemize} %
+Theorem~\ref{thm:rA-real} bounds the variance of a state whose correlation never vanishes, $\max_\pm\rAVar\,\beta_\pm\geq2\rAGain\,\sfloor^2$, which the last example obeys through its distant component; for a non-Gaussian state a large variance does not imply a small probability of survival.
+The theorem therefore covers the states whose correlation never vanishes, which are not all the states without time symmetry, and the Gaussian members of that class survive on both branches only in a few percent of histories (Sec.~\ref{rA:s-conditional}).
+
+Time symmetry of the shape state is thus an assumption about the state at the turn, row~S5 of the scenario table of the paper, which takes the shape in the Gaussian state that is symmetric under time reversal about the turn and has minimal energy variance, centered on a stationary shape: the natural state.
+Nonsingularity does not force this state; it constrains the alternatives to it.
+By Theorem~\ref{thm:rA-real} the instant of symmetry of a time-symmetric state is unique, and by Proposition~\ref{prop:rA-lp} survival on both branches with probability $90\%$ ($99\%$) places it within $0.41$ ($0.31$) Hubble times of the plateau, $1/h$, of the turn, for states whose survival is decided by $D$.
+The floor holds on both branches only for a state that is symmetric about the turn itself: a state that is time-symmetric after the turn can leave the expanding branch below the floor, by a factor $0.120$ in variance at $ht_x=0.25$ (Sec.~\ref{rA:s-conditional}), while by Eq.~\eqref{eq:rA-Gtx} the other branch then carries at least $G(|t_x|)\,\sfloor^2$. %
+A time-symmetric Gaussian centered on the cube keeps both branches with probability $99\%$ only if its outgoing width is below about three times the floor (Sec.~\ref{rA:s-nonlinear}).
+Assumption~\ref{assump:A8} of Sec.~\ref{rA:assumptions} is the special case of this row with the cube as the stationary shape.
+
+\subsection{Time-symmetric beginnings away from the stationary shapes}
+\label{rA:s-beginnings}
+
+The preceding sections center the shape state on the cube.
+A time-symmetric beginning, an instant at which the extrinsic curvature vanishes, $K_{ij}=0$, exists at every shape whose vacuum energy is negative, and away from a stationary shape the anisotropic Casimir stress starts to deform the torus from rest.
+This subsection asks which of these beginnings keep both branches regular, what they leave behind, which exact solutions bound them, and whether a Euclidean geometry can end on them.
+We state the status of each result in words: proved (analytic, within the model), computed (numerical), estimated, or conjectured.
+
+\paragraph{Model and code.}
+The metric is $ds^2=-dt^2+h_{ij}(t)dx^idx^j$ with unit coordinate periods and $K^i{}_j=\tfrac12h^{ik}\dot h_{kj}$.
+The matter is a constant potential $V=3\MPbar^2h^2$, with $h=\rAHeff=0.98949\times6.116\times10^{-6}\,\MPbar$, the vacuum energy of free massless fields, $\rho_C=-F(h)/\pi^2$ with $F(h)=\sum'_{\bm n}w_{\bm n}(\bm n^{\mathsf T}h\bm n)^{-2}$ and $w_{\bm n}=15-45(-1)^{n_1+n_2+n_3}$ (Standard Model plus the static graviton, AAA), and the shape-independent zero-mode energy $Q/L$ with $L^3=\sqrt{\det h}$ and $\fzm=0.30$, whose stress is that of isotropic radiation.
+The Casimir stress is trace-free, $p^i{}_j=-\rho\,\delta^i{}_j+(2/\pi^2)(\partial F/\partial h_{ik})h_{kj}$, and the Bianchi~I equations are
+\begin{equation*}
+\frac{d}{dt}K^i{}_j+({\rm tr}K)K^i{}_j=\frac{V\delta^i{}_j+p^i{}_j}{\MPbar^2},\qquad ({\rm tr}K)^2-{\rm tr}K^2=\frac{2(V+\rho)}{\MPbar^2},
+\end{equation*}
+with $\rho$ and $p$ the radiation-like parts.
+The calculations use a separate implementation of the Ewald sums, with analytic gradients for arbitrary positive $h$, lattice-basis reduction, a fast diagonal version and an exponentially accurate limit for tori with one edge more than nine times longer than the others, and an eighth-order Dormand--Prince integrator at relative tolerance $10^{-9}$.
+It reproduces $Z_{\rm eff}$ at the cube and at the body-centered cubic shape to all digits of Table~\ref{tab:rA-landscape}, the stiffnesses $13.5286$ and $-6.3524$, the cubic history $L=\Lb(\cosh2ht)^{1/2}$ to $5\times10^{-12}$, the linear transfer $m_{11}=10.557$ at $\fzm=0.30$ (Sec.~\ref{rA:s-floor}: $10.554$) and the body of the region $D$ of Sec.~\ref{rA:s-lp-fatemap}: from time-symmetric data the boundary lies at $m_{11}\times0.07519=0.794$ and $m_{11}\times0.0903=0.953$, against $0.794$ and $0.939$ there. %
+A history is classified as inflating in three dimensions if all three principal Hubble rates exceed $0.85\,h$ and the shortest cycle exceeds $6\Lb$, when the Casimir stress is below $10^{-3}V$ and decays as $L^{-4}$; as a collapse if a cycle falls below $0.25$--$0.35\,\Lb$, which in every case followed ends in a crunch; and as lingering otherwise.
+The scripts and their outputs are in the folder \texttt{00\_HANDOFF/20261201\_Claude\_Restructure/research/E9\_beginnings/} of the research tree; the whole study took about $25$ CPU minutes.
+
+\subsubsection{Product solutions}
+\label{rA:s-beg-products}
+
+\paragraph{Stress in the decompactified limits (proved).}
+For two short cycles, a square two-torus of side $b$ times an infinite third direction, boost invariance along the long direction and the vanishing trace give $\rho=-c_2/b^4$, $p_z=+c_2/b^4$ and $p_x=p_y=-c_2/b^4$.
+Only the images within the two-torus contribute, and with $\sum'(m^2+n^2)^{-2}=\tfrac{2\pi^2}3\mathrm G$ and $\sum'(-1)^{m+n}(m^2+n^2)^{-2}=-\tfrac{\pi^2}3\mathrm G$, where $\mathrm G$ is Catalan's constant,
+\begin{equation}
+c_2=\frac1{\pi^2}\bigl[15Z^{(2)}(0)-45Z^{(2)}(\tfrac12,\tfrac12)\bigr]=\frac{2\mathrm G}{3}\Bigl(B+\frac F2\Bigr)=25\,\mathrm G=22.899,
+\label{eq:rA-beg-c2}
+\end{equation}
+with $B=15$ and $F=45$.
+A periodic boson field with two polarizations contributes $2\mathrm G/3$ and an antiperiodic Weyl fermion $\mathrm G/3$, so both statistics give negative energy; in the AAA spin structure the two-torus spanned by two basis vectors is antiperiodic in both directions.
+A square two-torus with one periodic and one antiperiodic direction has $c_2=12.59$, and with two periodic directions $c_2=-18.32$, a positive energy.
+Without the static graviton ($B=14$) the coefficient is $\tfrac{73}3\mathrm G=22.288$, the value of the flat core of Sec.~\ref{rep:v-conditional}. %
+For one short antiperiodic cycle of length $a$ and two infinite directions, $\rho=-c_1/a^4$, $p_{\rm long}=+c_1/a^4$ and $p_{\rm short}=-3c_1/a^4$, with
+\begin{equation}
+c_1=\frac{\pi^2}{45}\Bigl(15+45\times\frac78\Bigr)=11.926;
+\label{eq:rA-beg-c1}
+\end{equation}
+a periodic short cycle gives $c_1=-6.58$, a positive energy. %
+On the three-torus ${\rm diag}(b^2,b^2,a^2)$ the energy density approaches these limits: with $r=a/b$, $-\rho b^4=42.740$, $26.842$, $23.527$, $22.917$ at $r=1$, $2$, $5$, $30$, and $(\rho+p_z)/|\rho|=-1.333$, $-0.299$, $-0.053$, $-1.5\times10^{-3}$. %
+Poisson resummation, checked to $10^{-15}$, gives the approach,
+\begin{equation*}
+\frac{F}{\pi^2}=\frac{c_2}{b^4}+\frac{5\pi}{a^2b^2}+\mathcal O\bigl(e^{-\sqrt2\pi a/b}\bigr)\ \ \text{(rod)},\qquad
+\frac{F}{\pi^2}=\frac{c_1}{a^4}+\frac{15}{2\pi}\,\frac{Z_{3/2}}{ab^3}+\ldots\ \ \text{(slab)},
+\end{equation*}
+with $Z_{3/2}=9.0336$ for the square lattice.
+The power-law terms are the Casimir energies of the boson modes that are constant on the short cycles, two massless $(1+1)$-dimensional scalars per boson field on the long circle; the antiperiodic fermions have no such modes.
+For rods this term violates the null energy condition along the long direction, $\rho+p_z=-10\pi/(a^2b^2)$.
+
+\paragraph{The solutions (proved).}
+The product of two-dimensional de~Sitter space with a static two-torus,
+\begin{equation}
+\begin{gathered}
+ds^2=-dt^2+P^2\cosh^2(\mu t)\,dz^2+B_0^2(dx^2+dy^2),\\
+B_0=\Bigl(\frac{c_2}{V}\Bigr)^{1/4}=675.7\,\MPbar^{-1}=0.9353\,\Lb,\qquad \mu=\sqrt6\,h,
+\end{gathered}
+\label{eq:rA-beg-dS2}
+\end{equation}
+has $G^t{}_t=G^z{}_z=0$ and $G^x{}_x=G^y{}_y=-\mu^2$, and solves the equations with the stress above for $V=c_2/B_0^4$ and $\mu^2=2V/\MPbar^2$. %
+The period $P$ of the long cycle is free: every $P$ gives a locally identical, geodesically complete, time-symmetric solution with $K_{ij}=0$ at $t=0$.
+The solution is exact for the stress of $\mathbb R\times T^2$; on a three-torus with finite $P$ it holds up to the terms above, of relative size $0.69(B_0/P)^2/\cosh^2\mu t$.
+It is the frozen two-torus of Ref.~\cite{Zhang:2026gva}, here with the Standard Model coefficient.
+The two-torus must be the antiperiodic square: a search over two-torus shapes from $40$ starting points finds no other stationary point of $c_2$ for this spin structure, and since the shape Laplacian of $c_2$ equals $2c_2>0$, every such solution is unstable in the shape of the two-torus.
+A tilt of the long cycle against the two-torus is a flat direction.
+
+The product of three-dimensional de~Sitter space with a static circle,
+\begin{equation}
+\begin{gathered}
+ds^2=-dt^2+a_0^2dw^2+e^{2\nu t}(b_x^2dx^2+b_y^2dy^2),\\
+a_0=\Bigl(\frac{3c_1}{V}\Bigr)^{1/4}=755.4\,\MPbar^{-1}=1.0457\,\Lb,\qquad \nu=\sqrt2\,h,
+\end{gathered}
+\label{eq:rA-beg-dS3}
+\end{equation}
+has $\rho_C=-V/3$ and $\nu^2=2V/3\MPbar^2$. %
+With torus sections it has no instant of time symmetry: a surface with $K_{ij}=0$ would need $\rho_C=-V$, and there the short cycle accelerates inward, $\ddot a/a=(p_{\rm short}-\rho)/\MPbar^2=-2V/\MPbar^2$.
+The flat slicing covers half of de~Sitter space, the two long cycles shrink to zero in the past at finite affine distance, and on the three-torus the product form fails when they become comparable to $a_0$; the solution occurs only as the asymptotic state of the boundary histories below.
+
+In the model of this report the zero-mode energy density $Q/(ab^2)^{4/3}$ falls off relative to $c_2/b^4$ as the long cycle grows, so the product solutions have the free-field coefficients $c_2$ and $c_1$ and are reached only asymptotically.
+The zero-mode radiation obeys the null energy condition, $\rho+p_z=\tfrac43\rho_{\rm zm}>0$, and by the lemma below it pushes the two-torus toward collapse; this ends the surviving rods at $c/a=2.03$ (Sec.~\ref{rA:s-beg-set}).
+Beyond the model, the leading-order zero-mode quantum mechanics is self-consistent while its gaps, $1.2$--$1.5/L$, lie below the lowest non-zero mode, $2\pi/l_{\max}$, that is for elongations below about $10$.
+For longer tori the modes constant on the two-torus form a $(1+1)$-dimensional gauge--Higgs theory whose vacuum stress is boost invariant; we estimate that it changes $c_2$ by $1$--$3\%$, of relative order $g^2$ times the number of fields over $8\pi c_2$, and that the holonomy masses of order $g/b$ suppress the finite-length term of every boson except the graviton, which lowers its coefficient from $5\pi$ to $\pi/3$.
+None of the conclusions below depends on this estimate.
+
+\begin{rAlemma}[Short cycles at an extremum]\label{lem:rA-beg-short}
+For $ds^2=-dt^2+a^2dz^2+b^2(dx^2+dy^2)$, at every instant with $\dot b=0$,
+\begin{equation*}
+\frac{\ddot b}b=-\frac{(\rho+p_z)_{\rm tot}}{2\MPbar^2}.
+\end{equation*}
+The potential drops out, and the two short cycles can pass through a minimum only if the matter other than $V$ violates the null energy condition along the long cycle.
+\end{rAlemma}
+
+\begin{rAproof}
+The constraint is $2H_aH_b+H_b^2=\rho_{\rm tot}/\MPbar^2$ and the $zz$ equation is $2\ddot b/b+H_b^2=-p_{z,{\rm tot}}/\MPbar^2$.
+At $\dot b=0$ the constraint gives $\rho_{\rm tot}=0$, and the $zz$ equation, with $\rho_{\rm tot}=0$ added, gives the result.
+\end{rAproof}
+
+The vacuum of $\mathbb R\times T^2$ saturates the null energy condition along the long cycle, the finite-length boson term violates it, and the zero-mode radiation and the kinetic energy of the inflaton satisfy it, so that they make every stationary point of $b$ a maximum.
+More generally, for data with $K_{ij}=0$ on a diagonal torus $\ddot a_i/a_i=(p_i-\rho)/\MPbar^2$, and the volume always starts to grow, $\sum_i\ddot a_i/a_i=2V/\MPbar^2$.
+
+\paragraph{Stability.}
+For the area of the two-torus in Eq.~\eqref{eq:rA-beg-dS2}, $b=B_0(1+u)$, the $zz$ equation gives $\ddot u=\mu^2u$, with rates $\pm2.449\,h$, and the linearized constraint, $2H_a\dot u=2\mu^2u$ with $H_a=\mu\tanh\mu t$, allows only $u=u_1\sinh\mu t$ (proved): a homogeneous perturbation of the area expands the two-torus on one branch and collapses it on the other.
+With $y=b^{3/2}$ the exact equation is $\ddot y=(3/4\MPbar^2)(Vy-c_2y^{-5/3})$, motion in a potential with a single maximum at $B_0$: below it the two-torus collapses in finite time, above it $b$ grows as $e^{ht}$ and the universe inflates in three dimensions.
+For the shape of the two-torus, with $b_x/b_y=e^l$ (rectangular) or a shear of geodesic length $l$ (rhombic), $\ddot l+H_a\dot l=(c_{2,ll}/c_2)\mu^2l$, and we computed $c_{2,ll}/c_2=+4.4509$ and $-2.4509$, which sum to $2$ as the trace identity requires.
+The rectangular mode is unstable, with the late-time rate $\tfrac\mu2(\sqrt{1+4\times4.4509}-1)=1.668\,\mu=4.086\,h$; the rhombic mode is a damped oscillation, $\mu(-\tfrac12\pm1.48\,i)$.
+Periodic bosons alone give $1.179\,\mu$ and antiperiodic fermions alone $1.940\,\mu$, the values $1.18$ and $1.94$ of Ref.~\cite{Zhang:2026gva}. %
+For the radius of the circle in Eq.~\eqref{eq:rA-beg-dS3}, $a=a_0(1+u)$ gives $\ddot u+2\nu\dot u-6\nu^2u=0$, with rates $\nu(-1\pm\sqrt7)=+2.327\,h$ and $-5.156\,h$ (proved); the shape of the two inflating cycles and the tilts are frozen by friction.
+The product with a circle thus has one unstable direction and the product with a two-torus two.
+After the instability (computed with the exact equations of the decompactified limits) the static cycles either collapse in finite time, about $2.7/h$ for a perturbation of $10^{-3}$, or the universe inflates in three dimensions with a frozen ratio
+\begin{gather*}
+\Bigl(\frac ab\Bigr)_{\rm final}=0.4082\,\frac{P}{B_0}\,\frac1{u_1}\quad\text{(two-torus)},\\
+\Bigl(\frac ba\Bigr)_{\rm final}=0.577\,\frac{b_i}{a_0}\,u_0^{-\nu/s_+},\qquad\frac\nu{s_+}=\frac1{\sqrt7-1}=0.6076\quad\text{(circle)},
+\end{gather*}
+where $u_0$ is the growing amplitude when the long cycles have the size $b_i$.
+The product with a two-torus is nonsingular on both branches for every $P$, but it is an exact, unstable solution of measure zero that never inflates in three dimensions; the product with a circle is not complete by itself.
+
+\subsubsection{The surviving set}
+\label{rA:s-beg-set}
+
+Data with $K_{ij}=0$ at a shape $G$ exist if and only if the total vacuum energy is negative, $Z_{\rm eff}(G)>\fzm Z_{\rm eff}(\rAone)$, and the size at the turn is then $L^4=\Lb^4[Z_{\rm eff}(G)-\fzm Z_{\rm eff}(\rAone)]/[(1-\fzm)Z_{\rm eff}(\rAone)]$ (proved); the two branches are mirror images.
+Every history we evolved ended in one of four ways: three-dimensional inflation with a frozen shape, a crunch, one cycle frozen at $a_0$ with the other two inflating, or two cycles frozen at $B_0$.
+The last two occur only on the boundary of the first set, which we call the surviving set $S$.
+
+\paragraph{The aspect plane.}
+For orthorhombic tori we write $\bm\beta=\rho(\cos\theta,\sin\theta)$ in the plane $(\beta_d,\beta_{d2})$, with $\theta$ measured as in Sec.~\ref{rA:s-lp-fatemap}: one edge is short (slab) at $\theta=90^\circ$, $210^\circ$ and $330^\circ$ and long (rod) at $30^\circ$, $150^\circ$ and $270^\circ$, and along an axis the edge ratio is $c/a=e^{\mp\sqrt{3/2}\,\rho}$.
+Along every ray the fate changes once, at the radius of Table~\ref{tab:rA-beg-aspect}.
+In edge ratios at the turn, the benchmark set contains tori with one edge at most $8.8\%$ shorter than the other two, $c/a>0.912$, or at most $2.03$ times longer, $c/a<2.031$.
+Along a rod axis the tip of the spike, $\rho=0.579$ at the turn, corresponds to outgoing linear amplitudes $m_{11}\times0.579\approx6.1$ on both branches, far outside the region $D$ of Sec.~\ref{rA:s-lp-fatemap}, which was mapped for amplitudes on the other branch of at most a few floors: these classical histories with large and nearly equal amplitudes on both branches survive outside $D$. %
+The set is a three-pointed star: a body of radius $0.075$--$0.09$ with a thin spike along each rod axis, whose half-width in $\beta_d$ falls rapidly with the elongation (Table~\ref{tab:rA-beg-spike}). %
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{15.C}\renewcommand{\theHtable}{rA.15.C}
+\centering
+\caption{Boundary radius $\rho$ of the surviving set $S$ of time-symmetric beginnings in the aspect plane, $\bm\beta=\rho(\cos\theta,\sin\theta)$, for the benchmark ($\fzm=0.30$) and for free fields; $\theta=90^\circ$ is a slab axis and $\theta=30^\circ$ a rod axis. For free fields no boundary was found along the rod axis up to $\rho=6$. This table is numbered within Sec.~\ref{rep:quantum-shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-beg-aspect}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccccccc}
+\toprule
+$\theta$ ($^\circ$) & 90 & 80 & 70 & 60 & 50 & 45 & 40 & 35 & 32.5 & 31 & 30\\
+\midrule
+$\fzm=0.30$ & 0.0752 & 0.0766 & 0.0812 & 0.0903 & 0.1073 & 0.1215 & 0.1439 & 0.1868 & 0.2333 & 0.2967 & 0.5786\\ %
+free fields & 0.1289 & 0.1315 & 0.1396 & 0.1558 & 0.1866 & 0.2131 & 0.2560 & 0.3433 & 0.4466 & 0.6036 & ---\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{15.D}\renewcommand{\theHtable}{rA.15.D}
+\centering
+\caption{Half-width in $\beta_d$ of the rod spike of the surviving set against the edge ratio $c/a$ at the turn, for the benchmark ($\fzm=0.30$, upper part) and for free fields (lower part). This table is numbered within Sec.~\ref{rep:quantum-shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-beg-spike}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+$c/a$ & 1.06 & 1.13 & 1.28 & 1.44 & 1.63 & 1.84 & 1.96 & 2.01\\
+half-width & 0.058 & 0.037 & 0.014 & $5.0\times10^{-3}$ & $1.5\times10^{-3}$ & $2.4\times10^{-4}$ & $3.5\times10^{-5}$ & $4.4\times10^{-6}$\\ %
+\midrule
+$c/a$ & 1.13 & 1.44 & 1.84 & 3.40 & 6.28 & 11.6 & 21.4 & 39.4\\
+half-width & 0.093 & 0.036 & 0.016 & $2.3\times10^{-3}$ & $3.1\times10^{-4}$ & $4.0\times10^{-5}$ & $5.2\times10^{-6}$ & $6.4\times10^{-7}$\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+For free fields and constant $V$ every tetragonal rod survives, as tested up to $c/a=1554$: the spike reaches infinite elongation, where it ends on the exact product~\eqref{eq:rA-beg-dS2}, and its half-width falls as $0.14\,r_0^{-3.34}$ with $r_0=c/a$.
+Both facts follow from the product solutions.
+The area mode starts at $u(0)=(5\pi/4c_2)/r_0^2$ and is driven by the finite-length boson term, so its growing amplitude is $\epsilon_g=(\pi/2)(5\pi/4c_2)/r_0^2=0.2694/r_0^2>0$; the two-torus leaves after $\mu t=\ln(2/\epsilon_g)$, and a rectangular offset, which grows as $e^{1.668\mu t}$, must stay below about $0.88\,\epsilon_g^{1.668}$.
+The frozen ratio of a surviving tetragonal rod is $(c/a)_{\rm final}=0.4082\,r_0/\epsilon_g=1.515\,r_0^3$, which the integration reproduces at $r_0=457$ and $1554$.
+In the benchmark the zero-mode radiation reverses the sign of the push beyond $c/a=2.031$, where the two-torus collapses on both branches.
+
+\paragraph{The boundary.}
+Approaching the boundary on the slab side at a distance $d$ in $\beta$, the frozen ratio of the short to the long edges scales as $d^{0.606}$ ($\fzm=0.30$) and $d^{0.601}$ (free fields), against the exponent $1/(\sqrt7-1)=0.6076$ of the product with a circle.
+The history at $d=10^{-6}$ holds its short edge at $1.04573\,\Lb$ ($a_0=1.04569\,\Lb$), with the Hubble rate $1.4137\,h$ of the long edges ($\sqrt2\,h=1.4142\,h$), for two Hubble times.
+At the tip of a rod spike ($\fzm=0.30$, $\beta_{d2}=-0.5786$) the frozen ratio of the long to the short edges scales as $d^{-0.991}$, against $-1$ for the product with a two-torus; the history at $d=10^{-6}$ holds both short edges at $0.93523$--$0.93536\,\Lb$ ($B_0=0.93531\,\Lb$), with the Hubble rate $2.4493\,h$ of the long edge ($\sqrt6\,h=2.4495\,h$). %
+The product with a circle, which has a single unstable direction, is therefore the generic boundary state between survival and crunch, and the product with a two-torus sits at the tips of the spikes.
+The surviving set reaches the product solutions through its boundary, not through its interior, and the frozen anisotropy diverges as the boundary is approached.
+
+\paragraph{Angle directions and the body-centered cubic shape.}
+Along the rhombohedral family, with equal edges and a common angle $\alpha$ ($60^\circ$ is the face-centered cubic lattice, $90^\circ$ the cube and $109.47^\circ$ the body-centered cubic lattice), $Z_{\rm eff}$ is largest at the cube and smallest at the body-centered cubic shape.
+The surviving set contains the interval $56.75^\circ<\alpha<111.61^\circ$ (free fields: from below $56^\circ$ to $112.86^\circ$), with the cube, the face-centered and the body-centered cubic lattices (Table~\ref{tab:rA-beg-rhombo}).
+A beginning between the cube and the body-centered cubic shape rolls toward the cube, overshoots and freezes; beyond the body-centered cubic shape the cycle along $(1,1,1)$ collapses.
+At the cube a single edge angle, $G=e^{2sX_{12}}$, survives for $s<0.381$, an edge angle between $60.5^\circ$ and $119.5^\circ$, and small angle offsets are multiplied by $m_{11}(T_2)=-0.307$ on each branch.
+Near the body-centered cubic shape, with $s$ the strain of the conventional cell, shear offsets are amplified by $6.21$ ($\kappa=13.39$); the boundary lies at $s=0.106$ along the trigonal shear that leads away from the cube, at $0.141$ for two equal shears and beyond $0.30$ for a single shear, and there is none along the trigonal shear that leads to the cube.
+Along the stable aspect directions, the Bain path, survival extends to $s=0.59$--$0.61$; beyond it the zero-mode energy nearly cancels the vacuum energy and the volume recollapses at once, and slightly further out the turning point ceases to exist.
+For $36$ random shapes with five-dimensional $|\bm\beta|=0.11$ about the cube the fate agrees in every case with the rule that the aspect part must lie inside the star of Table~\ref{tab:rA-beg-aspect}: survivors reach $0.94$ of the boundary radius and crunches begin at $1.05$. %
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{15.E}\renewcommand{\theHtable}{rA.15.E}
+\centering
+\caption{Time-symmetric beginnings along the rhombohedral family (equal edges, common angle $\alpha$) for the benchmark ($\fzm=0.30$): angle $\alpha$ at the turn and the frozen angle after three-dimensional inflation; ``crunch'' marks a collapse on both branches. This table is numbered within Sec.~\ref{rep:quantum-shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-beg-rhombo}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+$\alpha$ at the turn ($^\circ$) & 56 & 58 & 60 & 65 & 70 & 80 & 88 & 92\\
+frozen $\alpha$ ($^\circ$) & crunch & 116.3 & 111.5 & 104.6 & 100.2 & 94.0 & 90.65 & 89.43\\ %
+\midrule
+$\alpha$ at the turn ($^\circ$) & 100 & 105 & 108 & 109.47 & 110 & 111 & 112 & \\
+frozen $\alpha$ ($^\circ$) & 88.63 & 92.33 & 101.27 & 109.47 & 112.75 & 118.08 & crunch & \\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+The surviving set is therefore not a small neighbourhood of a stationary shape.
+On the families tested it is a connected region, thin in the two aspect directions of the cube ($0.075$--$0.09$, with spikes to $0.58$) and wide in the three angle directions ($0.38$ in $s$, or $30^\circ$), which contains the cube, the face-centered cubic point of the rhombohedral family and the body-centered cubic shape.
+In five dimensions this is established on the invariant families and on one random shell; that $S$ is connected and bounded by the stable manifold of the product with a circle throughout the five-dimensional shape space is conjectured.
+
+\paragraph{Frozen shapes of the survivors.}
+Aspect offsets grow, linearly by $m_{11}=10.55$ ($6.30$ for free fields) and more near the boundary.
+Along the tetragonal axis an edge ratio at the turn of $0.976$, $0.941$, $0.929$ and $0.918$ freezes at $0.752$, $0.403$, $0.283$ and $0.141$ on the slab side, and $1.063$, $1.130$, $1.278$, $1.444$ and $1.845$ freeze at $1.73$, $2.72$, $6.17$, $13.9$ and $119$ on the rod side.
+At $0.5$, $0.9$ and $0.97$ of the boundary radius on the slab axis the frozen $|\bm\beta|$ is $0.49$, $1.41$ and $2.02$.
+The frozen edge ratios stay within a factor $2$ only for $-0.066<\beta_{d2}<0.040$ on the tetragonal axis, that is for edges within about $5$--$8\%$ of each other at the turn.
+Angle offsets shrink and change sign, by the factor $-0.307$, except near the body-centered cubic shape. %
+
+\subsubsection{Quantum states centered away from the cube}
+\label{rA:s-beg-quantum}
+
+A time-symmetric state has a real wave function at the turn and hence zero mean momentum, but its mean shape $\bm\beta_c$ is free.
+For a Gaussian of optimal width, $\rAVar\,\beta=(m_{12}/m_{11})\delta$ or $0.00695$ rms per aspect mode, the outgoing linear amplitudes on the two branches are independent, each normal with mean $m_{11}\bm\beta_c$ and variance $\sfloor^2$, $\sfloor=0.1037$.
+In the body of $S$, where the fate is decided by the outgoing amplitude, the two-branch survival is $S_2=P(\bm X\in D)^2$ with the region $D$ of Sec.~\ref{rA:s-lp-fatemap}.
+It reaches $90\%$ ($99\%$) for $|\bm\beta_c|\leq0.059$ ($0.050$) on a slab axis, $0.070$ ($0.058$) at $60^\circ$ and $0.085$ ($0.073$) at $45^\circ$.
+Direct truncated Wigner sampling with the nonlinear equations at $\bm\beta_c=0.055$ on the slab axis gives $S_2=0.979$ (Wilson $95\%$ interval $0.927$--$0.994$), against $0.963$ from $P(\bm X\in D)^2$.
+On a rod axis the fate depends on both amplitudes, and direct sampling with $80$ paired draws gives $S_2=1.000$, $0.963$, $0.838$, $0.450$ and $0.225$ at $\beta_c=-0.10$, $-0.15$, $-0.20$, $-0.25$ and $-0.30$ ($c/a=1.13$ to $1.44$); the $90\%$ level is crossed near $\beta_c=-0.18$, $c/a=1.25$.
+In the angle directions the classical margin, $0.38$, is sixty times the quantum width, so survival does not confine the mean angles. %
+A time-symmetric Gaussian state therefore survives on both branches with probability $90\%$ if and only if its mean aspect offset lies in a rounded triangle of radius $0.059$--$0.085$, which extends to $0.18$ toward the rods.
+Within this set the classical part of the frozen shape, $m_{11}\bm\beta_c$ and its nonlinear continuation, exceeds the quantum floor as soon as $|\bm\beta_c|>0.01$.
+
+The product solutions cannot be the center of a surviving state.
+For the product with a two-torus the rectangular mode has outgoing amplitudes on the two branches that are conjugate, by the argument of Eq.~\eqref{eq:rA-XYcomm} applied to $\ddot l+H_a\dot l=4.45\mu^2l$, and in the exact solution any non-zero amplitude ends in collapse, so no state survives on both branches.
+With a finite long cycle (free fields, constant $V$) the surviving range of $\gamma=l/2$, $0.88\,\epsilon_g^{1.668}$, is $0.20$, $4.0\times10^{-3}$, $4.1\times10^{-5}$ and $2.3\times10^{-7}$ of the natural width $\sigma_\gamma=[4\MPbar^2B_0^2P\times2.11\,\mu]^{-1/2}$ at $r_0=5$, $20$, $100$ and $627$.
+The area mode is not an independent degree of freedom: $u_1$ is conjugate to the length $P$ of the long cycle, $[P,u_1]=-i/(2\MPbar^2B_0^2\mu)$, so $\Delta P\,\Delta u_1\geq0.037$ in Planck units, while survival on both branches needs $|u_1|<\epsilon_g$; at $r_0=627$, where $\epsilon_g=6.8\times10^{-7}$, this requires $\Delta P>0.13\,P$. %
+
+\subsubsection{Stationary shapes and the Weyl curvature}
+\label{rA:s-beg-weyl}
+
+Nonsingularity confines the mean shape without fixing it: aspect offsets up to $0.06$--$0.08$ and angle offsets up to tens of degrees are allowed, and such offsets leave a classical anisotropy, $m_{11}\bm\beta_c$ for the aspect modes and $-0.31$ times the offset for the angle modes, on top of the quantum spread.
+The floor $\sfloor$ is therefore a lower bound on the outgoing spread of every time-symmetric state, whatever its mean, and the fossil of Sec.~\ref{rA:s-fossil}, with sides that typically differ by $16$--$18\%$, belongs to a state whose mean shape is the cube to better than $0.01$.
+A condition that selects the stationary shapes exists (proved).
+At an instant with $K_{ij}=0$ the magnetic part of the Weyl tensor of a homogeneous torus vanishes and its electric part is $E_{ij}=-\pi_{ij}/2\MPbar^2$, with $\pi_{ij}$ the trace-free part of the Casimir stress, which vanishes if and only if the shape is stationary.
+Isotropic stress at the turn, equivalently vanishing Weyl curvature at the beginning, a shape that like the volume is at rest and unaccelerated, therefore selects exactly the stationary shapes: in the searched range the cube and the body-centered cubic shape, the only shapes whose symmetry forces stationarity (Sec.~\ref{rA:sh-landscape}).
+The condition is a symmetry condition on the beginning in the sense of Penrose's Weyl-curvature hypothesis~\cite{Penrose:1980ge}; it does not follow from nonsingularity, and the paper states it with the time symmetry of the state as a scenario assumption (row~S5 of its scenario table).
+
+\subsubsection{The Euclidean hemisphere}
+\label{rA:s-beg-euclid}
+
+Section~\ref{rA:s-euclid} shows that the Euclidean continuation of the cubic turning point is singular.
+A smooth real cap exists for an elongated torus.
+For $ds^2=d\varrho^2+f(\varrho)^2d\theta^2+B(\varrho)^2(dy^2+dz^2)$, with $\theta$, $y$ and $z$ of unit period, and with the continuation of the stress of $\mathbb R^2\times T^2$, $T^\varrho{}_\varrho=T^\theta{}_\theta=+c_2/B^4=-T^y{}_y=-T^z{}_z$, the Euclidean Einstein equations read
+\begin{gather*}
+\Bigl(\frac{B'}B\Bigr)^2+\frac{2f'B'}{fB}=\frac{c_2/B^4-V}{\MPbar^2},\qquad
+\frac{2B''}B+\Bigl(\frac{B'}B\Bigr)^2=\frac{c_2/B^4-V}{\MPbar^2},\\
+\frac{f''}f+\frac{B''}B+\frac{f'B'}{fB}=-\frac{V+c_2/B^4}{\MPbar^2}.
+\end{gather*}
+They are solved by $B=B_0$ and $f=(2\pi/\mu)\sin\mu\varrho$ (proved): a hemisphere of radius $1/\mu=\MPbar/\sqrt{2V}$ times a two-torus of side $B_0$, smooth at the pole, where $f'=2\pi$ and the capped cycle carries antiperiodic fermions, as in AAA, and with $K_{ij}=0$ at the equator.
+The two-dimensional Einstein--Hilbert term is topological, and the action is
+\begin{equation}
+I_E=-2\pi\MPbar^2B_0^2=-2\pi\MPbar^2\Bigl(\frac{c_2}V\Bigr)^{1/2}=-2.87\times10^6
+\label{eq:rA-beg-IE}
+\end{equation}
+for $c_2=25\mathrm G$ ($-2.83\times10^6$ for $\tfrac{73}3\mathrm G$). %
+
+\emph{Uniqueness (proved).}
+The second equation is autonomous; with $y=B^{3/2}$ it is motion in a potential well with its minimum at $B_0$.
+At any point with $B'=0$ and finite $f$ the first equation gives $B=B_0$, and then $B$ is constant.
+A surface with $K_{ij}=0$ therefore exists only for the hemisphere.
+For $B(0)\neq B_0$, $B$ oscillates and $f$ returns to zero exactly where $B'$ next vanishes, with $f'\neq-2\pi$: a compact geometry with a conical point and no surface of vanishing extrinsic curvature (at $f'=0$, $B'/B=+1.07$, $+0.145$, $-0.140$ and $-2.56\sqrt V$ for $B(0)/B_0=0.5$, $0.9$, $1.1$ and $2$).
+
+\emph{The equator is not cubic.}
+The capped cycle has the length $2\pi/\mu=4.24\times10^5\,\MPbar^{-1}$ at the equator, $627.3$ times the side of the two-torus: the hemisphere continues to the elongated beginning~\eqref{eq:rA-beg-dS2} with $P=2\pi/\mu$. %
+
+\emph{No smooth real cap for the cubic turning point.}
+Within this form of the metric this is the uniqueness statement.
+More generally, on a smooth cap $f'(0)=2\pi$ and $f'=0$ at an equator with $K_{ij}=0$, so if the sectional curvature of the $(\varrho,\theta)$ plane is at most $K_{\max}$, Sturm comparison gives $f_{\rm eq}\geq2\pi/\sqrt{K_{\max}}$ (proved); the hemisphere saturates this with $K_{\max}=\mu^2$.
+Capping a cycle of length $\Lb=722\,\MPbar^{-1}$ needs $K_{\max}\geq(2\pi/\Lb)^2=7.6\times10^{-5}\,\MPbar^2$, which is $3.4\times10^5$ times $2V/\MPbar^2$, the curvature that the stress supplies unless a cycle is of Planck size (estimated).
+The singular Euclidean continuation of Sec.~\ref{rA:s-euclid} therefore stands, and it selects no state.
+With a sloping potential the inflaton cannot be at rest both at the pole and at the equator, so on the plateau the solution is an approximate saddle, slightly complex, with the same action to relative order $\epsilon_V$.
+
+\emph{Lorentzian fate of the elongated beginning.}
+With constant $V$ and free fields (computed) the area mode grows with the amplitude $\epsilon_g=0.2694/r_0^2=6.8\times10^{-7}$, the two-torus leaves after about $6$ Hubble times, and the frozen ratio is $1.515\,r_0^3=3.7\times10^8$; the boost is $0.408/u_1$, and no independent quantum fluctuation of $u$ sets it, because the constraint makes a homogeneous area perturbation odd in time.
+With a rolling inflaton the equilibrium size $(c_2/V)^{1/4}$ grows as $V$ falls, and the two-torus is left on the collapsing side: on the plateau time-symmetric rods survive only for $r_0<r_c=95$ at $\phi_b=5.58\,\MPbar$ ($\epsilon_V=1.5\times10^{-4}$), $203$ at $6.5\,\MPbar$ and $462$ at $7.5\,\MPbar$, close to the linear estimate $r_c=1.374/\sqrt{\epsilon_V}$.
+At the benchmark the Euclidean value $627$ lies far beyond $r_c$, and the two-torus collapses on both branches; with the zero-mode radiation of the benchmark it collapses on both branches for every $r_0>2.03$.
+The quantum spread of the rectangular mode exceeds its surviving range by a factor of more than $10^6$ (Sec.~\ref{rA:s-beg-quantum}), and we estimate the probability of survival on both branches at about $10^{-13}$. %
+
+\emph{Weights.}
+For the hemisphere $e^{-2I_E}=e^{+5.74\times10^6}$.
+The cubic turning point has no real smooth section, and its formal homogeneous action under the barrier is $|I|=2\sqrt3\,\MPbar\sqrt C\,\Lb\int_0^1(1-x^4)^{1/2}dx=5.244\,\MPbar^2\Lb^3h=1.20\times10^4$.
+A no-boundary weight would therefore favor the elongated over the cubic beginning by $e^{5.7\times10^6}$, and since $-2I_E\propto V^{-1/2}$ it would favor the lowest $V$: each $e$-fold of inflation costs a factor $e^{-2|I_E|\epsilon_V}=e^{-863}$, the familiar preference of this weight for little inflation.
+A universe that left the phase~\eqref{eq:rA-beg-dS2} and then inflated in three dimensions is locally isotropic, since the shear decays as $e^{-3ht}$, and a cycle $10^8$ times longer than the others cannot be told from an infinite direction; the absence of matched circles requires only that the two short cycles exceed $0.985\,\dLSS$, which needs the same number of $e$-folds as for the cube, since $B_0=0.936\,\Lb$.
+Observation alone therefore does not exclude the elongated beginning; its dynamics does, because on the plateau its classical history collapses on both branches and the quantum spread of the shape of the two-torus makes survival on both branches negligible.
+The hemisphere is a saddle whose Lorentzian section is not a nonsingular universe, and its weight is not a weight for a universe like ours.
+
+\subsubsection{Status and open computations}
+\label{rA:s-beg-status}
+
+Proved within the model: the stress coefficients and their approach, the two product solutions, the lemma on the short cycles, the linear rates of the area and radius modes and the restriction of the area mode to $u_1\sinh\mu t$, the existence and the size of time-symmetric data, the hemisphere with its action and its uniqueness, the curvature bound on a cap, and the Weyl criterion.
+Computed: the Hessian of the two-torus and its single stationary point, the surviving sets, the scaling exponents at the boundary, the frozen shapes, the two-branch survival of displaced states and the inflaton threshold $r_c$.
+Estimated: the vacuum energy of the two-dimensional zero modes on long tori and the survival probability $10^{-13}$ of the elongated beginning.
+Conjectured: that $S$ is connected and bounded by the stable manifold of the product with a circle throughout the five-dimensional shape space, and that no complex saddle has a cubic turning surface.
+Four computations remain open: a five-dimensional map of the boundary of $S$ about the cube and the body-centered cubic shape (bisection along $2000$ random directions, about $2.5$ core hours); the two-branch survival of displaced states including the angle modes and the body-centered cubic shears (truncated Wigner with $2048$ draws at $50$ centers, about $57$ core hours); the ground-state energy of the gauge--Higgs modes constant on the two short cycles of elongated tori, as a function of the elongation from $1$ to $30$, which decides whether the rod spikes end at $c/a=2$ or continue as for free fields; and the complex saddles of a disk times a two-torus with a cubic turning surface.

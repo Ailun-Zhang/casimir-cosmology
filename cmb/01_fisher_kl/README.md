@@ -31,7 +31,7 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number (id) | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. VIII B; PRD App. F (covariance) | KL D_TE, D_T of the free fossil at 1.07 (end-to-end check) | `checks/kl_quick.json` : `D_TE_fresh_fresh`, `D_T_fresh_fresh` | `04_calculations/results/20261011_claude_followup/C75/C75_results.json` : `validation/fresh_vs_cached/s1.07_free_fossil` |
-| PRD Sec. VIII B | Fisher σ(β_E) = 0.023 / 0.073 / 0.25 at L₀ = 1.05 / 1.1 / 1.2 (CMB-23, v11 values) | `r5/obs_fisher/C59_shape_fisher.json` (`--full`) | `.../20261009_claude_R5/obs_fisher/C59_shape_fisher.json` |
-| PRD Sec. VIII B (v11 comparison) | v11 window 1.093–1.133 for the typical fossil, circle bound 1.0931 (CMB-06, 22) | `fu/C75/C75_summary.json` : `per_sigma/*` | `.../C75/C75_summary.json` |
-| PRD App. F | transfer-table metadata, low-k fix | `r5/obs_fisher/C59_transfer.json` | `.../obs_fisher/C59_transfer.json` |
+| PRD Sec. VI B; report Sec. 17.3 (covariance) | KL D_TE, D_T of the free fossil at 1.07 (end-to-end check) | `checks/kl_quick.json` : `D_TE_fresh_fresh`, `D_T_fresh_fresh` | `04_calculations/results/20261011_claude_followup/C75/C75_results.json` : `validation/fresh_vs_cached/s1.07_free_fossil` |
+| report Sec. 17.3 | Fisher σ(β_E) = 0.023 / 0.073 / 0.25 at L₀ = 1.05 / 1.1 / 1.2 (CMB-23, v11 values) | `r5/obs_fisher/C59_shape_fisher.json` (`--full`) | `.../20261009_claude_R5/obs_fisher/C59_shape_fisher.json` |
+| PRD Sec. VI B (v11 comparison) | v11 window 1.093–1.133 for the typical fossil, circle bound 1.0931 (CMB-06, 22) | `fu/C75/C75_summary.json` : `per_sigma/*` | `.../C75/C75_summary.json` |
+| report Sec. 17.3 | transfer-table metadata, low-k fix | `r5/obs_fisher/C59_transfer.json` | `.../obs_fisher/C59_transfer.json` |

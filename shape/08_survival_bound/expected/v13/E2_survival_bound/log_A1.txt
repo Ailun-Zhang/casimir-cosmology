@@ -1,0 +1,11 @@
+scan: 12 specs, 12 todo
+  8/12  91 s
+scan done in 162 s wall
+bisect: 48 specs, 48 todo
+  8/48  31 s
+  16/48  54 s
+  24/48  88 s
+  32/48  121 s
+  40/48  157 s
+  48/48  203 s
+bisect done in 203 s wall

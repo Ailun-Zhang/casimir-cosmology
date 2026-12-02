@@ -18,7 +18,7 @@
    {
     "id": "C137",
     "what": "C137 shape gate",
-    "paper": "PRD App. E 2",
+    "paper": "PRD App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "C137b",
     "what": "C137b best case",
-    "paper": "PRD App. E 2",
+    "paper": "PRD App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "C137c",
     "what": "G(t_x) table",
-    "paper": "PRD Eq. eq:s-Gtx; App. E 2; report Table 24",
+    "paper": "PRD Eq. eq:s-Gtx; App. C 2; report Table 24",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -83,7 +83,7 @@
    {
     "id": "natural_over_floor",
     "what": "natural state / floor = 1.000485",
-    "paper": "PRD Sec. VII D (FLOOR-10)",
+    "paper": "PRD Sec. IV D (FLOOR-10)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -97,7 +97,7 @@
    {
     "id": "C153_linear",
     "what": "D125 linear layer",
-    "paper": "PRD Sec. VII C–D; App. E 2",
+    "paper": "PRD Sec. IV C-D; App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -114,7 +114,7 @@
    {
     "id": "K_19p32",
     "what": "K(19.3237) = 24.5630",
-    "paper": "PRD App. E 2 (FLOOR-02)",
+    "paper": "PRD App. C 2 (FLOOR-02)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -128,7 +128,7 @@
    {
     "id": "Ginf",
     "what": "G(inf) = 2 calG = 1348.5",
-    "paper": "PRD Sec. VII D (TX-07)",
+    "paper": "PRD Sec. IV D (TX-07)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -142,7 +142,7 @@
    {
     "id": "C153_nl_summary",
     "what": "run01 analysis (S2 grid, t_*, families)",
-    "paper": "PRD Sec. VII D; report Table 25 (Sec. 15)",
+    "paper": "PRD Sec. IV D; report Table 25 (Sec. 15)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -173,7 +173,7 @@
    {
     "id": "C153_run02",
     "what": "run02 analysis (N = 2048)",
-    "paper": "PRD Sec. VII D, F; report Sec. 15",
+    "paper": "PRD Sec. IV D, E; report Sec. 15",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -190,7 +190,7 @@
    {
     "id": "tstar99",
     "what": "t_*(99%) = 0.237/h",
-    "paper": "PRD Sec. VII D (TX-19)",
+    "paper": "PRD Sec. IV D (TX-19)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -204,7 +204,7 @@
    {
     "id": "tstar90_logit",
     "what": "t_*(90%) logistic = 0.352/h (0.355 from the run02/run01 node interpolation, D125 table A3)",
-    "paper": "PRD Sec. VII D (TX-20)",
+    "paper": "PRD Sec. IV D (TX-20)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -218,7 +218,7 @@
    {
     "id": "tstar99_next",
     "what": "next-order t_*(99%) = 0.265/h",
-    "paper": "PRD Sec. VII D (TX-22)",
+    "paper": "PRD Sec. IV D (TX-22)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -349,7 +349,7 @@
    {
     "id": "C137",
     "what": "C137 shape gate",
-    "paper": "PRD App. E 2",
+    "paper": "PRD App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -365,7 +365,7 @@
    {
     "id": "C137b",
     "what": "C137b best case",
-    "paper": "PRD App. E 2",
+    "paper": "PRD App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -381,7 +381,7 @@
    {
     "id": "C137c",
     "what": "G(t_x) table",
-    "paper": "PRD Eq. eq:s-Gtx; App. E 2; report Table 24",
+    "paper": "PRD Eq. eq:s-Gtx; App. C 2; report Table 24",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -411,7 +411,7 @@
    {
     "id": "natural_over_floor",
     "what": "natural state / floor = 1.000485",
-    "paper": "PRD Sec. VII D (FLOOR-10)",
+    "paper": "PRD Sec. IV D (FLOOR-10)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -425,7 +425,7 @@
    {
     "id": "C153_linear",
     "what": "D125 linear layer",
-    "paper": "PRD Sec. VII C–D; App. E 2",
+    "paper": "PRD Sec. IV C-D; App. C 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -441,7 +441,7 @@
    {
     "id": "K_19p32",
     "what": "K(19.3237) = 24.5630",
-    "paper": "PRD App. E 2 (FLOOR-02)",
+    "paper": "PRD App. C 2 (FLOOR-02)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -455,7 +455,7 @@
    {
     "id": "Ginf",
     "what": "G(inf) = 2 calG = 1348.5",
-    "paper": "PRD Sec. VII D (TX-07)",
+    "paper": "PRD Sec. IV D (TX-07)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -469,7 +469,7 @@
    {
     "id": "C153_nl_summary",
     "what": "run01 analysis (S2 grid, t_*, families)",
-    "paper": "PRD Sec. VII D; report Table 25 (Sec. 15)",
+    "paper": "PRD Sec. IV D; report Table 25 (Sec. 15)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -499,7 +499,7 @@
    {
     "id": "C153_run02",
     "what": "run02 analysis (N = 2048)",
-    "paper": "PRD Sec. VII D, F; report Sec. 15",
+    "paper": "PRD Sec. IV D, E; report Sec. 15",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -515,7 +515,7 @@
    {
     "id": "tstar99",
     "what": "t_*(99%) = 0.237/h",
-    "paper": "PRD Sec. VII D (TX-19)",
+    "paper": "PRD Sec. IV D (TX-19)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -529,7 +529,7 @@
    {
     "id": "tstar90_logit",
     "what": "t_*(90%) logistic = 0.352/h (0.355 from the run02/run01 node interpolation, D125 table A3)",
-    "paper": "PRD Sec. VII D (TX-20)",
+    "paper": "PRD Sec. IV D (TX-20)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -543,7 +543,7 @@
    {
     "id": "tstar99_next",
     "what": "next-order t_*(99%) = 0.265/h",
-    "paper": "PRD Sec. VII D (TX-22)",
+    "paper": "PRD Sec. IV D (TX-22)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",

@@ -484,6 +484,62 @@
    "source": "04_calculations/results/20261015_claude_v12_writing/claims_run05/run01/table1_rebuild.json",
    "sha256": "56f96bfdc24e1ce1e589fbc9e53b9dd07debdbaa3c7640db915133b4824a79f5",
    "purpose": "full-dimensional width correction converted with the final-model slopes (t14a.central/envelope): prd_gamma_validation"
+  },
+  "higgs/prl_fig1_story/C170_potential_kappa_lam-0.012.csv": {
+   "source": "04_calculations/results/20261019_prl_independence/C170/C170_potential_kappa_lam-0.012.csv",
+   "sha256": "a67aca0779f12a79d38f2d413d9b5197aa9a3dfc8ed237d89a918e0ad66477a7",
+   "bytes": 546580,
+   "use": "C170 S2: radial potential of the Higgs zero mode, kappa = 0 and 1, lambda = -0.012 (panel a)",
+   "figures": [
+    "prl_fig1_story"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "higgs/prl_fig1_story/C170_S2_summary.json": {
+   "source": "04_calculations/results/20261019_prl_independence/C170/S2/C170_S2_summary.json",
+   "sha256": "f9cd9ee13c956cc57258682bebcd9ca4a1f95dcdcfe22b36640e798aad47e86e",
+   "bytes": 107910,
+   "use": "C170 S2: resonance level eps, width and barrier top at lambda = -0.012 (panel a)",
+   "figures": [
+    "prl_fig1_story"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "higgs/prl_fig1_story/E4_Nstar_boxes.csv": {
+   "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_Nstar_boxes.csv",
+   "sha256": "cbe276694fa870688b5e25b0314ed55882b782b65bc889710f01a019781ecf9f",
+   "bytes": 2030,
+   "use": "E4: N* of the five static boxes (panel b)",
+   "figures": [
+    "prl_fig1_story"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "higgs/prl_fig1_story/E4_race_panel.csv": {
+   "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_race_panel.csv",
+   "sha256": "edddcb39b0cf6e4d02db261d4b186163ac07295a8bdeede69c87d3f6601bead8",
+   "bytes": 13127,
+   "use": "E4: N*(mu) and N_eff,rem along the branch (panel b)",
+   "figures": [
+    "prl_fig1_story"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "higgs/prl_fig1_story/E4_later_start.csv": {
+   "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_later_start.csv",
+   "sha256": "9c76e62c78716c0a2c571500976fca365e855094b2239cc6d11fc8232c882b93",
+   "bytes": 5712,
+   "use": "E4: later starts (panel b)",
+   "figures": [
+    "prl_fig1_story"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "PKG:higgs/15_scope/expected/v13/E5_scope/results.json": {
+   "kind": "package file (not copied into figures/data)",
+   "source": "04_calculations/results/20261201_restructure/E5_scope/results.json",
+   "sha256": "674a1add28aee839176a404fb1f7442251c29ba9dcba22ec53c4cc194437908f",
+   "purpose": "prd_v13_xi (fig_prd_v13_xi.py): the window of xi_H(mu_b) in which the critical mass moves by less than 0.05 GeV (portal.windows['0.05'].delta); archived copy of higgs/15_scope"
   }
  },
  "updated_utc": "2026-10-16T00:01:36Z"

@@ -317,3 +317,188 @@ One cycle collapses after the turn beyond $|\beta_-|=0.0270$ along $+X_{d2}$, $0
 Integration from the far past and residual-gated shooting agree, and the thresholds are insensitive to the collapse criterion at the $4\times10^{-4}$ level. %
 With correlated incoming momentum the surviving set is a band about the stable manifold of the transfer, which contains incoming deformations of at least $0.8$. %
 A quantum state at the turning point has amplitudes of order $10^{-2}$ and fixed correlations, and we turn to it now. %
+
+\subsection{Stationary shapes and the holonomy bound}
+\label{rA:sh-landscape}
+
+The cube is a stationary point of the AAA Casimir energy because of its symmetry (Sec.~\ref{rep:casimir}).
+Here we search for all stationary shapes of that energy, find exactly two in the searched range, and show that trivial holonomy is the one-loop vacuum of the flat connections at both, at every rectangular shape and at moderately sheared shapes.
+Throughout, $Z_{\rm eff}(G)=15Z_2(G,0)-45Z_2(G,\bm\vartheta_F)$ with $\bm\vartheta_F=(\tfrac12,\tfrac12,\tfrac12)$, Eq.~\eqref{eq:rA-Zeff}, $\NC=Z_{\rm eff}/Z_2(\rAone,0)$, and the stiffnesses are $\kappa_A=3\lambda_A/Z_{\rm eff}$ as in Eq.~\eqref{eq:rA-shapeode}.
+
+\paragraph{Method.}
+We evaluated $Z_{\rm eff}$ with an Ewald sum of our own, with a free split parameter and an adaptive cutoff, and with analytic gradient and Hessian along the five geodesic directions of the shape space, without finite differences.
+Three methods fix the values at the stationary points: this code at split parameters $0.6$, $1$ and $1.7$ and two cutoffs; a separate 30-digit Ewald sum at split parameters $0.45$ and $2.2$, with gradient and Hessian from fourth-order differences at steps $2\times10^{-3}$ and $10^{-3}$; and a direct sum over $|\bm n|<R$ up to $R=120$ with the tail of the mean image weight.
+The first two agree to $3\times10^{-13}$ in $Z_{\rm eff}$ and to $10^{-9}$ in the stiffnesses; the direct sum converges slowly, through lattice-point fluctuations, and confirms $Z_{\rm eff}$ to $10^{-5}$. %
+
+\paragraph{The search.}
+A multi-start Newton iteration on the analytic gradient, from $800$ starting shapes with eigenvalue ratio of $G$ at most $6$ and $400$ with ratio at most $12$, in random orientations, converged in all $1200$ cases to $\max|\nabla Z_{\rm eff}|<10^{-9}$, and every end point belongs to one of two classes, identified by $Z_{\rm eff}$ and the Hessian spectrum: the cube ($979$ hits) and the body-centered cubic lattice ($221$ hits), including images under $GL(3,\mathbb Z)$ with eigenvalue ratios up to $34$. %
+Scans of the symmetric families with all seven placements of the twist in each family's basis confirm this: tetragonal, rhombohedral (angles $40^\circ$--$116^\circ$), hexagonal, body-centered tetragonal including the Bain path from the body-centered cubic ($c/a=1$) to the face-centered cubic lattice ($c/a=\sqrt2$), orthorhombic, body-, base- and face-centered orthorhombic, and simple monoclinic.
+Every point with a gradient below $10^{-6}$ in all five directions is the cube or the body-centered cubic lattice.
+Stationary points of a family that is not invariant together with its twist, for example the face-centered cubic point with $Z_{\rm eff}=266.81$ or a hexagonal point with $355.56$, have gradients of $2\times10^2$--$7\times10^2$ transverse to the family and are not stationary. %
+
+\paragraph{The two stationary shapes.}
+Table~\ref{tab:rA-landscape} compares them.
+At the body-centered cubic shape the antiperiodic cycles run along the three primitive vectors $\bm a_1=\tfrac12(-1,1,1)$, $\bm a_2=\tfrac12(1,-1,1)$, $\bm a_3=\tfrac12(1,1,-1)$, which have equal lengths and meet at $109.47^\circ$ (or $70.53^\circ$); the edges of the conventional cube are $\bm a_2+\bm a_3$, $\bm a_1+\bm a_3$ and $\bm a_1+\bm a_2$. %
+Both shapes are saddles of $Z_{\rm eff}$, so both are saddles of $E_C$, and there is no local maximum of $Z_{\rm eff}$: the AAA Casimir energy has no shape-stable vacuum, in agreement with Theorem~\ref{thm:rA-laplacian}.
+The stiffnesses sum to $8$ to $10^{-14}$ at both points.
+At the body-centered cubic shape the two deformations that change the edge-length ratios of the conventional cell, among them the Bain deformation, lie in the $\kappa=-9.175$ eigenspace to $10^{-16}$, and the three shears, which change the angles between the conventional edges, lie in the $\kappa=+8.783$ eigenspace.
+There the aspect doublet is restoring and the shear triplet is anti-restoring, the reverse of the cube. %
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{14.A}\renewcommand{\theHtable}{rA.14.A}
+\centering
+\caption{The two stationary shapes of the AAA Casimir energy of the Standard Model plus the static graviton. Upper part: free fields. Lower part: with a shape-independent zero-mode energy $Q$ fixed by $\fzm=0.30$ at the cube, so that $f_0'=0.30\times25.515/\NC$ at the body-centered cubic shape, with the turning-point edge $\Lb\propto(\rANeff)^{1/4}$ at fixed $\rAHeff$, $X=\MPbar^2\Lb^3\rAHeff$, $\delta=\sqrt2/3X$ and the floor $\sfloor=(\delta\rATm_{12})^{1/2}$ of each unstable mode. This table is numbered within Sec.~\ref{rep:shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-landscape}
+\small
+\begin{tabular}{lcc}
+\toprule
+ & cube & body-centered cubic\\
+\midrule
+$Z_{\rm eff}$ & 421.82711072027 & 367.83596045036\\ %
+$\NC$ & 25.515306612 & 22.249511886\\
+$\kappa$ (free fields) & $-6.3524\,(\times3)$, $+13.5286\,(\times2)$ & $-9.1750\,(\times2)$, $+8.7833\,(\times3)$\\
+unstable modes & aspect doublet $E$ & shear triplet $T_2$\\
+symmetry of lattice and twist & $O_h$ (48 elements) & $O_h$ (48 elements)\\
+hits of the multi-start search & 979 & 221\\
+\midrule
+$f_0'$ & 0.300 & 0.344\\ %
+$\rANeff$ & 17.861 & 14.595\\
+unstable $\kappa/(1-f_0')$ & $19.327\,(\times2)$ & $13.390\,(\times3)$\\
+stable $\kappa/(1-f_0')$ & $-9.075\,(\times3)$ & $-13.987\,(\times2)$\\
+gain $\rATm_{11}=\sqrt2\cosh(\tfrac\pi4\sqrt{4\kappa-1})$ & 674.6 & 210.1\\
+$\rATm_{12}$ & 52.127 & 21.308\\
+$\Lb$ ($\MPbar^{-1}$) & 722 & 686.5\\
+$X$ & 2282.5 & 1961.7\\
+$\delta$ & $2.0653\times10^{-4}$ & $2.4030\times10^{-4}$\\
+$\sfloor$ & 0.10376 & 0.07156\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\paragraph{Symmetry argument.}
+The stationarity of both shapes follows from symmetry.
+In conventional coordinates the twist character $\chi(\bm n)=(-1)^{n_1+n_2+n_3}$ of the body-centered cubic lattice is $+1$ on the simple cubic sublattice of cell corners and $-1$ on the body centers.
+Both sublattices are invariant under the full cubic point group $O_h$, so the stabilizer of the lattice together with its twist in $GL(3,\mathbb Z)$ has $48$ elements; we found all $48$ lattice automorphisms and checked that each preserves the twist, and likewise at the cube.
+Since $Z_{\rm eff}(M^{\mathsf T}GM)=Z_{\rm eff}(G)$ for these $M$, the gradient at the stationary shape is an $O_h$-invariant vector of the tangent space.
+The tangent space is the space of trace-free symmetric tensors, the $l=2$ representation, which restricts to $O_h$ as $E_g\oplus T_{2g}$ with no trivial summand; the trace of the group-averaged $5\times5$ representation is $10^{-17}$.
+Hence the gradient vanishes, and by Schur's lemma the Hessian has one eigenvalue on $E$ (twice) and one on $T_2$ (three times); the commutators of the Hessian with the representation matrices are below $2\times10^{-12}$. %
+At the cube the even-sum sublattice is face-centered cubic and the same argument applies.
+Only cubic point groups have no invariant vector in $l=2$, and among the simple, body- and face-centered cubic lattices with their sublattices of index two only the simple cubic and the body-centered cubic lattice with the AAA twist are invariant under $O_h$, since the index-two sublattices of the face-centered cubic lattice are not.
+These are therefore the only stationary points forced by symmetry, and the search finds no others.
+The statement that the AAA energy has exactly two stationary shapes is numerical: it covers the multi-start search with eigenvalue ratios of $G$ up to $12$ (end points up to $34$) and the nine families above, and we have no proof that no other stationary shape exists outside that range.
+
+\paragraph{Sign of the energy.}
+Both shapes admit a turning point, because $Z_{\rm eff}>0$ there.
+$Z_{\rm eff}$ stays positive within a geodesic distance of $0.936$ from the cube and $0.778$ from the body-centered cubic shape (minimum of $Z_{\rm eff}$ over geodesic spheres, $30$ local minimizations per radius). %
+Among $6000$ random shapes with eigenvalue ratios up to $40$, none with a ratio below $14.5$ has $Z_{\rm eff}<0$; the negative fraction is $0.1\%$ for ratios $10$--$15$, $1.5\%$ for $15$--$20$ and $6$--$8\%$ for $20$--$40$, and every negative shape has its shortest lattice vector in the even sublattice, so that the fermions are periodic along the shortest cycle. %
+Along the body-centered tetragonal family $Z_{\rm eff}$ changes sign at $\ln(c/a)=-0.952$ and $+1.074$; the tetragonal, rhombohedral and orthorhombic families with the AAA twist stay positive in the scanned ranges.
+
+\paragraph{The body-centered cubic shape with zero modes.}
+With a shape-independent zero-mode energy $Q$, fixed by $\fzm=0.30$ at the cube, the zero-mode share at the body-centered cubic shape is $f_0'=0.344$, because its Casimir weight is smaller, and every stiffness is divided by $1-f_0'$ (lower part of Table~\ref{tab:rA-landscape}).
+The three shears then have $\kappa=13.39$ and the gain $\rATm_{11}=210.1$, with $\rATm_{12}=21.308$ from the closed form~\eqref{eq:rA-T12b}, which a direct integration of Eq.~\eqref{eq:rA-shapeode} reproduces to $3\times10^{-13}$. %
+At fixed $\rAHeff$ the edge of the turning point scales as $(\rANeff)^{1/4}$ and is $\Lb=686.5\,\MPbar^{-1}$, so $X=1961.7$, $\delta=2.403\times10^{-4}$ and the floor of each shear is $\sfloor=0.0716$. %
+The instability is weaker than at the cube, with gain $210$ against $674$ and floor $0.072$ against $0.104$, but three modes grow instead of two.
+The cube column reproduces the values of Secs.~\ref{rA:sh-gains} and~\ref{rA:s-floor}; its gain, $674.6$, belongs to $\kappa_E=19.327$ from the exact $\NC$, against $674.3$ at $\kappa_E=19.3237$ there. %
+
+\paragraph{What the floor means for the conventional cell.}
+At the body-centered cubic shape the floor sits in the three shear modes, which change the angles between the edges of the conventional cube.
+We drew $20\,000$ outgoing shapes with each shear mode Gaussian of rms $0.0716$ and mapped them exactly to the cell geometry.
+The angles between the conventional edges then deviate from $90^\circ$ by $5.75^\circ$ rms, close to the linear value $\sqrt2\,\sfloor=5.80^\circ$, with a mean absolute deviation of $4.6^\circ$; the conventional edge lengths stay equal to $0.5\%$ rms in their logarithmic ratios, a second-order effect; and the angles between the primitive vectors deviate from $109.47^\circ$ by $2.74^\circ$ rms. %
+The stable aspect doublet does not grow.
+A torus that turns at the body-centered cubic shape would thus freeze into a conventional cell with equal edges and sheared angles, in contrast with the nearly rectangular box with unequal edges that the cube leaves (Sec.~\ref{rA:s-fossil}).
+Its smaller Casimir weight, $\NC=22.25$ against $25.52$, makes its Casimir energy less negative, and we keep the cube as the benchmark.
+
+\paragraph{Trivial holonomy is the one-loop vacuum at both shapes.}
+Flat connections of $SU(3)\times SU(2)\times U(1)_Y$ on the torus are described, up to gauge transformations, by $12$ Cartan angles: two for $SU(3)$, one for $SU(2)$ and one for $U(1)_Y$ on each of the three cycles, which twist each charged field by its charges.
+The matter content is that of Sec.~\ref{rep:casimir}: the Weyl fermions of three generations, the two complex Higgs components, the gluons and the $W$ bosons with their roots.
+
+\emph{Global bound.}
+For every twist, $Z_2(G,\bm\theta)=\sum'_{\bm n}\cos(2\pi\bm\theta\cdot\bm n)(\bm n^{\mathsf T}G\bm n)^{-2}\leq Z_2(G,0)$ term by term.
+The global minimum of $Z_2(G,\bm\theta)$ over $\bm\theta$ lies at $\bm\theta=(\tfrac12,\tfrac12,\tfrac12)$ at both shapes, $-3.8631638072$ at the cube and $-2.8501723726$ at the body-centered cubic shape, which we found on a $32^3$ grid refined by $12$ local minimizations, with no other local minimum and with the refined minimum within $4\times10^{-15}$ of the grid value; at both shapes this point is the octahedral deep hole of the dual lattice. %
+Every boson enters $Z_{\rm eff}$ with $+Z_2(G,\bm\theta_b)\leq+Z_2(G,0)$, and every fermion with $-Z_2(G,\bm\theta_f+\bm\vartheta_F)\leq-\min_{\bm\theta}Z_2(G,\bm\theta)=-Z_2(G,\bm\vartheta_F)$.
+Hence for every flat connection $\varphi$
+\begin{equation}
+Z_{\rm eff}(G;\varphi)\leq15Z_2(G,0)-45Z_2(G,\bm\vartheta_F)=Z_{\rm eff}(G;0),
+\label{eq:rA-holonomy-bound}
+\end{equation}
+and since $E_C=-Z_{\rm eff}/\pi^2L$, trivial holonomy is the global minimum of the one-loop energy of the flat connections at both shapes.
+Equality holds only where all boson twists vanish and all fermion twists stay in the AAA class, that is on the $6^3=216$ elements of the $\mathbb Z_6$ subgroup, one on each cycle, that acts trivially on all Standard Model fields; they describe the same physical vacuum.
+
+\emph{Local structure.}
+At $\varphi=0$ the Hessian does not exist in the directions that twist charged bosons: massless charged bosons, the gluons, the $W$ bosons and the Higgs doublet, make $\varphi=0$ a conical maximum,
+\begin{equation}
+Z_{\rm eff}(G;\varphi)=Z_{\rm eff}(G;0)-2\pi^3\sum_bw_b|\bm\theta_b|_{G^{-1}}+\mathcal O(\varphi^2),
+\end{equation}
+and every Cartan direction twists at least one boson.
+The smallest cone coefficient over unit directions is $62.0$ at the cube and $54.2$ at the body-centered cubic shape, so $\varphi=0$ is a strict local maximum of $Z_{\rm eff}$. %
+The fermions alone have a negative definite Hessian, with eigenvalues from $-1194$ to $-332$ at the cube and from $-2575$ to $-179$ at the body-centered cubic shape; the regular remainder of the boson part has positive eigenvalues up to $+918$ and $+2841$, which the cone dominates for $|\varphi|$ below about $0.07$ and $0.02$, and which the global bound covers beyond. %
+
+\emph{Checks.}
+Among all $46\,656$ combinations of centre elements ($\mathbb Z_3$ of $SU(3)$, the sign of $SU(2)$ and $\mathbb Z_6$ of hypercharge on the three cycles), the largest value of $Z_{\rm eff}$ is the trivial one, attained on the $216$ degenerate points; the next largest gives $\NC=22.740$ at the cube, the centre value of Sec.~\ref{rep:casimir}, and $19.072$ at the body-centered cubic shape. %
+Local maximizations from $24$ random starting connections at each shape find no value above the trivial one: at the cube $14$ of $24$ return to the trivial class and the largest other value is $\NC=22.73$, the centre point; at the body-centered cubic shape the largest is $\NC=21.23<22.25$. %
+Trivial holonomy is therefore the one-loop vacuum of the flat connections at both stationary shapes, as van Baal found for antiperiodic fermions at the cube~\cite{vanBaal:1988va}.
+
+\paragraph{Rectangular and sheared tori.}
+The global bound needs only that $Z_2(G,\bm\theta)$ is smallest at $\bm\theta=(\tfrac12,\tfrac12,\tfrac12)$.
+This holds for every rectangular torus.
+Writing $(\bm n^{\mathsf T}G\bm n)^{-2}=\int_0^\infty dt\,t\,e^{-t\,\bm n^{\mathsf T}G\bm n}$,
+\begin{equation*}
+Z_2(G,\bm\theta)=\int_0^\infty dt\,t\,\Bigl[\sum_{\bm n}e^{-t\,\bm n^{\mathsf T}G\bm n}\cos(2\pi\bm\theta\cdot\bm n)-1\Bigr],
+\end{equation*}
+and for a diagonal metric, $G={\rm diag}(g_1,g_2,g_3)$, the heat trace in the bracket factorizes into $\prod_i\vartheta_3(\pi\theta_i,e^{-tg_i})$.
+By the Jacobi triple product, $\vartheta_3(z,q)=\prod_{m\geq1}(1-q^{2m})(1+2q^{2m-1}\cos2z+q^{4m-2})$, and every factor is positive and smallest at $\cos2z=-1$, that is at $\theta_i=\tfrac12$.
+The integrand is therefore smallest at $\bm\theta=(\tfrac12,\tfrac12,\tfrac12)$ for every $t$, and so is $Z_2$; the bound~\eqref{eq:rA-holonomy-bound} and its consequence, that no flat connection of $SU(3)\times SU(2)\times U(1)_Y$ lowers the energy below its value at trivial holonomy, hold at every rectangular shape, in particular along both aspect directions of the cube.
+For sheared shapes the heat trace does not factorize, and we tested the minimum numerically (Table~\ref{tab:rA-shear-holonomy}).
+At the cube we followed the shear $G=\exp(2\beta X_{12})$, which lies in the stable angle triplet.
+At the body-centered cubic shape we first followed $G=G_0^{1/2}\exp(2\beta X_{12})G_0^{1/2}$, with $G_0$ the Gram matrix of its primitive vectors; this direction is a mixture of the two eigenspaces of the shape Hessian there, $59\%$ in the stable aspect doublet ($\kappa=-9.18$) and $41\%$ in the unstable shear triplet ($\kappa=+8.78$).
+We then followed eigen-directions, $G=G_0^{1/2}\exp(2\beta\hat X)G_0^{1/2}$ with a unit trace-free $\hat X$ in one eigenspace: a single direction of the unstable triplet, its trigonal combination, along which the three primitive edges stay equivalent, with both signs, and a single direction of the stable doublet.
+At each $\beta$ we computed the Hessian of $Z_2$ in $\bm\theta$ at the antiperiodic point by finite differences of the Ewald sum and the global minimum over a $16^3$ grid refined by local minimizations.
+At the cube the antiperiodic point is the global minimum for $\beta\leq0.25$ and is lost at $\beta=0.30$, where it becomes a saddle and the minimum moves to a different twist.
+At the body-centered cubic shape it stays the global minimum along all three directions of the unstable triplet up to the largest amplitude tested, $\beta=0.40$, with a Hessian that stays positive but decreases; along the stable doublet it is the minimum up to $\beta=0.15$ and is lost at $0.20$; and along the mixed direction it is lost between $0.25$ and $0.30$.
+Trivial holonomy is thus the one-loop vacuum of the flat connections for shears up to $0.25$ of the cube, and at the body-centered cubic shape for deformations up to $0.15$ in every direction tested and for its unstable shears up to $0.40$; these ranges contain the turning and fossil shapes of the natural state at both stationary shapes, while the wider set of surviving shapes of Sec.~\ref{rA:s-beginnings} extends beyond them in the angle directions, where the results of this report assume trivial holonomy. %
+Beyond these ranges the minimum of $Z_2$ moves away from the antiperiodic point, and with it, for the fermions, the bound of Eq.~\eqref{eq:rA-holonomy-bound}.
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{14.B}\renewcommand{\theHtable}{rA.14.B}
+\centering
+\caption{Twisted sum $Z_2(G,\bm\theta)$ along deformations of amplitude $\beta$ of the two stationary shapes: value at the antiperiodic twist $\bm\theta=(\tfrac12,\tfrac12,\tfrac12)$, global minimum over $\bm\theta$, and smallest eigenvalue $h_{\min}$ of the Hessian in $\bm\theta$ at the antiperiodic twist. Upper part: the shear $G=e^{2\beta X_{12}}$ of the cube, and the direction $G_0^{1/2}e^{2\beta X_{12}}G_0^{1/2}$ of the body-centered cubic shape, a mixture of its stable doublet ($59\%$) and unstable triplet ($41\%$). Lower part: eigen-directions at the body-centered cubic shape, one direction of the unstable triplet, its trigonal combination with both signs, and one direction of the stable doublet; along the unstable directions the global minimum equals the value at the antiperiodic twist. This table is numbered within Sec.~\ref{rep:shape} so that the numbers of the existing tables are unchanged.}
+\label{tab:rA-shear-holonomy}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{cube} & \multicolumn{3}{c}{body-centered cubic, mixed direction}\\
+$\beta$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $\min_{\bm\theta}Z_2$ & $h_{\min}$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $\min_{\bm\theta}Z_2$ & $h_{\min}$\\
+\midrule
+0 & $-3.86316$ & $-3.86316$ & $33.15$ & $-2.85017$ & $-2.85017$ & $17.88$\\ %
+0.05 & $-3.84145$ & $-3.84145$ & $30.25$ & $-2.84070$ & $-2.84070$ & $18.32$\\
+0.10 & $-3.77677$ & $-3.77677$ & $26.19$ & $-2.80990$ & $-2.80990$ & $17.95$\\
+0.15 & $-3.67043$ & $-3.67043$ & $20.87$ & $-2.75430$ & $-2.75430$ & $14.09$\\
+0.20 & $-3.52440$ & $-3.52440$ & $14.19$ & $-2.67083$ & $-2.67083$ & $7.88$\\
+0.25 & $-3.34104$ & $-3.34104$ & $6.02$ & $-2.55703$ & $-2.55703$ & $0.34$\\
+0.30 & $-3.12270$ & $-3.13332$ & $-3.78$ & $-2.41119$ & $-2.54992$ & $-7.73$\\
+0.40 & $-2.58839$ & $-2.98764$ & $-29.13$ & $-2.02086$ & $-2.64405$ & $-23.96$\\
+0.50 & $-1.92691$ & $-3.17389$ & $-64.15$ & $-1.50242$ & $-2.56045$ & $-39.33$\\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+ & \multicolumn{2}{c}{unstable, single} & \multicolumn{2}{c}{unstable, trigonal $+$} & \multicolumn{2}{c}{unstable, trigonal $-$} & \multicolumn{3}{c}{stable, single}\\
+$\beta$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $h_{\min}$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $h_{\min}$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $h_{\min}$ & $Z_2(\tfrac12,\tfrac12,\tfrac12)$ & $\min_{\bm\theta}Z_2$ & $h_{\min}$\\
+\midrule
+0 & $-2.85017$ & $17.88$ & $-2.85017$ & $17.88$ & $-2.85017$ & $17.88$ & $-2.85017$ & $-2.85017$ & $17.88$\\ %
+0.05 & $-2.87534$ & $14.69$ & $-2.87465$ & $14.25$ & $-2.87415$ & $17.70$ & $-2.81854$ & $-2.81854$ & $15.14$\\
+0.10 & $-2.95450$ & $11.86$ & $-2.94876$ & $11.10$ & $-2.94476$ & $17.09$ & $-2.72359$ & $-2.72359$ & $10.76$\\
+0.15 & $-3.09321$ & $9.43$ & $-3.07307$ & $8.45$ & $-3.05950$ & $15.67$ & $-2.56521$ & $-2.56521$ & $4.24$\\
+0.20 & $-3.29722$ & $7.39$ & $-3.24763$ & $6.27$ & $-3.21525$ & $13.32$ & $-2.34310$ & $-2.36419$ & $-5.09$\\
+0.25 & $-3.57268$ & $5.72$ & $-3.47210$ & $4.54$ & $-3.40833$ & $10.58$ & $-2.05669$ & $-2.24398$ & $-17.91$\\
+0.30 & $-3.92629$ & $4.37$ & $-3.74585$ & $3.20$ & $-3.63455$ & $8.08$ & $-1.70493$ & $-2.22183$ & $-34.92$\\
+0.40 & $-4.89845$ & $2.49$ & $-4.43816$ & $1.47$ & $-4.16781$ & $4.65$ & $-0.79786$ & $-2.61958$ & $-83.96$\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}

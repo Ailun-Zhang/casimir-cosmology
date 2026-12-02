@@ -4,6 +4,10 @@ Drafts for the PRL and PRD authors. Notation as in WRITING_SPEC §2 (Γ width, �
 sentence is a noun phrase; PRL 30–60 words, PRD 50–90 words. The "Data" line is for the authors and the code package,
 not part of the caption. All plotted numbers come from `figures/data/higgs` (provenance in `figures/data/SOURCES_higgs.json`).
 
+*Note (version 1.3.0): these are the caption drafts of the October 2026 versions of the papers. The final captions
+are those of the papers; the figure numbers of the December 2026 versions (arXiv:2610.24905v3, arXiv:2610.28704v2)
+and of report version 1.2 are listed in the figure table of `README.md`.*
+
 ---
 
 ## prl_fig1_threshold (PRL Fig. 1; single column, two panels)

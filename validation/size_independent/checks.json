@@ -1,0 +1,339 @@
+{
+ "step": "size_independent",
+ "checks": [
+  {
+   "id": "log calc_baseline_and_2dwdw.py",
+   "what": "every number of the output of calc_baseline_and_2dwdw.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_baseline_and_2dwdw.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_baseline_and_2dwdw.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_cigar_cap.py",
+   "what": "every number of the output of calc_cigar_cap.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_cigar_cap.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_cigar_cap.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_final_checks.py",
+   "what": "every number of the output of calc_final_checks.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_final_checks.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_final_checks.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_higgs_shift_check.py",
+   "what": "every number of the output of calc_higgs_shift_check.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_higgs_shift_check.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_higgs_shift_check.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_route3_jordan_rg.py",
+   "what": "every number of the output of calc_route3_jordan_rg.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route3_jordan_rg.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route3_jordan_rg.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_route4_hilltop.py",
+   "what": "every number of the output of calc_route4_hilltop.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route4_hilltop.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route4_hilltop.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log calc_route5_highr_and_bounds.py",
+   "what": "every number of the output of calc_route5_highr_and_bounds.py vs the first package run",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route5_highr_and_bounds.py"
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "sections/calc_route5_highr_and_bounds.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "return_codes",
+   "what": "return codes (calc_route5 ends with an IndexError in its last section)",
+   "paper": "-",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/return_codes.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/SIZE_problem/independent/return_codes.json",
+    "key": ""
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "S_E_vs_first_route",
+   "what": "barrier action vs casimir/04_size (11963.626, s1_background.py)",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "named/S_E_1D"
+   },
+   "expected": {
+    "value": 11963.626267875874
+   },
+   "tol_abs": 0.010000000010000001,
+   "tol_rel": null
+  },
+  {
+   "id": "S_E_paper",
+   "what": "barrier action S_E = 1.2e4",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "named/S_E_1D"
+   },
+   "expected": {
+    "value": 12000.0
+   },
+   "tol_abs": 500.00000050000006,
+   "tol_rel": null
+  },
+  {
+   "id": "P_cond_vs_first_route",
+   "what": "P_cond for the prior slope 1.793 vs 0.0720 of the first route (slope 1.79)",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "named/P_cond"
+   },
+   "expected": {
+    "value": 0.072
+   },
+   "tol_abs": 0.002000000002,
+   "tol_rel": null
+  },
+  {
+   "id": "P_cond_paper",
+   "what": "P_cond ~ 7%",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "named/P_cond"
+   },
+   "expected": {
+    "value": 0.07
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "N_force_free_paper",
+   "what": "force-free turning point about 1e3 e-folds before the end of inflation",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/independent/run_log_numbers.json",
+    "key": "named/N_force_free"
+   },
+   "expected": {
+    "value": 1000
+   },
+   "tol_abs": null,
+   "tol_rel": 0.5000000005
+  }
+ ]
+}

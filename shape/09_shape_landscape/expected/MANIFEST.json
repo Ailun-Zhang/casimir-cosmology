@@ -1,0 +1,72 @@
+{
+ "v13/E8_shape_landscape/README.md": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/README.md",
+  "sha256": "adc716507e3ffb2d0d7f2fc9902aa9abb2b2b96abbe790253b4d9d3acb9ffd62",
+  "bytes": 10931
+ },
+ "v13/E8_shape_landscape/explore/landscape_explore.json": {
+  "source": "00_HANDOFF/20261201_Claude_Restructure/research/E8_shape_landscape/landscape_explore.json",
+  "sha256": "a151840ba50fa16bf2e31c49059ca550e24cf015d36a31a139bd1efe0c739ea2",
+  "bytes": 3353
+ },
+ "v13/E8_shape_landscape/logs/t1.log": {
+  "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t1.log",
+  "sha256": "5de99e3db6d50d7572738b999031e6a09c61d9a5ca89b33ea00bdfe00cf89058",
+  "bytes": 2505
+ },
+ "v13/E8_shape_landscape/logs/t2.log": {
+  "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t2.log",
+  "sha256": "fd96615e42ca91103a02f14b370f1614ffe99ea1c23eed2986dfb3eb6f1aed9b",
+  "bytes": 1084
+ },
+ "v13/E8_shape_landscape/logs/t2b.log": {
+  "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t2b.log",
+  "sha256": "17487b4e60b33ba18ffad9333292c894a296765a7fbacc35bdc0e6cd33a5837c",
+  "bytes": 2129
+ },
+ "v13/E8_shape_landscape/logs/t4.log": {
+  "source": "04_calculations/code/20261201_restructure/E8_shape_landscape/t4.log",
+  "sha256": "340897fc96224194aaffbcb91dcc7a53831dc4124bdcf853c86e8f5bc32a8bc7",
+  "bytes": 5581
+ },
+ "v13/E8_shape_landscape/results.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/results.json",
+  "sha256": "e40f5fbce9c59f04cb7aaaff645faa07841a2980d20f3d455249977d6bb04865",
+  "bytes": 12201
+ },
+ "v13/E8_shape_landscape/t1_verify_bcc.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t1_verify_bcc.json",
+  "sha256": "bdbcbc3a1aeee7aea359f43d593c90087f105877fbfac8e57b22d7ecb27c0c0f",
+  "bytes": 9849
+ },
+ "v13/E8_shape_landscape/t2_search.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t2_search.json",
+  "sha256": "1b0c22416d490ab288b0ae8a59a252b4cfd0b5ab2a7b888a32c6b4e5e068bcdf",
+  "bytes": 33875
+ },
+ "v13/E8_shape_landscape/t2b_sign.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t2b_sign.json",
+  "sha256": "b99ca479a6c70bf05b39022b78796c08c061ecb359569cb1c4181ac90b1682d1",
+  "bytes": 2224
+ },
+ "v13/E8_shape_landscape/t3_zero_modes.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t3_zero_modes.json",
+  "sha256": "2b16acb8ead444104eef7d865bce59f6a15df554e4c86dc774d2561a446ed124",
+  "bytes": 3523
+ },
+ "v13/E8_shape_landscape/t4_holonomy.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t4_holonomy.json",
+  "sha256": "90c2d2e0b967755aa388f4d3e1f8892f2b5e7c668141e928f0fe0b3b35c721c2",
+  "bytes": 13905
+ },
+ "v13/E8_shape_landscape/t5_shear_holonomy.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t5_shear_holonomy.json",
+  "sha256": "1a40c1dc4d04d744d3d79b418ca9c52d1fa2aff4f7f79a249467dbf954b4efd8",
+  "bytes": 5246
+ },
+ "v13/E8_shape_landscape/t5b_bcc_eigen_shear.json": {
+  "source": "04_calculations/results/20261201_restructure/E8_shape_landscape/t5b_bcc_eigen_shear.json",
+  "sha256": "2c196f6fbca3627bd2d95c8d650080ac6367cd5897dd4b55e14bf805084d1ccf",
+  "bytes": 7756
+ }
+}

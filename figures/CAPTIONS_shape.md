@@ -7,6 +7,10 @@ r_T, τ = ht only for Higgs (shape time is written ht, h|t_x|), Γ not used here
 
 ---
 
+*Note (version 1.3.0): these are the caption drafts of the October 2026 versions of the papers. The final captions
+are those of the papers; the figure numbers of the December 2026 versions (arXiv:2610.24905v3, arXiv:2610.28704v2)
+and of report version 1.2 are listed in the figure table of `README.md`.*
+
 ## prd_trace — `sections/s03_trace.tex`, `fig:pa-trace` (figure*, 7.0 in, 3 panels)
 
 **Draft.** A conformal sector cannot turn a flat anisotropic universe around. (a) Largest Ḣ/S at a zero of H when all

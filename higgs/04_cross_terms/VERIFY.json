@@ -18,7 +18,7 @@
    {
     "id": "top_chiral_table",
     "what": "exact top chiral bubble G_T1/T3/Y/H3Y(m_t^2), B/(q^2 m^2)",
-    "paper": "PRD Sec. V C, App. C 4 (top chiral)",
+    "paper": "PRD App. D 3 (top chiral)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "rg_closure_table",
     "what": "RG closure of one-loop r^2c^2 logs (vev mixing 4/3, Coulomb -1/3)",
-    "paper": "PRD Sec. V C, App. C 4 (closure 0.994/0.973/0.993/0.990)",
+    "paper": "PRD App. D 3 (97-99 %); report Sec. 6.8 (closure 0.994/0.973/0.993/0.990)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "closure_r3",
     "what": "closure_Z at r = 3 (smallest of r = 2..5)",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD App. D 3",
     "tol_abs": 0.0005,
     "tol_rel": null,
     "mode": "scalar",
@@ -66,7 +66,7 @@
    {
     "id": "node_u0_test_tree",
     "what": "node job u = 0, m_t = 172.6/173.0 (alpha_s 0.1180): Q, gamma, couplings",
-    "paper": "PRD Sec. V C, App. C 4 (node widths)",
+    "paper": "PRD Sec. V B; App. D 3 (node widths)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -83,7 +83,7 @@
    {
     "id": "gamma_u0_172p6",
     "what": "gamma(u=0, m_t=172.6) vs the archived production shard X_main_u0.0000",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": null,
     "tol_rel": 1e-07,
     "mode": "scalar",
@@ -97,7 +97,7 @@
    {
     "id": "gamma_u0_173p0",
     "what": "gamma(u=0, m_t=173.0) vs X_main_u0.0000",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": null,
     "tol_rel": 1e-07,
     "mode": "scalar",
@@ -111,7 +111,7 @@
    {
     "id": "mc_0.1180_P0.9",
     "what": "critical m_t^pole, P1 = 0.9, alpha_s = 0.1180 (run05 centre)",
-    "paper": "PRL Table I; PRD Sec. V E–F",
+    "paper": "PRL 'Top-quark criterion'; PRD Sec. V B, Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -125,7 +125,7 @@
    {
     "id": "mc_0.1180_P0.5",
     "what": "critical m_t^pole, P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL core sentence, Table 1",
+    "paper": "PRL Eq. (7); PRD Eq. (40), Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -139,7 +139,7 @@
    {
     "id": "mc_0.1180_P0.1",
     "what": "critical m_t^pole, P1 = 0.1, alpha_s = 0.1180",
-    "paper": "PRL Table I",
+    "paper": "PRL 'Top-quark criterion'; PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -153,7 +153,7 @@
    {
     "id": "crit_all_alpha_s",
     "what": "critical m_t at alpha_s = 0.1171/0.1180/0.1189, P1 = 0.9/0.5/0.1",
-    "paper": "PRL Fig. 2(a); Table I",
+    "paper": "PRL Fig. 3(a); report Sec. 8.6",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -170,7 +170,7 @@
    {
     "id": "P1_172p60",
     "what": "P1(m_t = 172.60), alpha_s = 0.1180",
-    "paper": "PRL text (0.84)",
+    "paper": "PRL 'A universe that begins small' (0.84)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -184,7 +184,7 @@
    {
     "id": "P1_grid",
     "what": "P1 on the 172.0..173.8 grid",
-    "paper": "PRL Fig. 2(a)",
+    "paper": "PRL Fig. 3(a)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -201,7 +201,7 @@
    {
     "id": "lam_c",
     "what": "finite-volume threshold lam_c(mu_b) (hazard equivalent), P1 = 0.9/0.5/0.1",
-    "paper": "PRL headline (-0.0091/-0.0121/-0.0152)",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); PRD Sec. V B (-0.0121)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "tree",
@@ -218,7 +218,7 @@
    {
     "id": "shift_vs_no_cross",
     "what": "cross-term shift of m_c vs the T14b 2D direct + NNLO baseline",
-    "paper": "PRL Table I (-0.080/-0.118/-0.160)",
+    "paper": "PRL End Matter A (-0.12 GeV); PRD App. D 3 (-0.080/-0.118/-0.160)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -235,7 +235,7 @@
    {
     "id": "cross_decomp_post",
     "what": "C161 step 6: run05 cross-term shift of m_c split by zero-mode field (U(1)_Y, SU(2), SU(3)-top in two orders; vev mixing + Coulomb; top chiral), recomputed from the archived node shards and the run05 summaries of this run",
-    "paper": "PRL text (field-by-field split of the cross terms); PRD Sec. V C; report Sec. 8.6",
+    "paper": "PRL End Matter A (field-by-field split of the cross terms); PRD App. D 3; report Sec. 8.6",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -292,7 +292,7 @@
    {
     "id": "top_chiral_table",
     "what": "exact top chiral bubble G_T1/T3/Y/H3Y(m_t^2), B/(q^2 m^2)",
-    "paper": "PRD Sec. V C, App. C 4 (top chiral)",
+    "paper": "PRD App. D 3 (top chiral)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -308,7 +308,7 @@
    {
     "id": "rg_closure_table",
     "what": "RG closure of one-loop r^2c^2 logs (vev mixing 4/3, Coulomb -1/3)",
-    "paper": "PRD Sec. V C, App. C 4 (closure 0.994/0.973/0.993/0.990)",
+    "paper": "PRD App. D 3 (97-99 %); report Sec. 6.8 (closure 0.994/0.973/0.993/0.990)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -324,7 +324,7 @@
    {
     "id": "closure_r3",
     "what": "closure_Z at r = 3 (smallest of r = 2..5)",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD App. D 3",
     "tol_abs": 0.0005,
     "tol_rel": null,
     "mode": "scalar",
@@ -338,7 +338,7 @@
    {
     "id": "node_u0_test_tree",
     "what": "node job u = 0, m_t = 172.6/173.0 (alpha_s 0.1180): Q, gamma, couplings",
-    "paper": "PRD Sec. V C, App. C 4 (node widths)",
+    "paper": "PRD Sec. V B; App. D 3 (node widths)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -354,7 +354,7 @@
    {
     "id": "gamma_u0_172p6",
     "what": "gamma(u=0, m_t=172.6) vs the archived production shard X_main_u0.0000",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": null,
     "tol_rel": 1e-07,
     "mode": "scalar",
@@ -368,7 +368,7 @@
    {
     "id": "gamma_u0_173p0",
     "what": "gamma(u=0, m_t=173.0) vs X_main_u0.0000",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": null,
     "tol_rel": 1e-07,
     "mode": "scalar",
@@ -382,7 +382,7 @@
    {
     "id": "mc_0.1180_P0.9",
     "what": "critical m_t^pole, P1 = 0.9, alpha_s = 0.1180 (run05 centre)",
-    "paper": "PRL Table I; PRD Sec. V E–F",
+    "paper": "PRL 'Top-quark criterion'; PRD Sec. V B, Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -396,7 +396,7 @@
    {
     "id": "mc_0.1180_P0.5",
     "what": "critical m_t^pole, P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL core sentence, Table 1",
+    "paper": "PRL Eq. (7); PRD Eq. (40), Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -410,7 +410,7 @@
    {
     "id": "mc_0.1180_P0.1",
     "what": "critical m_t^pole, P1 = 0.1, alpha_s = 0.1180",
-    "paper": "PRL Table I",
+    "paper": "PRL 'Top-quark criterion'; PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -424,7 +424,7 @@
    {
     "id": "crit_all_alpha_s",
     "what": "critical m_t at alpha_s = 0.1171/0.1180/0.1189, P1 = 0.9/0.5/0.1",
-    "paper": "PRL Fig. 2(a); Table I",
+    "paper": "PRL Fig. 3(a); report Sec. 8.6",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -440,7 +440,7 @@
    {
     "id": "P1_172p60",
     "what": "P1(m_t = 172.60), alpha_s = 0.1180",
-    "paper": "PRL text (0.84)",
+    "paper": "PRL 'A universe that begins small' (0.84)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -454,7 +454,7 @@
    {
     "id": "P1_grid",
     "what": "P1 on the 172.0..173.8 grid",
-    "paper": "PRL Fig. 2(a)",
+    "paper": "PRL Fig. 3(a)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -470,7 +470,7 @@
    {
     "id": "lam_c",
     "what": "finite-volume threshold lam_c(mu_b) (hazard equivalent), P1 = 0.9/0.5/0.1",
-    "paper": "PRL headline (-0.0091/-0.0121/-0.0152)",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); PRD Sec. V B (-0.0121)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "tree",
@@ -486,7 +486,7 @@
    {
     "id": "shift_vs_no_cross",
     "what": "cross-term shift of m_c vs the T14b 2D direct + NNLO baseline",
-    "paper": "PRL Table I (-0.080/-0.118/-0.160)",
+    "paper": "PRL End Matter A (-0.12 GeV); PRD App. D 3 (-0.080/-0.118/-0.160)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -502,7 +502,7 @@
    {
     "id": "full_node_u2p5_main",
     "what": "node shard u = 2.5 (alpha_s 0.1180, 10 masses) recomputed",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -518,7 +518,7 @@
    {
     "id": "full_node_u5_als",
     "what": "node shard u = 5.0 (alpha_s 0.1171/0.1189) recomputed",
-    "paper": "PRD Sec. V C, App. C 4",
+    "paper": "PRD Sec. V B; App. D 3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",

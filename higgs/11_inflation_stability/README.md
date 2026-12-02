@@ -36,8 +36,8 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL one sentence; PRD Sec. V H | ξ_inf(EW) 0.04877/0.05512/0.06044 (α_s 0.118) | `r3/inflation_stability/run01/xi_inf_table.csv` : column `xi_inf_ew`, rows `mt`, `als` | same archived file |
-| PRD Sec. V H | ξ_inf(μ_b) 0.03030/0.03781/0.04413 | same : `xi_inf_mub` | same |
-| PRD Sec. V H | α_s = 0.1171/0.1189 rows | same | same |
-| PRD Sec. V H | MMR 2021 reproduction 0.05946 | `r3/inflation_stability/run01/repro/repro_step1.json`; `C155_summary.json` : `reproduction` | same |
-| PRD Sec. V H | all rows | `C155_summary.json` : `xi_inf_rows` | same |
+| Letter, 'Top-quark criterion' (ξ_H(μ_b) ≳ 0.04); PRD Sec. V C, Fig. 7; report Sec. 19.7 | ξ_inf(EW) 0.04877/0.05512/0.06044 (α_s 0.118) | `r3/inflation_stability/run01/xi_inf_table.csv` : column `xi_inf_ew`, rows `mt`, `als` | same archived file |
+| PRD Sec. V C, Fig. 7 | ξ_inf(μ_b) 0.03030/0.03781/0.04413 | same : `xi_inf_mub` | same |
+| report Sec. 12.6 | α_s = 0.1171/0.1189 rows | same | same |
+| report Sec. 12.6 | MMR 2021 reproduction 0.05946 | `r3/inflation_stability/run01/repro/repro_step1.json`; `C155_summary.json` : `reproduction` | same |
+| PRD Sec. V C, Fig. 7; report Sec. 12.6 | all rows | `C155_summary.json` : `xi_inf_rows` | same |

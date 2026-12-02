@@ -4,7 +4,7 @@ We find that the microwave background reads the shape fossil only when the short
 Over the predicted distribution of shapes, the probability that the fossil is readable while matched circles stay absent peaks at $0.34$ near a present size $L_0=1.075\,\dLSS$ and exceeds $0.1$ for $1.018<L_0/\dLSS<1.183$. %
 With the next-order zero-mode corrections the peak is $0.38$. %
 The model does not select $L_0$, and circle and likelihood searches allow the window.
-Section~\ref{rA:c-today} carries the fossil to today, Sec.~\ref{rA:c-shortest} shows that the shortest cycle decides readability, Sec.~\ref{rA:c-cov} gives the covariance and divergence, Sec.~\ref{rA:c-edges} the computed fossils and readout edges, Sec.~\ref{rA:c-ensemble} the readability over the predicted shapes, Sec.~\ref{rA:c-checks} the checks, Sec.~\ref{rA:c-size} the size of the torus, and Sec.~\ref{rA:c-tests} the tests.
+Section~\ref{rA:c-today} carries the fossil to today, Sec.~\ref{rA:c-shortest} shows that the shortest cycle decides readability, Sec.~\ref{rA:c-cov} gives the covariance and divergence, Sec.~\ref{rA:c-edges} the computed fossils and readout edges, Sec.~\ref{rA:c-ensemble} the readability over the predicted shapes, Sec.~\ref{rA:c-checks} the checks, Sec.~\ref{rA:c-size} the size of the torus, Sec.~\ref{rA:c-tests} the tests, and Sec.~\ref{rA:c-fixsize} what could fix the present size.
 
 \begin{figure}[tbp]
 \centering
@@ -297,3 +297,93 @@ A single sky is one draw from the predicted distribution.
 For two independent Gaussian amplitudes of width $\sigma_E$ the score of $\ln\sigma_E$ is $\sum_i(\beta_i^2/\sigma_E^2-1)$, whose variance is $2$ per amplitude, so the Fisher information on $\ln\sigma_E$ from the two aspect amplitudes of one torus is $4$, and even a perfect measurement tests the predicted width only to about $50\%$. %
 A null topology search out to a shortest cycle of about $1.05\,\dLSS$ would close the window.
 The Casimir sector leaves no other trace: its contribution to $\Delta N_{\rm eff}$ is negligible, and the primordial spectra are those of the plateau (Sec.~\ref{rep:spectra}).
+
+\subsection{What could fix the present size}
+\label{rA:c-fixsize}
+
+Section~\ref{rA:c-size} found that nothing in the model selects the inflaton value $\phi_b$ of the turning point, and with it the present size.
+Here we collect what two independent calculations, which we call A and B, found when they looked for a mechanism that does.
+Both use the benchmark of this report, $D\equiv\rANeff\rAgam=29.92$ at $\fzm=0.30$, $h=6.116\times10^{-6}\,\MPbar$, and the mapping
+\begin{equation*}
+y\equiv\ln\frac{L_0}{\dLSS}=N_{\rm post}-N_*-\ln\frac{2\pi}{\Lb\rAHeff}-\ln\frac{k_*\dLSS}{2\pi}=N_{\rm post}-68.39,
+\end{equation*}
+with $\ln(2\pi/\Lb\rAHeff)=7.27$, the horizon crossing of the whole torus of Sec.~\ref{rA:g-preparation}, and $\ln(k_*\dLSS/2\pi)=5.40$ for instant reheating. %
+Where the two calculations give different numbers, we give both and the assumption that differs.
+Calculation B also gives the floor of Eq.~\eqref{eq:rA-sizebound} in closed form for any slow-roll potential, $\sigma_N\geq[\tau_0\rAHeff/(2\epsilon_V(\phi_b)X)]^{1/2}$ with $\tau_0\rAHeff=\sqrt\pi\,\Gamma(\tfrac34)/\Gamma(\tfrac14)=0.59907$, which is $0.935$ at the reference turning point; calculation A finds $0.937$ from the linear response. %
+
+\paragraph{The barrier action and its weight.}
+Below the turning point the Casimir energy makes the region $L<\Lb$ classically forbidden.
+Its Euclidean action at fixed $\phi_b$ is
+\begin{equation*}
+S_E(\phi_b)=3.0277\,D^{3/4}V(\phi_b)^{-1/4}\simeq1.2\times10^4
+\end{equation*}
+in reduced Planck units, $11\,964$ at the reference turning point, and it falls slowly along the plateau, from $12\,011$ at $\phi_b=4.9\,\MPbar$ ($N_{\rm post}=38$) to $11\,936$ at $6.3\,\MPbar$ ($N_{\rm post}=125$); a fit gives $2S_E=23\,804+8402/N_{\rm post}$. %
+A wave function that decays into the barrier from outside, which is the growing solution seen from the inner region, weights the turning points by $e^{2S_E(\phi_b)}$, the sign of the no-boundary weight in Sec.~\ref{rA:c-size}.
+Near the window this weight is a prior $\propto e^{-\alpha y}$, with $\alpha=-d(2S_E)/dN_{\rm post}$: calculation A finds $\alpha=1.79$ from the one-dimensional barrier integral; calculation B uses that slope and confirms the one-dimensional barrier action with the two-dimensional Euclidean equations for the volume and the inflaton, whose action differs from it by $0.10$ out of $11\,963$ at $\phi_b=5.58\,\MPbar$. %
+This weight grows with the Casimir coefficient, $d(2S_E)=2S_E[\tfrac34\,dD/D-\tfrac14\,dV/V]$, and the coefficient grows away from the cube in the aspect directions (Sec.~\ref{rA:g-entropy}), so the weight does not favor the cube, in conflict with row~S5 of the paper and with assumption~\ref{assump:A8}.
+With the integrated measure $0.042$ of Eq.~\eqref{eq:rA-measure}, the probability of a readable fossil given that circles are absent is $P_{\rm cond}=1-e^{-0.042\,\alpha}$: $7.2\%$ in calculation A, with one readout edge per shape ($6.2$--$9.1\%$ for edges between $1.021$ and $1.039\,\dLSS$), and $7.3\%$ in calculation B, with the slope of calculation A and the profiled readout edges for $\ell\leq80$. %
+Both agree with the value $6.1\%$ of Sec.~\ref{rA:c-size}, which uses the edges for $\ell\leq30$, raised by the factor $1.2$ of the edges for $\ell\leq80$.
+Given no circles, $\ln L_0$ is then exponentially distributed above the circle bound with scale $1/\alpha=0.56$.
+Without the condition on the circles the same weight predicts circles: between the size at which one galaxy fits ($N_{\rm post}=58.2$) and the circle bound it falls by $e^{-21.4}$, and with an additional volume factor $e^{3N_{\rm post}}$ the far plateau wins.
+
+\paragraph{The momentum filter of the barrier (proved; computed in one and two dimensions).}
+Calculation A shows that the barrier also filters the inflaton momentum.
+A mode $e^{iP\phi}$ of the Wheeler--DeWitt equation,
+\begin{equation*}
+\psi_{xx}-6\psi_{\phi\phi}+12\bigl[e^{6x}V(\phi)-De^{2x}\bigr]\psi=0,\qquad x=\ln L,
+\end{equation*}
+has an allowed inner region $L<|P|/\sqrt{2D}$, and near its inner turning point only the Casimir term matters, so the solutions are the Bessel functions $I_{\pm i\nu}(w)$ and $K_{i\nu}(w)$ with $w=\sqrt{12D}\,e^x$ and $\nu=\sqrt6|P|$.
+A unit inner wave is $\Gamma(1+i\nu)I_{i\nu}(w)$ up to a phase, so the growing solution carries, relative to $P=0$, the factor
+\begin{equation*}
+|\Gamma(1+i\sqrt6P)|=\Bigl(\frac{\pi\nu}{\sinh\pi\nu}\Bigr)^{1/2}\to(2\pi\nu)^{1/2}e^{-(\pi\sqrt6/2)|P|},
+\end{equation*}
+that is $S_E(P)=S_E(0)-3.848|P|+\mathcal O(P^2/X)$, with a coefficient that depends only on the metric of minisuperspace and on $\rho_C\propto L^{-4}$.
+Quadrature at the physical parameters reproduces the coefficient to $10^{-5}$ at $P=1$ and to $3.4\%$ at $P=1000$; the mode equation at $X=60$ reproduces $\ln|\Gamma|$ to $0.02$ at $P=2$, with a residual that falls as $P^2/X$; and the two-dimensional equation at $X=30$, with $V$ modulated by $4\%$ and random inner data, gives outer envelopes in the ratio $e^{S_E(\phi)-S_E(0)}$ to an rms deviation of $0.016$ on a swing of $\pm1.6$. %
+For inner data that are not exponentially tuned the outer state is therefore the standing wave that decays into the barrier, with momentum distribution $|c(P)|^2\pi\nu/\sinh\pi\nu$, half maximum at $|P|=0.283$, $\dot\phi=1.2\times10^{-4}\,h$ at the turn and a shift of $0.004$ $e$-fold: time symmetry of the inflaton follows.
+The same factor forbids localization in $\phi_b$: the amplitude is analytic for $|{\rm Im}\,\phi|<3.85$, the probability kernel is $(\pi/2)\,{\rm sech}^2(\phi/2\sqrt6)$ with a full width of $8.6\,\MPbar$, and a feature of width $\delta$ costs $e^{-3.85/\delta}$, which is $e^{-5500}$ for the width $7\times10^{-4}\,\MPbar$ that the window needs.
+The filter at $|P|<8$ is set below the Planck length, but the difference that matters, a suppression of $e^{-5000}$ between $|P|\approx80$ and $1400$, arises where $L\geq10/\MPbar$ and the model is controlled.
+The construction is a bound on what a regular state can do, not the state of the model: in a toy computation with the volume and one aspect mode ($X=30$, $\kappa_E=19.32$), inner data regular at $L\to0$, including Gaussians of rms $0.05$ and $0.01$ about the cube, reach the turn with a weight of $10^{-30}$ inside $|\beta|<0.1$, in conflict with assumption~\ref{assump:A8}. %
+
+\paragraph{Stationarity of the finite-volume energy.}
+The rule of minimal energy variance, applied to the center of a mode, is a rule of stationarity (proved in calculation A).
+For $H_\phi=P^2/2m+mV_{\rm eff}(\phi)$, $m=\Lb^3$ and $V_{\rm eff}=V-D(\phi)/\Lb^4$, a real Gaussian of variance $s$ about $\phi_b$ has
+\begin{equation*}
+\rAVar\,H_\phi=\frac1{32m^2s^2}+F^2s+\frac{k^2s^2}2+\frac k{4m},\qquad F=mV_{\rm eff}'(\phi_b),\quad k=m|V_{\rm eff}''|,
+\end{equation*}
+which increases with $F^2$ at every $s$, so the minimum over the center lies where $F=0$, up to a negligible shift from the slow variation of $k$.
+The report and the paper already fix the center of every other homogeneous mode this way: the cube for AAA, the tetragonal shape for one or two periodic cycles, trivial holonomy and the origin of the Higgs zero mode.
+On the benchmark plateau $D$ does not depend on $\phi$ and $F=mV'>0$ everywhere, so the rule has no solution and drives $\phi_b$ to infinity.
+If matter couples to the inflaton as in the Jordan frame of $R+R^2$ gravity, the couplings at the turn are those at $\mu=e^{\phi_b/\sqrt6}/L$, and the running of the zero-mode energy makes $D$ grow with $\phi_b$, because $SU(3)$ and $SU(2)$ are asymptotically free.
+$V_{\rm eff}$ then has a maximum where $V'/V=D'/D$, and the energy variance an interior minimum there.
+Calculation A takes $d\ln D/d\phi=1.12\times10^{-3}$ from the gauge zero-mode energy alone and finds the stationary point at $N_{\rm post}=1095\pm58$, with the range $408$--$2452$ for $d\ln D/d\phi$ between $3\times10^{-3}$ and $5\times10^{-4}$, the uncertainty of the uncomputed two-loop Casimir running.
+Calculation B runs the couplings at two loops, includes the Higgs--hypercharge part of the zero-mode energy, and finds $d\ln D/d\ln\mu=2.55\times10^{-3}$ at the reference point and the force-free point at $N_{\rm post}=1203$. %
+Both place the stationary point about $10^3$ $e$-folds before the end of inflation, and the torus far beyond the horizon.
+Calculation B also finds a minimum of $S_E(\phi_b)$ at $N_{\rm post}=391\pm83$, which would select $\phi_b$ for the opposite, tunneling sign of the weight, $e^{-2S_E}$; it too lies far beyond the horizon.
+At the stationary point the matching scale is about $38\,\mub$, and the Higgs criterion would have to be evaluated there (not computed).
+For a $\mathbb Z_2$-symmetric hilltop the symmetry fixes the center and the uncertainty principle the spread, as for the shape, and both calculations find the size far beyond the horizon.
+Calculation A takes a quadratic hilltop that ends at $\phi_e=10\,\MPbar$ and imposes the observed tilt, $|\eta|\leq0.0175$, which gives $N_{\rm post}\geq368\pm64$.
+Calculation B considers every concave one-parameter hilltop with $n_s\geq0.955$, $|\eta_0|\leq0.0225$, and finds $N_{\rm post}\gtrsim250$, with medians from $208$ to $4.4\times10^5$ for six standard models. %
+Heavy species whose mass is fixed in the Jordan frame give no stable minimum, only an unstable stationary point at the lower edge of the threshold (calculation A).
+
+\paragraph{A trap at a point of enhanced symmetry.}
+The only mechanism found that fixes $\phi_b$ sharply is a trap.
+In calculation A, $n_F$ antiperiodic Weyl fermions with mass $g|\phi-\phi_0|$ become massless at $\phi_0$, and their finite-volume energy, $F_F(z)=0.39142-0.0638z^2+\ldots$ per fermion with $z=mL$, lowers $V_{\rm eff}$ there; a trap exists at the turn for $n_Fg>0.0069$.
+The barrier action rises at the trap, $2\Delta S_E=933$ for $n_F=4$ and $3666$ for $n_F=16$, minus about $65$ for the zero-point energy of the inflaton in the trap, so a regular wave function emerges in the trap ground state for any inner data; a two-dimensional Wheeler--DeWitt solution at $X=200$ confirms the localization, with variance $1.4\times10^{-4}$ against $1.2\times10^{-4}$ for the harmonic ground state.
+The trap releases the inflaton $2$--$3$ $e$-folds after the turn with $\sigma_y=0.04$--$0.085$, and the probability of a readable fossil without circles is $0.17$--$0.26$ ($0.30$--$0.45$ given no circles), provided $\phi_0$ lies within $\pm0.002\,\MPbar$ of a value between $5.52$ and $5.55\,\MPbar$.
+The species raise $D$ by $0.391\,n_F$, so $\Lb$ grows by $1.3\%$ ($n_F=4$) or $4.9\%$ ($n_F=16$), comparable to items already in the budgets. %
+The trap does not explain the window: it moves the free number from the initial condition to the Lagrangian parameter $\phi_0$, which has a chance of order $10^{-3}$ to lie in the band, and under a volume weight a long plateau beats it.
+Calculation B finds the same trade in a steep hilltop on a finite plateau, whose spread $\sigma_N=1.11/\lambda_+$ can fall below the floor but whose half-width must be tuned to about $3\times10^{-3}\,\MPbar$.
+
+\paragraph{Why no early-universe principle can aim at the window.}
+Every datum of the turning point depends on $\phi_b$ only through $e^{-\sqrt{2/3}\phi_b/\MPbar}=0.0105$, smoothly, so the plateau has an approximate shift symmetry; the barrier erases the information on the position, as shown above; and the window is defined late, by $\dLSS$ today and by the history of reheating.
+Instant reheating against reheating by weak decay moves the window by $5.4$ $e$-folds, $130$ window widths, and the width $0.042$ in $\ln L_0$ corresponds to a factor $1.66$ in the energy density at reheating.
+A flat torus smaller than the horizon changes no local physics, so there is no anthropic edge near the horizon.
+A principle can at best make $N_{\rm post}$ a sharp function of the parameters of the Lagrangian, and landing in the window is then a coincidence of measure about $0.042$ times the density. %
+Calculation B notes one way to raise the conditional probability without tuning: the slope of the weight $e^{2S_E}$ scales as $\alpha\simeq S_E\epsilon_V(\phi_b)\propto r^{3/4}$, so a steeper potential with a tensor ratio near the present bound, $r=0.022$--$0.035$, gives $\alpha=7$--$12$ and $P_{\rm cond}=26$--$40\%$; this replaces the benchmark plateau and needs the sign $e^{+2S_E}$ and the condition on a plateau and on the absence of circles. %
+The present size therefore remains open: no mechanism within the model fixes it, the natural extensions place the torus far beyond the horizon, and the only sharp mechanism found needs a parameter tuned to the window.
+
+\paragraph{The Euclidean cap.}
+Calculation B also constructed the smooth real cap of Sec.~\ref{rA:s-beg-euclid}, a hemisphere times a two-torus.
+Its numbers are corrected in Sec.~\ref{rA:s-beginnings}: with the static graviton the coefficient is $c_2=25\mathrm G$ rather than $\tfrac{73}3\mathrm G$, and the factor $0.70$ for the zero-mode energy does not apply, because that energy dilutes as the long cycle grows; the side of the two-torus is $675.7\,\MPbar^{-1}$, the equator is $627$ times longer, and the action is $-2.87\times10^6$ instead of $-2.37\times10^6$; uniqueness holds for all values of $B(0)$, by the constraint.
+The Lorentzian continuation does not freeze at the ratio $1.6\times10^4$: on the benchmark plateau the two-torus collapses on both branches, and with constant $V$ and free fields it would freeze at $3.7\times10^8$. %
+The cap therefore does not fix the size of a torus like ours, and its slope $\alpha_{\rm cap}=2|I_E|\epsilon_V\approx7\times10^2$, which would pin the shortest cycle to the circle bound, refers to an elongated universe that does not survive.

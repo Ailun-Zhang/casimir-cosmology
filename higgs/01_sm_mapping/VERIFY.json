@@ -18,7 +18,7 @@
    {
     "id": "lam_mu_b_172p60",
     "what": "lam(mu_b) at (172.60, 0.1180, 125.13), r3 central mapping",
-    "paper": "PRL: lam(mu_b) = -0.0098; PRD App. D 3",
+    "paper": "PRL: lam(mu_b) = -0.0098 ('Lifetime of the vacuum'); PRD Sec. V A",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "scalar",
@@ -46,7 +46,7 @@
    {
     "id": "yt_mu_b_172p60",
     "what": "y_t(mu_b) (0.4278267)",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.4",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "scalar",
@@ -60,7 +60,7 @@
    {
     "id": "gauge_mu_b",
     "what": "g2, gY, g3 at mu_b",
-    "paper": "PRD App. D 3 (0.5278/0.4428/0.5357)",
+    "paper": "report Sec. 4.5 (0.5278/0.4428/0.5357)",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -91,7 +91,7 @@
    {
     "id": "lam_c_consistency",
     "what": "lam(mu_b) at the run05 critical masses = lam_c of the run05 summary",
-    "paper": "PRL lam_c -0.0091/-0.0121/-0.0152",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); report Sec. 9.2 (-0.0091/-0.0121/-0.0152)",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -108,7 +108,7 @@
    {
     "id": "mbar_run05_tree",
     "what": "mbar_t(mbar_t) (4-loop QCD) at the run05 critical pole masses, 3 alpha_s",
-    "paper": "PRL Table I (mbar form); PRD App. D 3",
+    "paper": "PRL Eq. (7) (163.16); PRD Table IV (mbar form)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -125,7 +125,7 @@
    {
     "id": "mbar_P0.5",
     "what": "mbar_t(mbar_t) at P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL Table I (163.16)",
+    "paper": "PRL Eq. (7) (163.16)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -139,7 +139,7 @@
    {
     "id": "selftest",
     "what": "C148 self-tests (RGE implementations, QCD conversions, regressions)",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -156,7 +156,7 @@
    {
     "id": "compiled_vs_python_at_Mt",
     "what": "compiled SMDR fit minus Python port at Q = M_t (4 masses)",
-    "paper": "PRD App. D 3 (|dlam| <= 3e-6)",
+    "paper": "report Sec. 10.1 (|dlam| <= 3e-6)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -173,7 +173,7 @@
    {
     "id": "compiled_vs_python_mu_b",
     "what": "lam, y_t at mu_b: SMDR RG vs own RG vs Python central",
-    "paper": "PRD App. D 3 (dm_c <= 0.005 GeV)",
+    "paper": "report Sec. 10 (dm_c <= 0.005 GeV)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -190,7 +190,7 @@
    {
     "id": "matching_scale_configs",
     "what": "compiled matching-scale variations relative to xi = 1",
-    "paper": "PRD App. D 3 (+0.033/-0.019 GeV)",
+    "paper": "report Secs. 10.8, 19.4 (+0.033/-0.019 GeV)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -207,7 +207,7 @@
    {
     "id": "smdr_budget",
     "what": "rewritten SM-side budget at P1 = 0.5",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.8",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -224,7 +224,7 @@
    {
     "id": "compiled_refit_172p60",
     "what": "compiled SMDR 1.3 refit (all scales x1) at M_t = 172.60 recomputed vs archived",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.1",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -293,7 +293,7 @@
    {
     "id": "lam_mu_b_172p60",
     "what": "lam(mu_b) at (172.60, 0.1180, 125.13), r3 central mapping",
-    "paper": "PRL: lam(mu_b) = -0.0098; PRD App. D 3",
+    "paper": "PRL: lam(mu_b) = -0.0098 ('Lifetime of the vacuum'); PRD Sec. V A",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "scalar",
@@ -321,7 +321,7 @@
    {
     "id": "yt_mu_b_172p60",
     "what": "y_t(mu_b) (0.4278267)",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.4",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "scalar",
@@ -335,7 +335,7 @@
    {
     "id": "gauge_mu_b",
     "what": "g2, gY, g3 at mu_b",
-    "paper": "PRD App. D 3 (0.5278/0.4428/0.5357)",
+    "paper": "report Sec. 4.5 (0.5278/0.4428/0.5357)",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -365,7 +365,7 @@
    {
     "id": "lam_c_consistency",
     "what": "lam(mu_b) at the run05 critical masses = lam_c of the run05 summary",
-    "paper": "PRL lam_c -0.0091/-0.0121/-0.0152",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); report Sec. 9.2 (-0.0091/-0.0121/-0.0152)",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -381,7 +381,7 @@
    {
     "id": "mbar_run05_tree",
     "what": "mbar_t(mbar_t) (4-loop QCD) at the run05 critical pole masses, 3 alpha_s",
-    "paper": "PRL Table I (mbar form); PRD App. D 3",
+    "paper": "PRL Eq. (7) (163.16); PRD Table IV (mbar form)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -397,7 +397,7 @@
    {
     "id": "mbar_P0.5",
     "what": "mbar_t(mbar_t) at P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL Table I (163.16)",
+    "paper": "PRL Eq. (7) (163.16)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -411,7 +411,7 @@
    {
     "id": "selftest",
     "what": "C148 self-tests (RGE implementations, QCD conversions, regressions)",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -427,7 +427,7 @@
    {
     "id": "compiled_vs_python_at_Mt",
     "what": "compiled SMDR fit minus Python port at Q = M_t (4 masses)",
-    "paper": "PRD App. D 3 (|dlam| <= 3e-6)",
+    "paper": "report Sec. 10.1 (|dlam| <= 3e-6)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -443,7 +443,7 @@
    {
     "id": "compiled_vs_python_mu_b",
     "what": "lam, y_t at mu_b: SMDR RG vs own RG vs Python central",
-    "paper": "PRD App. D 3 (dm_c <= 0.005 GeV)",
+    "paper": "report Sec. 10 (dm_c <= 0.005 GeV)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -459,7 +459,7 @@
    {
     "id": "matching_scale_configs",
     "what": "compiled matching-scale variations relative to xi = 1",
-    "paper": "PRD App. D 3 (+0.033/-0.019 GeV)",
+    "paper": "report Secs. 10.8, 19.4 (+0.033/-0.019 GeV)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -475,7 +475,7 @@
    {
     "id": "smdr_budget",
     "what": "rewritten SM-side budget at P1 = 0.5",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.8",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -491,7 +491,7 @@
    {
     "id": "compiled_refit_172p60",
     "what": "compiled SMDR 1.3 refit (all scales x1) at M_t = 172.60 recomputed vs archived",
-    "paper": "PRD App. D 3",
+    "paper": "report Sec. 10.1",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",

@@ -39,8 +39,8 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRD Sec. V G | b_eff 1.3992/1.2991/1.1893; dλ_c/d ln η 0.00124/0.00206/0.00315; dm_c/d ln η −0.1898/−0.3113/−0.4732 | `r3/universality/run01/C156_summary.json` : `eta` | same archived file |
-| PRD Sec. V G | ∂ln\|λ_c\|/∂ln(g₂, g_Y, y_t) 0.663/0.163/0.627 | same : `couplings` | same |
-| PRD Sec. V G | N_C 13.124/20.871 → 21.068/23.669 | `C156_centre.json` | same |
-| PRD Sec. V G | flux sector 100.719/L, ratio 2.3565 | `C156_twist.json` | same |
+| PRD Sec. V D | b_eff 1.3992/1.2991/1.1893; dλ_c/d ln η 0.00124/0.00206/0.00315; dm_c/d ln η −0.1898/−0.3113/−0.4732 | `r3/universality/run01/C156_summary.json` : `eta` | same archived file |
+| PRD Sec. V D | ∂ln\|λ_c\|/∂ln(g₂, g_Y, y_t) 0.663/0.163/0.627 | same : `couplings` | same |
+| PRD Sec. V D | N_C 13.124/20.871 → 21.068/23.669 | `C156_centre.json` | same |
+| PRD Sec. V D | flux sector 100.719/L, ratio 2.3565 | `C156_twist.json` | same |
 | report Sec. 12 | run02 repair | `r3/universality/run02/C156_run02.json` | same |

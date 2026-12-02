@@ -1,0 +1,942 @@
+{
+ "step": "14_joint_modes",
+ "checks": [
+  {
+   "id": "modes",
+   "what": "exit times, mode functions, growth factors",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/modes_tables.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/modes_tables.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "joint_0.07",
+   "what": "margins and Delta P at xi = 0.07, m_t = 172.60, variant best (both prescriptions)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": "0.0700|1L"
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": "0.0700|1L"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "joint_0.07_rg",
+   "what": "same, lambda at the field",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": "0.0700|rg"
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": "0.0700|rg"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "joint_best_172.60",
+   "what": "all rows of the variant best at 172.60",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_best.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "post_172.20",
+   "what": "thresholds xi_c (production recipe), m_t = 172.20",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.20_post.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.20_post.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "post_172.60",
+   "what": "thresholds xi_c (production recipe), m_t = 172.60",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_post.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_post.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "post_172.96",
+   "what": "thresholds xi_c (production recipe), m_t = 172.96",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.96_post.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.96_post.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "results",
+   "what": "E3_results.json (all parts)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/E3_results.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/E3_results.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s",
+    "xi0.0700_K4_eps0.30"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_main",
+   "what": "joint_mt172.60_main.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_main.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_main.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_mad",
+   "what": "joint_mt172.60_mad.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_mad.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_mad.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_um76",
+   "what": "joint_mt172.60_um76.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_um76.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_um76.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_um90",
+   "what": "joint_mt172.60_um90.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_um90.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_um90.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_sw65",
+   "what": "joint_mt172.60_sw65.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_sw65.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_sw65.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_bestmad",
+   "what": "joint_mt172.60_bestmad.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_bestmad.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_bestmad.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.60_best65",
+   "what": "joint_mt172.60_best65.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.60_best65.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.60_best65.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.20_best",
+   "what": "joint_mt172.20_best.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.20_best.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.20_best.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "joint_mt172.96_best",
+   "what": "joint_mt172.96_best.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/joint_mt172.96_best.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/joint_mt172.96_best.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "obsfrac",
+   "what": "obsfrac.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/obsfrac.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/obsfrac.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "rgcheck",
+   "what": "rgcheck.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/rgcheck.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/rgcheck.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "tables_zero_vs_modes",
+   "what": "tables_zero_vs_modes.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/tables_zero_vs_modes.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/tables_zero_vs_modes.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "shell_factors_mt172.60_xi0.0700_cwin0.10",
+   "what": "shell_factors_mt172.60_xi0.0700_cwin0.10.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin0.10.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin0.10.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "shell_factors_mt172.60_xi0.0700_cwin1.50",
+   "what": "shell_factors_mt172.60_xi0.0700_cwin1.50.json",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin1.50.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin1.50.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "N_1",
+   "what": "lowest non-zero modes leave the Hubble radius 7.3 e-folds after the turn (7.27)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "N_1"
+   },
+   "expected": {
+    "value": 7.3
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "mass2",
+   "what": "mass squared -24 xi_H h^2 at the top of the barrier (kappa/xi at xi = 0.07)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "kappa_over_xi"
+   },
+   "expected": {
+    "value": 24
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "dP_1L",
+   "what": "further loss 5e-4 at xi_H = 0.07 (lambda at 1/L; computed 4.7e-4)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "dP_1L"
+   },
+   "expected": {
+    "value": 0.0005
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "dP_rg",
+   "what": "further loss 8e-4 at xi_H = 0.07 (lambda at the field; computed 7.9e-4)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "dP_rg"
+   },
+   "expected": {
+    "value": 0.0008
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "dP_1L_digits",
+   "what": "4.7e-4 (two digits)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "dP_1L"
+   },
+   "expected": {
+    "value": 0.00047
+   },
+   "tol_abs": 5.000000005000001e-06,
+   "tol_rel": null
+  },
+  {
+   "id": "dP_rg_digits",
+   "what": "7.9e-4 (two digits)",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "dP_rg"
+   },
+   "expected": {
+    "value": 0.00079
+   },
+   "tol_abs": 5.000000005000001e-06,
+   "tol_rel": null
+  },
+  {
+   "id": "shift",
+   "what": "xi_c rises by 0.0017",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "shift"
+   },
+   "expected": {
+    "value": 0.0017
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "xic_zero",
+   "what": "from 0.0737",
+   "paper": "report Sec. 12.7 (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "xi_c_zero_mid"
+   },
+   "expected": {
+    "value": 0.0737
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "xic_zero_half",
+   "what": "(25)",
+   "paper": "report Sec. 12.7 (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "xi_c_zero_half"
+   },
+   "expected": {
+    "value": 0.0025
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "xic_joint",
+   "what": "to 0.0754",
+   "paper": "report Sec. 12.7 (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "xi_c_joint_mid"
+   },
+   "expected": {
+    "value": 0.0754
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "xic_joint_half",
+   "what": "(25)",
+   "paper": "report Sec. 12.7 (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "xi_c_joint_half"
+   },
+   "expected": {
+    "value": 0.0025
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "xic_threshold",
+   "what": "threshold with the non-zero modes 0.075",
+   "paper": "PRD Sec. V C (xi_H condition: the non-zero modes)",
+   "computed": {
+    "file": "WORK:v13/E3_joint_modes/derived_E3.json",
+    "key": "xi_c_joint_mid"
+   },
+   "expected": {
+    "value": 0.075
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  }
+ ]
+}

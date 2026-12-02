@@ -227,6 +227,69 @@
      "new": "C81 = json.loads(WP.wfile(\"fu/C81/C81_results.json\").read_text())"
     }
    ]
+  },
+  "04_size/casimir_massive.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/casimir_massive.py",
+   "source_sha256": "d1532b677aa5202077977079357f7c5c2f47ef415db3d5ee0f155e21407e517c",
+   "copy_sha256": "05df7f11e162674d7ab34c6f8a2215d555de0e2ea678579220980a697b054888",
+   "substitutions": []
+  },
+  "04_size/s1_background.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s1_background.py",
+   "source_sha256": "2b294f80098394c3aff7186a267264f080a5d402553bff2610c601df29f85ea8",
+   "copy_sha256": "e08763781f1db231ae85a52fd1213018de634e7d6322528a2973801979256567",
+   "substitutions": []
+  },
+  "04_size/s2_barrier_filter.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s2_barrier_filter.py",
+   "source_sha256": "ffc71827b8583f6f4ac5c64ca1d789c27c7aaf44e6980f9dda0510310144020b",
+   "copy_sha256": "47aa1b6a9b34889b92dbbf6de806f21e0bed2d18bb0eaab9f1317a0f80055c20",
+   "substitutions": []
+  },
+  "04_size/s4_trap.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s4_trap.py",
+   "source_sha256": "833c979a78e01e2f27fcc9ab7137fd3d213746970d61433e1733a38051dfe28f",
+   "copy_sha256": "53700be4056822125cda41c745ee614e802ba0f8b72d557e9137f9a3e99c98b6",
+   "substitutions": []
+  },
+  "04_size/s5_stationary.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s5_stationary.py",
+   "source_sha256": "035e33dbafc33f0cc5b04b3acc15c818fdf3dec5f003c329e18761ca48529ec3",
+   "copy_sha256": "d687da6d322be256adef5978a88dc4803a6c0977517733928c8c62ffa1d30dcc",
+   "substitutions": []
+  },
+  "04_size/s5b_threshold.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s5b_threshold.py",
+   "source_sha256": "2d93dccd146cb9b2ea8d9838c9798af1c86d3a6925ecf10a65a09db281b822f5",
+   "copy_sha256": "2dd78fd02d57b8d78ce59683925fabf891568ac60305c555fbb474e98dac0483",
+   "substitutions": []
+  },
+  "04_size/s6_wdw_trap.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s6_wdw_trap.py",
+   "source_sha256": "d9ebd252240de73096fe6637847ad8397802720612c9a8016f49a8fa0011fe4e",
+   "copy_sha256": "ca62406101bfe75bc6d1cd2264c1327e8ee76b72e3eaf61ecbe8fd47e00373d9",
+   "substitutions": []
+  },
+  "04_size/s7_summary_numbers.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s7_summary_numbers.py",
+   "source_sha256": "892a3f60606b0c549ccde5c67c8850e92955dc1333dc848f1f29093e724c3047",
+   "copy_sha256": "440c02cee0072b776bf4829625ec07e7e743d4816c40a3a8f942d6315fad1571",
+   "substitutions": []
+  },
+  "04_size/s8_shape_regular.py": {
+   "source": "04_calculations/code/20261201_restructure/SIZE_problem/fable/s8_shape_regular.py",
+   "source_sha256": "38b26075dc80e2db2760eea2299d3627cab772951b41dbf0e614f04e082c91c8",
+   "copy_sha256": "a95aefd00fb6df9458028d23e80ce9b1fabcf910fc1c7820570ddb3b39e748b0",
+   "substitutions": []
+  }
+ },
+ "additions": {
+  "v1.3.0": {
+   "built_utc": "2026-12-01T23:56:59Z",
+   "steps": [
+    "04_size"
+   ],
+   "rule": "copied unchanged apart from the PROVENANCE line (the scripts use no file paths)"
   }
  }
 }

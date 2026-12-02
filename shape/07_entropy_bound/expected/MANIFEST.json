@@ -1,0 +1,17 @@
+{
+ "v13/E0_entropy_bound/e0_entropy_bound.json": {
+  "source": "04_calculations/results/20261201_restructure/E0_entropy_bound/e0_entropy_bound.json",
+  "sha256": "ec8b0bae3cce02356c5c9f92635f7650fdd6531de6f3e2de5bf4e09b79fadd03",
+  "bytes": 2403
+ },
+ "v13/E0_entropy_bound/e0b_budget_shapes.json": {
+  "source": "04_calculations/results/20261201_restructure/E0_entropy_bound/e0b_budget_shapes.json",
+  "sha256": "aa93061928b2430f4dc5f441406435ee924ba4ffac0192b44bbba1d2a79579f5",
+  "bytes": 2453
+ },
+ "v13/E0_entropy_bound/e0c_entropy_shapes.json": {
+  "source": "04_calculations/results/20261201_restructure/E0_entropy_bound/e0c_entropy_shapes.json",
+  "sha256": "30c69a31fc7964b56a8435bdbca9a842af8559b4d07a512b3508995893533d14",
+  "bytes": 1080
+ }
+}

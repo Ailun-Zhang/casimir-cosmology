@@ -32,8 +32,8 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. IV B (`sec:pa-zeromodes`), Table I; App. B 2 | ξ = 0.2993 / 0.2999 / 0.3043 | `fu/C72/C72_summary.json` : `r_band/one-loop mu=1/L_b/exact_local_dmc_r/lam{0,0.01,0.1}` | `04_calculations/results/20261011_claude_followup/C72/C72_summary.json` |
-| PRD App. B 2 (Eq. `eq:pa-gauss-bound`) | ξ ≥ 0.2580, ξ ≤ 0.3083 | same : `.../lower_operator_bound_r`, `.../upper_gauss_r/0.01` | same |
-| PRD App. B 2 | DMC 2.1402(5), 4.1171(14), 12.5869(22) | same : `comparisons_ours_vs_codex/*` | same |
-| PRD App. B 2 | LE_EW = 4.4478(13) / 4.4750(17); Higgs cost 1.78/L vs 0.46/L (×3.9) | `fu/C72/C72_dmc_results.json` : `extrapolated/ew_running_lam*`; `C72_summary.json` : `higgs_coupled_vs_decoupled` | `.../C72/C72_dmc_results.json` |
-| PRD Sec. IV B (next order) | ξ → 0.2826 (≈ 0.28); dξ_hol = −0.0140, dξ_Higgs = −0.0033 | `fu/C81/C81_results.json` : `r_first_order/landau_3pol`; `fu/C78/C78_results.json` : `shifts/*` | `.../C81/`, `.../C78/` |
+| PRD Sec. II C (`sec:pa-zeromodes`), Table II; App. B 2; report Sec. 4.4 (0.3043) | ξ = 0.2993 / 0.2999 / 0.3043 | `fu/C72/C72_summary.json` : `r_band/one-loop mu=1/L_b/exact_local_dmc_r/lam{0,0.01,0.1}` | `04_calculations/results/20261011_claude_followup/C72/C72_summary.json` |
+| PRD App. B 2 | ξ ≥ 0.2580, ξ ≤ 0.3083 | same : `.../lower_operator_bound_r`, `.../upper_gauss_r/0.01` | same |
+| report Sec. 4.4 | DMC 2.1402(5), 4.1171(14), 12.5869(22) | same : `comparisons_ours_vs_codex/*` | same |
+| report Sec. 4.4 | LE_EW = 4.4478(13) / 4.4750(17); Higgs cost 1.78/L vs 0.46/L (×3.9) | `fu/C72/C72_dmc_results.json` : `extrapolated/ew_running_lam*`; `C72_summary.json` : `higgs_coupled_vs_decoupled` | `.../C72/C72_dmc_results.json` |
+| PRD Sec. II C (next order); App. B 2 | ξ → 0.2826 (≈ 0.28); dξ_hol = −0.0140, dξ_Higgs = −0.0033 | `fu/C81/C81_results.json` : `r_first_order/landau_3pol`; `fu/C78/C78_results.json` : `shifts/*` | `.../C81/`, `.../C78/` |

@@ -43,7 +43,7 @@ addendum), `…/derivations/20261015_claude_v12_writing/claims_run05/D132_claims
 <!-- VERIFY-BLOCK-START -->
 | mode | date (UTC) | checks passed | skipped | timings (s) |
 |---|---|---|---|---|
-| quick | 2026-10-17T01:59:59Z | 16/16 | 0 | C154 core run05 19; C154 correction run05 12; fcc_exclusion.py 1; pbar_direct_mc.py 116; crit_variants.py 1; table1_rebuild.py 1; C154 core t1new 22; C154 correction t1new 13; C154 core regress run02 22; C154 correction regress run02 12; compare_claims.py 1 |
+| quick | 2026-10-22T04:19:10Z | 16/16 | 0 | C154 core run05 17; C154 correction run05 10; fcc_exclusion.py 1; pbar_direct_mc.py 82; crit_variants.py 1; table1_rebuild.py 0; C154 core t1new 14; C154 correction t1new 8; C154 core regress run02 14; C154 correction regress run02 8; compare_claims.py 1 |
 | full | 2026-10-15T20:18:15Z | 14/14 | 0 | mu_scan.py run (66 node jobs, 15 workers, first full attempt of this session) 689; mu_scan.py run (resume, all shards present) 25; mu_scan.py post 9; claims layer (core, correction, MC, variants, rebuild, t1new, regress, compare) 367 |
 
 Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs, Python 3.12.13, numpy 2.5.1, scipy 1.17.1.
@@ -52,13 +52,13 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number (run05) | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL claim sentence; PRD Sec. V F | P̄₁ direct 0.7300 (rebuilt Table 1 composite; round-3 composite 0.7302; run02 0.7271) | `w/claims_run05/run01/t1new/C154_correction_summary.json` : `marginal/equal_mass/D1_direct_pole/Pbar` | same archived file (C161) |
-| PRL range; PRD Sec. V F | P̄₁ for σ-pole, MSR, m̄_t, ATLAS+CMS, CMS, BKPV/FJ variant | same : `marginal/equal_mass/*` | same |
-| PRL one sentence; PRD Sec. V F | Bayes B_ex, B_sel | same : `bayes` | same |
-| PRD Sec. V F | HL-LHC separation 1.7–2.5σ | same : `HLLHC` | same |
-| PRL Fig. 2; PRD Sec. V F | critical masses incl. P₁ = 0.05; exclusion thresholds; FCC-ee 5.3σ | `w/claims_run05/run01/C154_summary.json` : `critical_mt`, `exclusion_mt`, `future`; `future_reach.csv`, `exclusion_mt.csv` | same |
-| PRL End Matter B; PRD Sec. V F | FCC-ee exclusion strength: central P₁ = 0.023 and B_ex = 0.033 at m̂ = 173.68 GeV (`\PoneAtExclFCC`, `\BexFCC`) | `w/claims_run05/run01/fcc_exclusion.json` : `headline` | same archived file (R18) |
-| PRL Fig. 2(a, b) data | P₁(m_t, α_s) grid, contours, ellipses, ξ curves | `fig2a_*.csv`, `fig2b_*` in `w/claims_run05/run01/` | same |
-| PRL Table I (rebuilt) | model composite +0.0721/−0.0842 at P₁ = 0.5; matching row +0.012/−0.049 | `w/claims_run05/run01/table1_rebuild.json`, `table1_error_budget_run05.csv` | same |
-| PRD Sec. V D, App. D 2 | P₂ critical 172.380/172.764/173.131; B3 172.486/172.953/173.414 | `w/claims_run05/run01/crit_variants.json` : `run05` | same |
-| PRD Sec. V F | independent MC P̄₁ (0.7304 direct) | `w/claims_run05/run01/pbar_direct_mc.json` : `results` | same |
+| Letter, 'Present data and FCC-ee' and End Matter B; PRD Sec. V B | P̄₁ direct 0.7300 (rebuilt Table 1 composite; round-3 composite 0.7302; run02 0.7271) | `w/claims_run05/run01/t1new/C154_correction_summary.json` : `marginal/equal_mass/D1_direct_pole/Pbar` | same archived file (C161) |
+| Letter, 'Present data and FCC-ee' and End Matter B; PRD Sec. V B; report Sec. 11.5 | P̄₁ for σ-pole, MSR, m̄_t, ATLAS+CMS, CMS, BKPV/FJ variant | same : `marginal/equal_mass/*` | same |
+| Letter End Matter B; report Sec. 11.6 | Bayes B_ex, B_sel | same : `bayes` | same |
+| PRD Sec. VI C; report Sec. 11.7 | HL-LHC separation 1.7–2.5σ | same : `HLLHC` | same |
+| Letter Fig. 3(b), 'Present data and FCC-ee'; report Sec. 11.7 | critical masses incl. P₁ = 0.05; exclusion thresholds; FCC-ee 5.3σ | `w/claims_run05/run01/C154_summary.json` : `critical_mt`, `exclusion_mt`, `future`; `future_reach.csv`, `exclusion_mt.csv` | same |
+| Letter End Matter B; report Sec. 11.7 | FCC-ee exclusion strength: central P₁ = 0.023 and B_ex = 0.033 at m̂ = 173.68 GeV (`\PoneAtExclFCC`, `\BexFCC`) | `w/claims_run05/run01/fcc_exclusion.json` : `headline` | same archived file (R18) |
+| PRL Fig. 3(a, b) data | P₁(m_t, α_s) grid, contours, ellipses, ξ curves | `fig2a_*.csv`, `fig2b_*` in `w/claims_run05/run01/` | same |
+| Letter, 'Top-quark criterion' (model error) and End Matter A (matching); PRD Table IV; App. D 2 | model composite +0.0721/−0.0842 at P₁ = 0.5; matching row +0.012/−0.049 | `w/claims_run05/run01/table1_rebuild.json`, `table1_error_budget_run05.csv` | same |
+| PRD Sec. V B (P₂ = P₁² at 172.76); report Sec. 9.6 | P₂ critical 172.380/172.764/173.131; B3 172.486/172.953/173.414 | `w/claims_run05/run01/crit_variants.json` : `run05` | same |
+| PRD Sec. V B; report Sec. 11.5 | independent MC P̄₁ (0.7304 direct) | `w/claims_run05/run01/pbar_direct_mc.json` : `results` | same |

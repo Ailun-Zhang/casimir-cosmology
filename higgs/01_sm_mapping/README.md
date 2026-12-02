@@ -51,12 +51,12 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL core sentence; PRD App. D 3 | λ(μ_b) = −0.0097741 at (172.60, 0.1180, 125.13) | `r3/sm_mapping/package/sm_point.json` : `point_172p60_0p1180_125p13/lam_mu_b` | `r3/sm_mapping/run01/C148_summary.json` : same key |
-| PRD App. D 3 | y_t(μ_b) = 0.4278267; g₂/g_Y/g₃ = 0.52776/0.44277/0.53565 | same file : `yt_mu_b`, `g2_mu_b`, `gY_mu_b`, `g3_mu_b` | same |
-| PRL (μ_b ≈ M̄_P/722) | μ_b = 3.3726×10¹⁵ GeV | `sm_point.json` : `mu_b_GeV` | `zmlib/sm_provider.py` (`MPBAR`, `MU_B`) |
-| PRL headline | λ_c = λ(μ_b; m_c) = −0.0091/−0.0121/−0.0152 | `sm_point.json` : `lam_mu_b_at_run05_critical_mt` | `r3/holonomy_cross/run05/C149_run05_summary.json` : `lam_c` |
-| PRL Table I (m̄ form) | m̄_t(m̄_t) 162.7281/163.1637/163.6012 (α_s 0.1180; also 0.1171/0.1189) | `r3/sm_mapping/run02/R3_mbar_run05.json` : `new_central/<α_s>/P1=*/mbar_mbar_QCD4L` | same archived file |
-| PRD App. D 3 | compiled SMDR − Python at Q = M_t; λ(μ_b) SMDR-RG / own RG / Python | `r3/sm_mapping/run02/C148r2_summary.json` : `A_match_at_Mt_compiled_minus_python`, `B_mu_b` | same archived file |
-| PRD App. D 3 | compiled matching-scale variation +0.0331/−0.0186 GeV | `C148r2_summary.json` : `E_budget_P1=0.5/a_matching_scale_compiledSMDR/common_xi` | same |
-| PRD App. D 3 | benchmarks (BKPV critical M_t 171.453; r2→r3 chain +0.063 GeV) | `r3/sm_mapping/run01/C148_bench.json` (full mode) | `run01/C148_bench.json`; `C148_summary.json` : `r2_to_r3_chain_at_172p6` |
+| Letter, 'Lifetime of the vacuum'; PRD Sec. V A | λ(μ_b) = −0.0097741 at (172.60, 0.1180, 125.13) | `r3/sm_mapping/package/sm_point.json` : `point_172p60_0p1180_125p13/lam_mu_b` | `r3/sm_mapping/run01/C148_summary.json` : same key |
+| report Secs. 4.5, 10.4 | y_t(μ_b) = 0.4278267; g₂/g_Y/g₃ = 0.52776/0.44277/0.53565 | same file : `yt_mu_b`, `g2_mu_b`, `gY_mu_b`, `g3_mu_b` | same |
+| Letter, introduction (μ_b ≈ M̄_P/722) | μ_b = 3.3726×10¹⁵ GeV | `sm_point.json` : `mu_b_GeV` | `zmlib/sm_provider.py` (`MPBAR`, `MU_B`) |
+| Letter, 'Top-quark criterion' (about −0.012); PRD Sec. V B (−0.0121); report Sec. 9.2 | λ_c = λ(μ_b; m_c) = −0.0091/−0.0121/−0.0152 | `sm_point.json` : `lam_mu_b_at_run05_critical_mt` | `r3/holonomy_cross/run05/C149_run05_summary.json` : `lam_c` |
+| Letter Eq. (7) (163.16); PRD Table IV | m̄_t(m̄_t) 162.7281/163.1637/163.6012 (α_s 0.1180; also 0.1171/0.1189) | `r3/sm_mapping/run02/R3_mbar_run05.json` : `new_central/<α_s>/P1=*/mbar_mbar_QCD4L` | same archived file |
+| report Sec. 10.1 | compiled SMDR − Python at Q = M_t; λ(μ_b) SMDR-RG / own RG / Python | `r3/sm_mapping/run02/C148r2_summary.json` : `A_match_at_Mt_compiled_minus_python`, `B_mu_b` | same archived file |
+| report Secs. 10.8, 19.4 | compiled matching-scale variation +0.0331/−0.0186 GeV | `C148r2_summary.json` : `E_budget_P1=0.5/a_matching_scale_compiledSMDR/common_xi` | same |
+| report Secs. 10.5–10.6 | benchmarks (BKPV critical M_t 171.453; r2→r3 chain +0.063 GeV) | `r3/sm_mapping/run01/C148_bench.json` (full mode) | `run01/C148_bench.json`; `C148_summary.json` : `r2_to_r3_chain_at_172p6` |
 | report Sec. 10.5 | absolute-stability bound m_stab = 170.99 GeV (m0 − m_stab = 0.10 GeV) | `w/abs_stability/abs_stability.json` : `central/m_stab_pole`, `central/m0_pole` | `abs_stability.json` (this directory; `abs_stability.py`, rep-B 2026-10-16) |

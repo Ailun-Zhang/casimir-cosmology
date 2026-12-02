@@ -15,8 +15,9 @@ T14a run; renamed so that it does not shadow `../zmlib/C140_beyond_bo.py`); `C72
 `dmc_one_shard.py` (new) reruns one production shard.
 
 **Status.** Numerically checked with independent methods; conditions: v11 couplings, round-2 model (no cross terms),
-ΔQ → γ conversion assumes an unchanged barrier (supported by WKB and tail amplitude). PRL Table 1 takes the one-sided
-envelope +0.011/+0.018/+0.025 GeV (P₁ = 0.1 linearly extrapolated).
+ΔQ → γ conversion assumes an unchanged barrier (supported by WKB and tail amplitude). Table 1 of the October 2026 Letter took
+the one-sided envelope +0.011/+0.018/+0.025 GeV (P₁ = 0.1 linearly extrapolated); PRD Table IV carries the WKB
+estimate as a one-sided +0.020 GeV (App. D 4).
 
 **Run.**
 ```
@@ -41,9 +42,9 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRD Sec. V B | ΔQ (same wall) −0.0032(8) (λ = −0.010), −0.0034(9) (−0.013) | `r3/fulldim_dmc/run01/C151_summary.json` : `lam_neg/-0.01/dQ_ex_main`, `lam_neg/-0.013/dQ_ex_main` | same archived file |
-| PRD Sec. V B | λ = 0: Q_full 4.44659(94) vs C72 4.4478(13) | same : `lam0_regression` | same |
-| PRD Sec. V B | tail amplitude A = 0.92(16)/1.03(7); WKB 0.937/0.973; CAP d ln γ/dQ | same : `lam_neg/*/tail_fit`, `wkb`, `conversion` | same |
-| PRD Sec. V B | 3D collective coordinate γ_3D/γ_2D 0.9992–1.0000 | same : `model_3D_zeta` | same |
-| PRL Table I 'full-dimensional validation' | Δm_c +0.0046(11)/+0.0075(19) GeV with the run05 slopes (`09_claims`: `w/claims_run05/run01/table1_rebuild.json` : `t14a/central`); C151 with the earlier slopes +0.0043(10)/+0.0070(17) | same : `delta_m_c` | same |
-| PRD Sec. V B | DMC energies per wall and tau | `r3/fulldim_dmc/run01/T14a_dmc_combined.json`, `shards/*.json` | same archived files |
+| Letter End Matter A (−0.003); report Sec. 18.5 | ΔQ (same wall) −0.0032(8) (λ = −0.010), −0.0034(9) (−0.013) | `r3/fulldim_dmc/run01/C151_summary.json` : `lam_neg/-0.01/dQ_ex_main`, `lam_neg/-0.013/dQ_ex_main` | same archived file |
+| report Sec. 18.5 | λ = 0: Q_full 4.44659(94) vs C72 4.4478(13) | same : `lam0_regression` | same |
+| PRD App. D 4 | tail amplitude A = 0.92(16)/1.03(7); WKB 0.937/0.973; CAP d ln γ/dQ | same : `lam_neg/*/tail_fit`, `wkb`, `conversion` | same |
+| report Sec. 18.6 | 3D collective coordinate γ_3D/γ_2D 0.9992–1.0000 | same : `model_3D_zeta` | same |
+| Letter End Matter A (+0.008 GeV); PRD App. D 4 | Δm_c +0.0046(11)/+0.0075(19) GeV with the run05 slopes (`09_claims`: `w/claims_run05/run01/table1_rebuild.json` : `t14a/central`); C151 with the earlier slopes +0.0043(10)/+0.0070(17) | same : `delta_m_c` | same |
+| PRD App. D 4; report Sec. 18.5 | DMC energies per wall and tau | `r3/fulldim_dmc/run01/T14a_dmc_combined.json`, `shards/*.json` | same archived files |

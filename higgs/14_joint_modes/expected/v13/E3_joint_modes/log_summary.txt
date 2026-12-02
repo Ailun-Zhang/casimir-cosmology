@@ -1,0 +1,96 @@
+maximum of the growing-mode field, E[max]/sigma_ref:
+  p=3.30 s+=0.150: K=8 2.561  K=16 3.111  K=32 3.602(+-0.020) | increments 0.550 0.492  ratio 0.895 (2^-s = 0.901) | K->inf 8.092 | std 0.32
+  p=3.65 s+=0.325: K=8 3.064  K=16 3.532  K=32 3.904(+-0.026) | increments 0.468 0.372  ratio 0.795 (2^-s = 0.798) | K->inf 5.377 | std 0.41
+  p=4.00 s+=0.500: K=8 3.155  K=16 3.498  K=32 3.741(+-0.029) | increments 0.343 0.243  ratio 0.710 (2^-s = 0.707) | K->inf 4.329 | std 0.45
+  p=4.50 s+=0.750: K=8 3.076  K=16 3.272  K=32 3.391(+-0.031) | increments 0.196 0.119  ratio 0.606 (2^-s = 0.595) | K->inf 3.566 | std 0.49
+  p=5.00 s+=1.000: K=8 2.935  K=16 3.043  K=32 3.099(+-0.033) | increments 0.108 0.056  ratio 0.520 (2^-s = 0.500) | K->inf 3.156 | std 0.51
+  deep p=3.30: increments 16->32 0.425, 32->64 0.500, sum 0.925 +- 0.037 (predicted 0.935)
+  deep p=4.00: increments 16->32 0.216, 32->64 0.204, sum 0.421 +- 0.022 (predicted 0.415)
+  deep p=4.50: increments 16->32 0.110, 32->64 0.077, sum 0.188 +- 0.014 (predicted 0.190)
+best|1L      xi_c zero = 0.03062 (f2 0.03062) | joint: dP 0.03633 (+0.00571)  dP_obs 0.03624 (+0.00563)  dP_nl 0.03601 (+0.00540)  dP_nl_obs 0.03595 (+0.00533)
+best|rg      xi_c zero = 0.03865 (f2 0.04033) | joint: dP 0.04509 (+0.00644)  dP_obs 0.04495 (+0.00630)  dP_nl 0.04477 (+0.00613)  dP_nl_obs 0.04466 (+0.00602)
+               with the side-rule baseline: dP 0.04623 (+0.00590)  dP_obs 0.04613 (+0.00579)  dP_nl 0.04600 (+0.00567)  dP_nl_obs 0.04592 (+0.00558)
+main|1L      xi_c zero = 0.07125 (f2 0.07125) | joint: dP 0.07304 (+0.00179)
+main|rg      xi_c zero = 0.07624 (f2 0.07638) | joint: dP 0.07811 (+0.00187)
+               with the side-rule baseline: dP 0.07819 (+0.00181)
+um76|1L      xi_c zero = 0.07125 (f2 0.07125) | joint: dP 0.07298 (+0.00173)
+um76|rg      xi_c zero = 0.07624 (f2 0.07638) | joint: dP 0.07805 (+0.00180)
+               with the side-rule baseline: dP 0.07813 (+0.00175)
+best|1L      xi_c zero = 0.07125 (f2 0.07125) | joint: dP 0.07298 (+0.00173)  dP_obs 0.07294 (+0.00168)  dP_nl 0.07293 (+0.00168)  dP_nl_obs 0.07289 (+0.00164)
+best|rg      xi_c zero = 0.07624 (f2 0.07638) | joint: dP 0.07805 (+0.00180)  dP_obs 0.07800 (+0.00176)  dP_nl 0.07799 (+0.00175)  dP_nl_obs 0.07795 (+0.00171)
+               with the side-rule baseline: dP 0.07813 (+0.00175)  dP_obs 0.07809 (+0.00171)  dP_nl 0.07808 (+0.00169)  dP_nl_obs 0.07804 (+0.00166)
+bestmad|1L   xi_c zero = 0.07120 (f2 0.07120) | joint: dP 0.07296 (+0.00175)  dP_obs 0.07291 (+0.00170)  dP_nl 0.07290 (+0.00169)  dP_nl_obs 0.07285 (+0.00165)
+bestmad|rg   xi_c zero = 0.07636 (f2 0.07636) | joint: dP 0.07812 (+0.00176)  dP_obs 0.07807 (+0.00171)  dP_nl 0.07805 (+0.00169)  dP_nl_obs 0.07801 (+0.00165)
+               with the side-rule baseline: dP 0.07812 (+0.00176)  dP_obs 0.07807 (+0.00171)  dP_nl 0.07805 (+0.00169)  dP_nl_obs 0.07801 (+0.00165)
+best65|1L    xi_c zero = 0.07128 (f2 0.07130) | joint: dP 0.07309 (+0.00181)  dP_obs 0.07304 (+0.00175)  dP_nl 0.07303 (+0.00175)  dP_nl_obs 0.07298 (+0.00170)
+best65|rg    xi_c zero = 0.07567 (f2 0.07581) | joint: dP 0.07756 (+0.00189)  dP_obs 0.07750 (+0.00183)  dP_nl 0.07748 (+0.00182)  dP_nl_obs 0.07744 (+0.00177)
+               with the side-rule baseline: dP 0.07766 (+0.00185)  dP_obs 0.07761 (+0.00180)  dP_nl 0.07759 (+0.00178)  dP_nl_obs 0.07754 (+0.00174)
+um90|1L      xi_c zero = 0.07125 (f2 0.07125) | joint: dP 0.07325 (+0.00200)
+um90|rg      xi_c zero = 0.07624 (f2 0.07638) | joint: dP 0.07840 (+0.00215)
+               with the side-rule baseline: dP 0.07847 (+0.00208)
+sw65|1L      xi_c zero = 0.07128 (f2 0.07129) | joint: dP 0.07315 (+0.00186)
+sw65|rg      xi_c zero = 0.07567 (f2 0.07581) | joint: dP 0.07763 (+0.00197)
+               with the side-rule baseline: dP 0.07774 (+0.00193)
+mad|1L       xi_c zero = 0.07120 (f2 0.07120) | joint: dP 0.07301 (+0.00181)
+mad|rg       xi_c zero = 0.07636 (f2 0.07636) | joint: dP 0.07819 (+0.00183)
+               with the side-rule baseline: dP 0.07819 (+0.00183)
+best|1L      xi_c zero = 0.11990 (f2 0.11990) | joint: dP 0.12026 (+0.00036)  dP_obs 0.12025 (+0.00035)  dP_nl 0.12025 (+0.00034)  dP_nl_obs 0.12024 (+0.00034)
+best|rg      xi_c zero = 0.12128 (f2 0.12128) | joint: dP 0.12167 (+0.00039)  dP_obs 0.12166 (+0.00037)  dP_nl 0.12163 (+0.00035)  dP_nl_obs 0.12162 (+0.00033)
+               with the side-rule baseline: dP 0.12167 (+0.00039)  dP_obs 0.12165 (+0.00037)  dP_nl 0.12162 (+0.00035)  dP_nl_obs 0.12161 (+0.00033)
+
+Delta P (m_t, variant, xi, prescription): P_zero, dP_lin, dP_obs, dP_nl, dP_nl_obs, rho, E_max
+  172.20 best tau_m=7.6 xi=0.0300 1L: y_b=10.548 s+=0.2233 sig=0.3056 Emax=1.971 rho=2.065e-03 | P0=0.974833 | dP 6.536e-03  obs 6.356e-03  nl 5.799e-03  nl+obs 5.675e-03
+  172.20 best tau_m=7.6 xi=0.0400 1L: y_b=12.179 s+=0.2916 sig=0.2907 Emax=1.645 rho=5.909e-04 | P0=0.980513 | dP 1.331e-03  obs 1.294e-03  nl 1.257e-03  nl+obs 1.228e-03
+  172.20 best tau_m=7.6 xi=0.0500 1L: y_b=13.617 s+=0.3574 sig=0.2853 Emax=1.465 rho=1.962e-04 | P0=0.982699 | dP 3.565e-04  obs 3.466e-04  nl 3.435e-04  nl+obs 3.352e-04
+  172.20 best tau_m=7.6 xi=0.1667 1L: y_b=24.862 s+=1.0000 sig=0.4339 Emax=1.369 rho=2.455e-08 | P0=0.985033 | dP 3.574e-08  obs 3.433e-08  nl -  nl+obs -
+  172.20 best tau_m=7.6 xi=0.0300 rg: y_b= 7.845 s+=0.2331 sig=0.3027 Emax=1.910 rho=8.199e-03 | P0=0.965177 | dP 2.985e-02  obs 2.891e-02  nl 2.536e-02  nl+obs 2.479e-02
+  172.20 best tau_m=7.6 xi=0.0400 rg: y_b= 9.001 s+=0.3038 sig=0.2892 Emax=1.606 rho=2.399e-03 | P0=0.976746 | dP 6.126e-03  obs 5.934e-03  nl 5.659e-03  nl+obs 5.517e-03
+  172.20 best tau_m=7.6 xi=0.0500 rg: y_b=10.016 s+=0.3717 sig=0.2850 Emax=1.434 rho=7.640e-04 | P0=0.981145 | dP 1.555e-03  obs 1.506e-03  nl 1.480e-03  nl+obs 1.440e-03
+  172.20 best tau_m=7.6 xi=0.1667 rg: y_b=17.856 s+=1.0304 sig=0.4489 Emax=1.399 rho=1.467e-07 | P0=0.985032 | dP -7.324e-08  obs -7.856e-08  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0200 1L: y_b= 6.454 s+=0.1522 sig=0.3406 Emax=2.731 rho=3.095e-02 | P0=0.734014 | dP 2.095e-01  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0400 1L: y_b= 9.128 s+=0.2916 sig=0.2907 Emax=1.645 rho=3.910e-03 | P0=0.813080 | dP 9.818e-03  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0600 1L: y_b=11.180 s+=0.4209 sig=0.2855 Emax=1.348 rho=6.974e-04 | P0=0.830529 | dP 1.223e-03  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0700 1L: y_b=12.076 s+=0.4824 sig=0.2896 Emax=1.275 rho=3.274e-04 | P0=0.834229 | dP 5.170e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0800 1L: y_b=12.910 s+=0.5420 sig=0.2964 Emax=1.235 rho=1.482e-04 | P0=0.836616 | dP 2.226e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0900 1L: y_b=13.693 s+=0.6000 sig=0.3056 Emax=1.212 rho=8.085e-05 | P0=0.838221 | dP 1.095e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1000 1L: y_b=14.433 s+=0.6564 sig=0.3168 Emax=1.203 rho=3.825e-05 | P0=0.839368 | dP 5.504e-05  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1200 1L: y_b=15.811 s+=0.7649 sig=0.3443 Emax=1.217 rho=1.120e-05 | P0=0.840938 | dP 1.529e-05  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1400 1L: y_b=17.078 s+=0.8685 sig=0.3784 Emax=1.267 rho=3.003e-06 | P0=0.841917 | dP 4.664e-06  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1667 1L: y_b=18.633 s+=1.0000 sig=0.4339 Emax=1.369 rho=5.385e-07 | P0=0.842957 | dP 1.070e-06  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0200 rg: y_b= 5.402 s+=0.1574 sig=0.3369 Emax=2.646 rho=5.392e-02 | P0=0.682464 | dP 3.460e-01  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0400 rg: y_b= 7.551 s+=0.3006 sig=0.2895 Emax=1.616 rho=8.099e-03 | P0=0.800457 | dP 2.194e-02  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0600 rg: y_b= 9.188 s+=0.4329 sig=0.2861 Emax=1.331 rho=1.295e-03 | P0=0.827460 | dP 2.844e-03  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0700 rg: y_b= 9.901 s+=0.4958 sig=0.2909 Emax=1.264 rho=7.859e-04 | P0=0.832568 | dP 9.364e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0800 rg: y_b=10.563 s+=0.5566 sig=0.2985 Emax=1.228 rho=2.418e-04 | P0=0.835691 | dP 5.027e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.0900 rg: y_b=11.184 s+=0.6157 sig=0.3085 Emax=1.208 rho=1.004e-04 | P0=0.837685 | dP 2.263e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1000 rg: y_b=11.771 s+=0.6733 sig=0.3205 Emax=1.202 rho=5.709e-05 | P0=0.839072 | dP 1.071e-04  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1200 rg: y_b=12.860 s+=0.7838 sig=0.3500 Emax=1.224 rho=2.109e-05 | P0=0.840838 | dP 2.305e-05  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1400 rg: y_b=13.860 s+=0.8893 sig=0.3862 Emax=1.280 rho=5.645e-06 | P0=0.841881 | dP 8.210e-06  obs -  nl -  nl+obs -
+  172.60 main tau_m=8.0 xi=0.1667 rg: y_b=15.085 s+=1.0228 sig=0.4451 Emax=1.392 rho=1.040e-06 | P0=0.842948 | dP 1.516e-06  obs -  nl -  nl+obs -
+  172.60 best tau_m=7.6 xi=0.0400 1L: y_b= 9.128 s+=0.2916 sig=0.2907 Emax=1.645 rho=3.885e-03 | P0=0.813080 | dP 9.372e-03  obs 9.099e-03  nl 8.826e-03  nl+obs 8.622e-03
+  172.60 best tau_m=7.6 xi=0.0600 1L: y_b=11.180 s+=0.4209 sig=0.2855 Emax=1.348 rho=6.978e-04 | P0=0.830529 | dP 1.177e-03  obs 1.140e-03  nl 1.134e-03  nl+obs 1.103e-03
+  172.60 best tau_m=7.6 xi=0.0700 1L: y_b=12.076 s+=0.4824 sig=0.2896 Emax=1.275 rho=3.245e-04 | P0=0.834229 | dP 4.990e-04  obs 4.833e-04  nl 4.822e-04  nl+obs 4.683e-04
+  172.60 best tau_m=7.6 xi=0.0800 1L: y_b=12.910 s+=0.5420 sig=0.2964 Emax=1.235 rho=1.460e-04 | P0=0.836616 | dP 2.158e-04  obs 2.098e-04  nl 2.091e-04  nl+obs 2.039e-04
+  172.60 best tau_m=7.6 xi=0.0900 1L: y_b=13.693 s+=0.6000 sig=0.3056 Emax=1.212 rho=8.017e-05 | P0=0.838221 | dP 1.044e-04  obs 1.004e-04  nl 9.853e-05  nl+obs 9.521e-05
+  172.60 best tau_m=7.6 xi=0.1000 1L: y_b=14.433 s+=0.6564 sig=0.3168 Emax=1.203 rho=3.782e-05 | P0=0.839368 | dP 5.322e-05  obs 5.191e-05  nl 5.109e-05  nl+obs 5.002e-05
+  172.60 best tau_m=7.6 xi=0.1667 1L: y_b=18.633 s+=1.0000 sig=0.4339 Emax=1.369 rho=5.242e-07 | P0=0.842957 | dP 1.028e-06  obs 9.841e-07  nl -  nl+obs -
+  172.60 best tau_m=7.6 xi=0.0400 rg: y_b= 7.551 s+=0.3006 sig=0.2895 Emax=1.616 rho=8.105e-03 | P0=0.800457 | dP 2.060e-02  obs 1.994e-02  nl 1.927e-02  nl+obs 1.881e-02
+  172.60 best tau_m=7.6 xi=0.0600 rg: y_b= 9.188 s+=0.4329 sig=0.2861 Emax=1.331 rho=1.262e-03 | P0=0.827460 | dP 2.752e-03  obs 2.686e-03  nl 2.680e-03  nl+obs 2.624e-03
+  172.60 best tau_m=7.6 xi=0.0700 rg: y_b= 9.901 s+=0.4958 sig=0.2909 Emax=1.264 rho=7.907e-04 | P0=0.832568 | dP 8.715e-04  obs 8.375e-04  nl 8.153e-04  nl+obs 7.889e-04
+  172.60 best tau_m=7.6 xi=0.0800 rg: y_b=10.563 s+=0.5566 sig=0.2985 Emax=1.228 rho=2.448e-04 | P0=0.835691 | dP 4.903e-04  obs 4.793e-04  nl 4.789e-04  nl+obs 4.690e-04
+  172.60 best tau_m=7.6 xi=0.0900 rg: y_b=11.184 s+=0.6157 sig=0.3085 Emax=1.208 rho=1.000e-04 | P0=0.837685 | dP 2.166e-04  obs 2.082e-04  nl 2.058e-04  nl+obs 1.983e-04
+  172.60 best tau_m=7.6 xi=0.1000 rg: y_b=11.771 s+=0.6733 sig=0.3205 Emax=1.202 rho=5.581e-05 | P0=0.839072 | dP 1.041e-04  obs 1.014e-04  nl 1.005e-04  nl+obs 9.801e-05
+  172.60 best tau_m=7.6 xi=0.1667 rg: y_b=15.085 s+=1.0228 sig=0.4451 Emax=1.392 rho=1.040e-06 | P0=0.842948 | dP 1.411e-06  obs 1.363e-06  nl -  nl+obs -
+  172.96 best tau_m=7.6 xi=0.1100 1L: y_b=12.804 s+=0.7113 sig=0.3297 Emax=1.204 rho=7.729e-05 | P0=0.493595 | dP 8.205e-05  obs 7.950e-05  nl 7.703e-05  nl+obs 7.506e-05
+  172.96 best tau_m=7.6 xi=0.1200 1L: y_b=13.373 s+=0.7649 sig=0.3443 Emax=1.217 rho=3.667e-05 | P0=0.495173 | dP 5.564e-05  obs 5.434e-05  nl 5.354e-05  nl+obs 5.238e-05
+  172.96 best tau_m=7.6 xi=0.1300 1L: y_b=13.919 s+=0.8173 sig=0.3606 Emax=1.239 rho=2.674e-05 | P0=0.496515 | dP 2.838e-05  obs 2.755e-05  nl 2.657e-05  nl+obs 2.594e-05
+  172.96 best tau_m=7.6 xi=0.1667 1L: y_b=15.760 s+=1.0000 sig=0.4339 Emax=1.369 rho=4.038e-06 | P0=0.500159 | dP 4.648e-06  obs 4.507e-06  nl -  nl+obs -
+  172.96 best tau_m=7.6 xi=0.1100 rg: y_b=10.966 s+=0.7261 sig=0.3335 Emax=1.207 rho=6.822e-05 | P0=0.493259 | dP 1.200e-04  obs 1.134e-04  nl 1.079e-04  nl+obs 1.023e-04
+  172.96 best tau_m=7.6 xi=0.1200 rg: y_b=11.442 s+=0.7805 sig=0.3489 Emax=1.223 rho=3.670e-05 | P0=0.494945 | dP 6.715e-05  obs 6.390e-05  nl 6.055e-05  nl+obs 5.789e-05
+  172.96 best tau_m=7.6 xi=0.1300 rg: y_b=11.898 s+=0.8336 sig=0.3660 Emax=1.247 rho=3.285e-05 | P0=0.496380 | dP 4.726e-05  obs 4.625e-05  nl 4.499e-05  nl+obs 4.422e-05
+  172.96 best tau_m=7.6 xi=0.1667 rg: y_b=13.432 s+=1.0189 sig=0.4431 Emax=1.388 rho=3.414e-06 | P0=0.500131 | dP 8.121e-06  obs 7.837e-06  nl -  nl+obs -
+
+headline (midpoint of the two running prescriptions +- half difference):
+  m_t=172.20: zero mode 0.0346(0.0040) -> joint 0.0403(0.0044), shift +0.0057 [linear, any region: +0.0061]; with the side-rule lambda(phi) baseline: 0.0409(0.0050)
+  m_t=172.60: zero mode 0.0737(0.0025) -> joint 0.0754(0.0025), shift +0.0017 [linear, any region: +0.0018]; with the side-rule lambda(phi) baseline: 0.0755(0.0026)
+  m_t=172.96: zero mode 0.1206(0.0007) -> joint 0.1209(0.0007), shift +0.0003 [linear, any region: +0.0004]; with the side-rule lambda(phi) baseline: 0.1209(0.0007)

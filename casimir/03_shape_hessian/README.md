@@ -31,9 +31,9 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. VII A, Eq. `eq:s-Hesstrace`; App. E 1 | 8/3 (eigenvalue at p = −2) | `fu/C73/C73_symbolic.json` : `S2/values/-2` | `04_calculations/results/20261011_claude_followup/C73/C73_symbolic.json` |
-| PRD Sec. VII A, Eq. `eq:s-nogo` | ΔU = (8/3)[U − Q − 3N/2] | same : `S5/*` ; `C73_thermo.json` | same |
-| PRD Sec. VII B, Eq. `eq:s-gain` | guaranteed gain 4.500465 (NOGO-11); 𝒢(13.53) = 216.46 | `fu/C73/C73_gain.json` : `lower_bounds/0/G via ODE`, `rows/0/gain_closed` | `.../C73/C73_gain.json` |
-| PRD Sec. VII C; App. B 2 | κ_E = 19.324, κ_T2 = −9.074 (ξ = 0.2999) (NOGO-05/06) | `fu/C83/C83_results.json` : `next_order/gauss/cases/LO/{kappa_E,kappa_T2}` | `.../C83/C83_results.json` |
-| PRD Sec. IV B; App. B 2; PRD Sec. VII E | κ_E = 18.04, κ_T2 = −8.34 at ξ = 0.2826 (NOGO-07); Higgs part 0.14 of the shift | same : `next_order/gauss/cases/{both,both_without_Higgs}/kappa_E` | same |
-| PRD App. E 1 | s = 1 Laplacian −4/3; abelian zero-point ratio −8.88 | `fu/C73/C73_zeta.json`, `C73_abelian_zeropoint.json` | `.../C73/` |
+| PRD Sec. IV A, Eq. `eq:s-Hesstrace`; App. C 1 | 8/3 (eigenvalue at p = −2) | `fu/C73/C73_symbolic.json` : `S2/values/-2` | `04_calculations/results/20261011_claude_followup/C73/C73_symbolic.json` |
+| PRD App. C 1, Eq. `eq:s-nogo` | ΔU = (8/3)[U − Q − 3N/2] | same : `S5/*` ; `C73_thermo.json` | same |
+| PRD Sec. IV B, Eq. `eq:s-gain` | guaranteed gain 4.500465 (NOGO-11); 𝒢(13.53) = 216.46 | `fu/C73/C73_gain.json` : `lower_bounds/0/G via ODE`, `rows/0/gain_closed` | `.../C73/C73_gain.json` |
+| PRD Sec. IV C, Table II; report Sec. 4.8 | κ_E = 19.324, κ_T2 = −9.074 (ξ = 0.2999) (NOGO-05/06) | `fu/C83/C83_results.json` : `next_order/gauss/cases/LO/{kappa_E,kappa_T2}` | `.../C83/C83_results.json` |
+| PRD Sec. II C; App. B 2; Sec. IV E | κ_E = 18.04, κ_T2 = −8.34 at ξ = 0.2826 (NOGO-07); Higgs part 0.14 of the shift | same : `next_order/gauss/cases/{both,both_without_Higgs}/kappa_E` | same |
+| PRD App. C 1 | s = 1 Laplacian −4/3; abelian zero-point ratio −8.88 | `fu/C73/C73_zeta.json`, `C73_abelian_zeropoint.json` | `.../C73/` |

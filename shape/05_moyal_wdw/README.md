@@ -32,10 +32,10 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number (id) | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. VII E (corrections) | Moyal −2.03e-4 / −1.08e-3 (ξ = 0.30); next order −1.79e-4 / −9.2e-4 (FOS-08..10) | `r3/shape_tier2/run01/moyal/C160_moyal.json` : `SM/xi030/rows/0/rel/a_Heff/{aspect,angle}`, `SM/next_order/...` | `04_calculations/results/20261014_claude_v12_r3/shape_tier2/run01/moyal/C160_moyal.json` |
-| PRD App. E 2 / PRD Sec. VII E | exact 1D quantum − TWA (FOS-13 analogue) | `.../moyal/C160_moyal_1d.json` : `checks[*]` | `.../moyal/C160_moyal_1d.json` |
-| PRD App. E 2 (shear criterion) | Δρ = 7.8e-5 (NL-17) | `r3/shape_tier2/run01/shear/C160_shear_wdw.json` : `physical`, `fits` | `.../shear/C160_shear_wdw.json` |
-| PRD Sec. VII D (`sec:s-equivalent`, Eq. `eq:s-WDW`) | D_re = 2.388e-6 at X = 2282.49; 3.1e-2 / 4.3e-4 / 1.5e-5 at X = 100 / 300 / 1000 (TS-01, 02) | `r3/shape_tier2/run01/b1/b1_cases.json` : `cases/A_Ai_real@<X>/rows/0/D_re` | `.../b1/C160_b1_wdw.json` (`runs[k]`) |
-| PRD App. E 2 | R15 counterexample D_re 0.969 (ε = 1), 0.161 (ε = 0.3) (TS-03); (Ai+0.7Bi)⊗χ₀ 5.0e-4 (TS-04) | `b1_cases.json` / `.../b1/C160_b1_wdw_zs0.json` : `runs[*]` | `.../b1/` |
-| PRD Sec. VII D; App. E 2 | B3: Var H_min = k/2m at width 1/(2m\|ω\|) (TS-05) | stdout `logs/05_moyal_wdw/C141_minvar_lemma.out.txt` | `.../20261013_claude_v12_r2/time_symmetry_origin/run01/C141_minvar_lemma_output.txt` |
+| PRD Sec. IV E (corrections) | Moyal −2.03e-4 / −1.08e-3 (ξ = 0.30); next order −1.79e-4 / −9.2e-4 (FOS-08..10) | `r3/shape_tier2/run01/moyal/C160_moyal.json` : `SM/xi030/rows/0/rel/a_Heff/{aspect,angle}`, `SM/next_order/...` | `04_calculations/results/20261014_claude_v12_r3/shape_tier2/run01/moyal/C160_moyal.json` |
+| PRD App. C 2 / PRD Sec. IV E | exact 1D quantum − TWA (FOS-13 analogue) | `.../moyal/C160_moyal_1d.json` : `checks[*]` | `.../moyal/C160_moyal_1d.json` |
+| PRD App. C 2 (shear criterion) | Δρ = 7.8e-5 (NL-17) | `r3/shape_tier2/run01/shear/C160_shear_wdw.json` : `physical`, `fits` | `.../shear/C160_shear_wdw.json` |
+| PRD Sec. IV D (`sec:s-equivalent`, Eq. `eq:s-WDW`); report Sec. 15.5 | D_re = 2.388e-6 at X = 2282.49; 3.1e-2 / 4.3e-4 / 1.5e-5 at X = 100 / 300 / 1000 (TS-01, 02) | `r3/shape_tier2/run01/b1/b1_cases.json` : `cases/A_Ai_real@<X>/rows/0/D_re` | `.../b1/C160_b1_wdw.json` (`runs[k]`) |
+| PRD App. C 2 | R15 counterexample D_re 0.969 (ε = 1), 0.161 (ε = 0.3) (TS-03); (Ai+0.7Bi)⊗χ₀ 5.0e-4 (TS-04) | `b1_cases.json` / `.../b1/C160_b1_wdw_zs0.json` : `runs[*]` | `.../b1/` |
+| PRD Sec. IV D; App. C 2 | B3: Var H_min = k/2m at width 1/(2m\|ω\|) (TS-05) | stdout `logs/05_moyal_wdw/C141_minvar_lemma.out.txt` | `.../20261013_claude_v12_r2/time_symmetry_origin/run01/C141_minvar_lemma_output.txt` |
 | number keys of the papers | all parts | `r3/shape_tier2/run01/C160_summary.json` | `.../shape_tier2/run01/C160_summary.json` |

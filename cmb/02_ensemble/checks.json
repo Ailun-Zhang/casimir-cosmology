@@ -4,7 +4,7 @@
   {
    "id": "S3_postcheck",
    "what": "C145 postcheck (all variants)",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json"
@@ -68,7 +68,7 @@
   {
    "id": "Pj_peak",
    "what": "P_joint peak = 0.344",
-   "paper": "PRD Sec. VIII B (CMB-02)",
+   "paper": "PRD Sec. VI B (CMB-02)",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json",
     "key": "variants/TE80_grid/modes/mid/Pj_max"
@@ -87,7 +87,7 @@
   {
    "id": "Pj_peak_L0",
    "what": "position of the peak L0 = 1.075 d_LSS",
-   "paper": "PRD Sec. VIII B (CMB-02)",
+   "paper": "PRD Sec. VI B (CMB-02)",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json",
     "key": "variants/TE80_grid/modes/mid/L0_Pj_max"
@@ -106,7 +106,7 @@
   {
    "id": "win_lo",
    "what": "P_joint >= 0.1 from 1.018",
-   "paper": "PRD Sec. VIII B (CMB-03)",
+   "paper": "PRD Sec. VI B (CMB-03)",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json",
     "key": "variants/TE80_grid/modes/mid/win_joint/0.1/0"
@@ -125,7 +125,7 @@
   {
    "id": "win_hi",
    "what": "P_joint >= 0.1 up to 1.183",
-   "paper": "PRD Sec. VIII B (CMB-03)",
+   "paper": "PRD Sec. VI B (CMB-03)",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json",
     "key": "variants/TE80_grid/modes/mid/win_joint/0.1/1"
@@ -144,7 +144,7 @@
   {
    "id": "measure",
    "what": "integrated readable measure 0.0422",
-   "paper": "PRD Sec. VIII B (CMB-05)",
+   "paper": "PRD Sec. VI B (CMB-05)",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/S3_postcheck.json",
     "key": "variants/TE80_grid/modes/mid/mean_span"
@@ -163,7 +163,7 @@
   {
    "id": "fossil_table_checks",
    "what": "fossil_table_v2 consistency checks",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/cleanup_t12/run01/fossil_table_v2_checks.json"
@@ -232,7 +232,7 @@
   {
    "id": "fossil_table_cell",
    "what": "fossil_table_v2.csv: TE80 profiled D (pool-min) of the first row",
-   "paper": "PRD Sec. VIII B, Fig. 7 (mechanism)",
+   "paper": "PRD Sec. VI B, Fig. 8 (mechanism)",
    "modes": [
     "quick",
     "full"
@@ -258,7 +258,7 @@
   {
    "id": "C153_ensemble",
    "what": "window for other sigma_E",
-   "paper": "PRD Sec. VIII B (CMB-14..17)",
+   "paper": "PRD Sec. VI B (CMB-14..17)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/ensemble/C153_ensemble.json"
@@ -322,7 +322,7 @@
   {
    "id": "Pj_next",
    "what": "next order (sigma_E = 0.094): peak 0.377",
-   "paper": "PRD Sec. VIII B (CMB-14)",
+   "paper": "PRD Sec. VI B (CMB-14)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/ensemble/C153_ensemble.json",
     "key": "results/0.0940/variants/TE80_grid/mid/Pj_max"
@@ -341,7 +341,7 @@
   {
    "id": "priors",
    "what": "size-prior experiments (summary)",
-   "paper": "PRD Sec. VIII B (CMB-12, 13)",
+   "paper": "PRD Sec. VI B (CMB-12, 13)",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/priors/priors_summary.json"
@@ -405,7 +405,7 @@
   {
    "id": "priors_size",
    "what": "size-prior experiments (table)",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/priors/P4_size_prior_ens.json"
@@ -659,7 +659,7 @@
   {
    "id": "full_kl",
    "what": "C145 cross-KL table (l <= 80)",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/cmb_ensemble/run01/results/kl_table.json"

@@ -45,10 +45,10 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRD Sec. V B | λ = 0: 2D_ex 4.45086, 2D_G 4.5077 vs DMC 4.4478(13) | `r2/higgs_beyond_bo/run01/C140_lam0.json` : `Q`, `test/Q_2D_ex`, `test/minus_C72` | `r2/higgs_beyond_bo/run01/C140_lam0.json` |
-| report Sec. 11.1 (Table 14) (2D direct, R14) | 172.5185/173.0140/173.5155 | `r3/twod_direct_sm/run01/C150_summary.json` : `main_2D_direct_as0.1180/critical_mt` | same archived file |
-| report Sec. 11.1 (Table 14) (2D_G) | 172.4671/172.9412 | `…/run01/C150_summary.json` : `twoD_G_direct/critical_mt` | same |
-| report Sec. 11.1 (Table 14) (rows MU → 2D direct) | MU 172.2099/172.5837 … | `…/run01/C150_summary.json` : `convergence_table` | same |
-| report Sec. 11.1 (Table 14) (+ NNLO) | 172.5826/173.0775/173.5784 | `r3/twod_direct_sm/run02/C150_summary.json` : `main_2D_direct_as0.1180/critical_mt` | same archived file |
-| PRD Sec. V B–D (node widths, no cross terms) | γ(m_t, u) at 11 nodes | `r3/twod_direct_sm/run02/shards2d/2Dex_*.json` : `cols/*/gamma2` | same archived shards |
-| PRD Sec. V C; report Sec. 8 (R19 N4) | Higgs-only inversion of the soft hypercharge direction for r < 0.774/0.776/0.776 (λ = −0.008/−0.010/−0.0143; D112 sec. 6.1) | archive only | `r2/higgs_beyond_bo/run01/C140_cross_note.json` : `<λ>/r_X_inverted_below` (with `C140_crossX.json`) |
+| report Secs. 7.2, 18.5 | λ = 0: 2D_ex 4.45086, 2D_G 4.5077 vs DMC 4.4478(13) | `r2/higgs_beyond_bo/run01/C140_lam0.json` : `Q`, `test/Q_2D_ex`, `test/minus_C72` | `r2/higgs_beyond_bo/run01/C140_lam0.json` |
+| report Sec. 11.1 (Table 19) (2D direct, R14) | 172.5185/173.0140/173.5155 | `r3/twod_direct_sm/run01/C150_summary.json` : `main_2D_direct_as0.1180/critical_mt` | same archived file |
+| report Sec. 11.1 (Table 19) (2D_G) | 172.4671/172.9412 | `…/run01/C150_summary.json` : `twoD_G_direct/critical_mt` | same |
+| report Sec. 11.1 (Table 19) (rows MU → 2D direct) | MU 172.2099/172.5837 … | `…/run01/C150_summary.json` : `convergence_table` | same |
+| report Sec. 11.1 (Table 19) (+ NNLO) | 172.5826/173.0775/173.5784 | `r3/twod_direct_sm/run02/C150_summary.json` : `main_2D_direct_as0.1180/critical_mt` | same archived file |
+| PRD Sec. V B; App. D 1 (node widths, no cross terms) | γ(m_t, u) at 11 nodes | `r3/twod_direct_sm/run02/shards2d/2Dex_*.json` : `cols/*/gamma2` | same archived shards |
+| report Sec. 8.2 (R19 N4) | Higgs-only inversion of the soft hypercharge direction for r < 0.774/0.776/0.776 (λ = −0.008/−0.010/−0.0143; D112 sec. 6.1) | archive only | `r2/higgs_beyond_bo/run01/C140_cross_note.json` : `<λ>/r_X_inverted_below` (with `C140_crossX.json`) |

@@ -18,7 +18,7 @@
    {
     "id": "TB_half",
     "what": "finite-volume tadpole T_B/2 = Z_P(1/2)/(8 pi)",
-    "paper": "PRD Sec. V A, App. C 1 (-0.1128925)",
+    "paper": "report Sec. 6.3 (-0.1128925)",
     "tol_abs": 1e-10,
     "tol_rel": null,
     "mode": "scalar",
@@ -32,7 +32,7 @@
    {
     "id": "c2P",
     "what": "quartic finite-volume constant c2",
-    "paper": "PRD Sec. V A, App. C 1 (0.0062594)",
+    "paper": "report Sec. 6.3 (0.0062594)",
     "tol_abs": 1e-12,
     "tol_rel": null,
     "mode": "scalar",
@@ -46,7 +46,7 @@
    {
     "id": "checks_tree",
     "what": "all D110 checks (subtraction independence, mu dependence, RG consistency, C-shift, BO corrections)",
-    "paper": "PRD Sec. V A, App. C 1",
+    "paper": "PRD App. D 2; report Sec. 6",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -63,7 +63,7 @@
    {
     "id": "gamma_phi_C",
     "what": "Coulomb-gauge Higgs anomalous dimension at mu_b",
-    "paper": "PRD App. C 2 (+2.2e-4)",
+    "paper": "PRD App. D 2, Eq. eq:h-gammaC; report Sec. 6 (+2.2e-4)",
     "tol_abs": 2e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -122,7 +122,7 @@
    {
     "id": "static_lambda_c",
     "what": "static-criterion lam_c for all matching models",
-    "paper": "PRD Sec. V A, App. C 1",
+    "paper": "PRD App. D 2; report Sec. 6",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -139,7 +139,7 @@
    {
     "id": "matching_vs_potential",
     "what": "one-loop matching vs the gauge zero-point confinement (R18 DA-04): slope reduction at r = 1-5 (0.10-0.33), barrier above the resonance level with/without matching",
-    "paper": "PRD Sec. V A, V G (effective slope); report Secs. 6-7",
+    "paper": "PRL 'Lifetime of the vacuum' (barrier 1.57/L -> 0.72/L); report Secs. 6-7",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -195,7 +195,7 @@
    {
     "id": "TB_half",
     "what": "finite-volume tadpole T_B/2 = Z_P(1/2)/(8 pi)",
-    "paper": "PRD Sec. V A, App. C 1 (-0.1128925)",
+    "paper": "report Sec. 6.3 (-0.1128925)",
     "tol_abs": 1e-10,
     "tol_rel": null,
     "mode": "scalar",
@@ -209,7 +209,7 @@
    {
     "id": "c2P",
     "what": "quartic finite-volume constant c2",
-    "paper": "PRD Sec. V A, App. C 1 (0.0062594)",
+    "paper": "report Sec. 6.3 (0.0062594)",
     "tol_abs": 1e-12,
     "tol_rel": null,
     "mode": "scalar",
@@ -223,7 +223,7 @@
    {
     "id": "checks_tree",
     "what": "all D110 checks (subtraction independence, mu dependence, RG consistency, C-shift, BO corrections)",
-    "paper": "PRD Sec. V A, App. C 1",
+    "paper": "PRD App. D 2; report Sec. 6",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -239,7 +239,7 @@
    {
     "id": "gamma_phi_C",
     "what": "Coulomb-gauge Higgs anomalous dimension at mu_b",
-    "paper": "PRD App. C 2 (+2.2e-4)",
+    "paper": "PRD App. D 2, Eq. eq:h-gammaC; report Sec. 6 (+2.2e-4)",
     "tol_abs": 2e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -297,7 +297,7 @@
    {
     "id": "static_lambda_c",
     "what": "static-criterion lam_c for all matching models",
-    "paper": "PRD Sec. V A, App. C 1",
+    "paper": "PRD App. D 2; report Sec. 6",
     "tol_abs": 1e-09,
     "tol_rel": null,
     "mode": "tree",
@@ -313,7 +313,7 @@
    {
     "id": "full_mc_MC+CW",
     "what": "round-2 1D MC+CW critical m_t (R14 mapping; historical)",
-    "paper": "report Sec. 11.1 (Table 14) (172.349/172.768)",
+    "paper": "report Sec. 19.2 (172.349/172.768)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -329,7 +329,7 @@
    {
     "id": "full_matching_errors",
     "what": "matching error items (mu in [1/2, 2pi]/L etc.)",
-    "paper": "PRL Table I 'one-loop matching'",
+    "paper": "PRL End Matter A; PRD App. D 2 (one-loop matching)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",

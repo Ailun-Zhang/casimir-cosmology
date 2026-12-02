@@ -1,0 +1,37 @@
+{
+ "v13/E4_lifetime/E4_Nstar_boxA_grid.csv": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_Nstar_boxA_grid.csv",
+  "sha256": "000ab07fd1b7ba23c226de79c95556fba2606208a2a1e190e8ea82ceab94dc65",
+  "bytes": 3338
+ },
+ "v13/E4_lifetime/E4_Nstar_boxes.csv": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_Nstar_boxes.csv",
+  "sha256": "cbe276694fa870688b5e25b0314ed55882b782b65bc889710f01a019781ecf9f",
+  "bytes": 2030
+ },
+ "v13/E4_lifetime/E4_identity_vs_mt.csv": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_identity_vs_mt.csv",
+  "sha256": "6884ccb497babd4a8643109504bda2cc0024517fc8cb99c29bbb56b9a05a99ae",
+  "bytes": 2258
+ },
+ "v13/E4_lifetime/E4_later_start.csv": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_later_start.csv",
+  "sha256": "9c76e62c78716c0a2c571500976fca365e855094b2239cc6d11fc8232c882b93",
+  "bytes": 5712
+ },
+ "v13/E4_lifetime/E4_race_panel.csv": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_race_panel.csv",
+  "sha256": "edddcb39b0cf6e4d02db261d4b186163ac07295a8bdeede69c87d3f6601bead8",
+  "bytes": 13127
+ },
+ "v13/E4_lifetime/E4_results.json": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/E4_results.json",
+  "sha256": "3fbfce2eba1d75da32d3c451e286f283b487c081febaa690f27e029ff228cf81",
+  "bytes": 25509
+ },
+ "v13/E4_lifetime/README.md": {
+  "source": "04_calculations/results/20261201_restructure/E4_lifetime/README.md",
+  "sha256": "2b6ba21d2afbc1f3420ceb4633f885f0470ad9d4c110b80fc9acefc12a31e059",
+  "bytes": 6649
+ }
+}

@@ -56,8 +56,8 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL ξ condition; PRD Sec. V H | ξ_c(172.6) at run05 = 0.0738 ± 0.0025 (run02: 0.0741); P₁ = 0.5 point 0.1205 | `w/claims_run05/run01/xi_run05_summary.json` | same archived file (C161) |
-| PRD Sec. V H | ξ_c(m_t) table, EW image | `w/claims_run05/run01/xi_run05/C157_xi_quick.json` | same archived file |
-| PRD Sec. V H | universal ξ_c(P₁): residuals of 16 run02 variants and run05 points | `xi_run05_summary.json`; `xi_run05_compare.csv` | same |
-| PRD Sec. V H (bands, run02 centre) | SM band 0.0750 ± 0.0130, α_s band 0.0795 ± 0.0397 (m_t = 172.6) | archive only | `r3/realtime_2d/run02/C157_run02_summary.json` : `bands` |
-| PRD App. D 2 (2D real time) | 2D vs 1D: ΔP_surv ≤ 2×10⁻⁴ | archive only | `r3/realtime_2d/run01/C157_twod.json` |
+| PRD Sec. V C (`xiHcentral`), Fig. 7; report Sec. 12.5 | ξ_c(172.6) at run05 = 0.0738 ± 0.0025 (run02: 0.0741); P₁ = 0.5 point 0.1205 | `w/claims_run05/run01/xi_run05_summary.json` | same archived file (C161) |
+| PRD Sec. V C, Fig. 7 | ξ_c(m_t) table, EW image | `w/claims_run05/run01/xi_run05/C157_xi_quick.json` | same archived file |
+| PRD Sec. V C; report Fig. 11(c) | universal ξ_c(P₁): residuals of 16 run02 variants and run05 points | `xi_run05_summary.json`; `xi_run05_compare.csv` | same |
+| report Sec. 12.5 (bands, run02 centre) | SM band 0.0750 ± 0.0130, α_s band 0.0795 ± 0.0397 (m_t = 172.6) | archive only | `r3/realtime_2d/run02/C157_run02_summary.json` : `bands` |
+| report Fig. 11(b) (2D real time), Sec. 12 | 2D vs 1D: ΔP_surv ≤ 2×10⁻⁴ | archive only | `r3/realtime_2d/run01/C157_twod.json` |

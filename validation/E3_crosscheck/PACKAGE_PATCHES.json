@@ -1,0 +1,80 @@
+{
+ "built_utc": "2026-12-02T03:46:05Z",
+ "note": "Second calculation of E3 (single Hubble patch), shipped as a cross-check of higgs/14_joint_modes. Only the listed substitutions and the PROVENANCE line (line 2 of run_all.sh, after the shebang); algorithms and numerics unchanged. Outputs go to output/validation/E3_crosscheck (env E3X_OUT).",
+ "files": {
+  "code/e3_common.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_common.py",
+   "source_sha256": "188a1b5cb29611d5728ea3a81dc2a75f3667cc4ff2e3027dd2502bd2c68d8d23",
+   "copy_sha256": "7eeb1ee5f7dfe4e487688a2f0de745273355e8a9af3e3f481eeae06576ef57a1",
+   "substitutions": [
+    {
+     "line": 14,
+     "old": "ROOT = r\"<RESEARCH_ROOT>\"\n",
+     "new": "ROOT = None  # package: the research tree is not shipped\n_PKG = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))  # package root\n"
+    },
+    {
+     "line": 16,
+     "old": "OUT = os.path.join(ROOT, \"04_calculations/results/20261201_restructure/E3_joint_modes\")\n",
+     "new": "OUT = os.environ.get(\"E3X_OUT\") or os.path.join(_PKG, \"output\", \"validation\", \"E3_crosscheck\")  # package: work tree\n"
+    },
+    {
+     "line": 18,
+     "old": "PKG_HIGGS = os.path.join(ROOT, \"08_release/casimir-cosmology/higgs\")\n",
+     "new": "PKG_HIGGS = os.path.join(_PKG, \"higgs\")  # package: higgs chain of this package\n"
+    },
+    {
+     "line": 21,
+     "old": "TABLE = os.path.join(ROOT, \"04_calculations/results/20261015_claude_v12_writing/claims_run05/run01/xi_run05/tables/\"\n                           \"U_table_eff_mt172.60.npz\")\n",
+     "new": "TABLE = os.path.join(PKG_HIGGS, \"14_joint_modes\", \"inputs\", \"tables\",\n                     \"U_table_eff_mt172.60.npz\")  # package: the same table (SHA-256 in higgs/14_joint_modes/inputs/MANIFEST.json)\n"
+    }
+   ]
+  },
+  "code/e3_escape.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_escape.py",
+   "source_sha256": "ca68d269d3054dcb4987638c5a47f3e13bc8f90f7a0afdd35503df7700c779d8",
+   "copy_sha256": "dd5e7a9ad96053aa75280f183085fe2ea7c5ea7d61b970e37f7086f7ddca476a",
+   "substitutions": []
+  },
+  "code/e3_modes.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_modes.py",
+   "source_sha256": "254e8dc62c26a91d0942ca0a1ae4e3966a6b3c3daf84b9426bbdfa4fd50d77b5",
+   "copy_sha256": "417226c0da2f2fb64c2ddfd229f8ca2aa2186a918ff3261f69c92a1d980537b4",
+   "substitutions": []
+  },
+  "code/e3_post.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_post.py",
+   "source_sha256": "a6b7f66ee2f692546b6178d149da56e88e3548ba0ba3907de7cdc12268e15b64",
+   "copy_sha256": "b1098101b6f3b6aed35041196bc33b618cc4e06060e3c429a23f3de49f62c60f",
+   "substitutions": []
+  },
+  "code/e3_rerun.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_rerun.py",
+   "source_sha256": "38463ec57eb02e0a584185aef66bdbe7e7c3fb052aee634a8ea58219bafa98ce",
+   "copy_sha256": "f6c9688f88988a9e65b6fb3626c217a082bcbf552d3b4f85c01cc9c96bf42e5e",
+   "substitutions": []
+  },
+  "code/e3_variance.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/e3_variance.py",
+   "source_sha256": "a1012e8aed9a2efa7887590fb9b629cd3185a11bcaa587d57ff368e0d34d1106",
+   "copy_sha256": "698d9c132041000a1c3aed91cefcbf7fc7f884f72c37f39f559be395888dfc6b",
+   "substitutions": []
+  },
+  "code/run_all.sh": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes/run_all.sh",
+   "source_sha256": "571e188a1277f5de5a587ef842607b5e04a059c8f4f5b5da7c9e8b5d610a5e19",
+   "copy_sha256": "cca588787783edd7439ac3c46f0a108de70447a42c1e4365c6e04d56876ffd7b",
+   "substitutions": [
+    {
+     "line": 4,
+     "old": "C=\"<RESEARCH_ROOT>/04_calculations/code/20261201_restructure/E3_joint_modes\"\n",
+     "new": "C=\"$(cd \"$(dirname \"$0\")\" && pwd)\"  # package: this folder\n"
+    },
+    {
+     "line": 5,
+     "old": "O=\"<RESEARCH_ROOT>/04_calculations/results/20261201_restructure/E3_joint_modes\"\n",
+     "new": "O=\"${E3X_OUT:-$C/../../../output/validation/E3_crosscheck}\"; mkdir -p \"$O/logs\"  # package: work tree (as e3_common.py)\n"
+    }
+   ]
+  }
+ }
+}

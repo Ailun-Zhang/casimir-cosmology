@@ -1,0 +1,45 @@
+D:\0PhD\Perimeter\Research\2026\Directional_Null_Energy_Cosmology\08_release\casimir-cosmology\higgs\zmlib\hr_potential.py:163: RuntimeWarning: overflow encountered in power
+  out[ext] = lamT * rq[ext] ** 3 + (FT - lamT * self.rT ** 3)
+D:\0PhD\Perimeter\Research\2026\Directional_Null_Energy_Cosmology\04_calculations\code\20261201_restructure\E3_joint_modes\e3_escape.py:43: RuntimeWarning: invalid value encountered in subtract
+  a = -3 * math.tanh(2 * uu) * vv - 12 * xi * yy - tab.dU_on(hl * np.maximum(yy, 1e-9), uu) / hl ** 3
+[19:44:12] states done 51689
+[19:44:14] prefilter u_c=7.5 candidates 2744 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:15] prefilter u_c=8.0 candidates 1901 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:16] prefilter u_c=8.5 candidates 1307 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:17] prefilter u_c=9.0 candidates 893 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:18] prefilter u_c=9.5 candidates 608 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:19] prefilter u_c=10.0 candidates 411 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:20] prefilter u_c=10.5 candidates 283 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:21] prefilter u_c=11.0 candidates 188 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:21] prefilter u_c=11.5 candidates 128 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:22] prefilter u_c=12.0 candidates 89 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:23] prefilter u_c=12.5 candidates 58 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:24] prefilter u_c=13.0 candidates 33 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:24] prefilter u_c=13.5 candidates 25 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:25] prefilter u_c=14.0 candidates 18 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:25] prefilter u_c=14.5 candidates 10 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:26] prefilter u_c=15.0 candidates 10 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:27] prefilter u_c=15.5 candidates 7 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:44:27] prefilter u_c=16.0 candidates 6 (no-kick restart runaway: n=10080, w=-1.55e-05)
+[19:46:57] modes chunk 0 n_modes 135
+[19:49:05] modes chunk 1500 n_modes 135
+[19:49:11] u_c=7.5 bisection done, min Delta_c 0.002, max p 0.000e+00, max p2 5.051e-01
+[19:49:14] u_c=8.0 bisection done, min Delta_c 0.002, max p 5.009e-01, max p2 5.039e-01
+[19:49:17] u_c=8.5 bisection done, min Delta_c 0.003, max p 5.004e-01, max p2 5.032e-01
+[19:49:20] u_c=9.0 bisection done, min Delta_c 0.005, max p 5.002e-01, max p2 5.023e-01
+[19:49:22] u_c=9.5 bisection done, min Delta_c 0.007, max p 4.999e-01, max p2 5.013e-01
+[19:49:24] u_c=10.0 bisection done, min Delta_c 0.010, max p 4.997e-01, max p2 5.005e-01
+[19:49:26] u_c=10.5 bisection done, min Delta_c 0.014, max p 4.993e-01, max p2 4.999e-01
+[19:49:28] u_c=11.0 bisection done, min Delta_c 0.021, max p 4.991e-01, max p2 4.995e-01
+[19:49:30] u_c=11.5 bisection done, min Delta_c 0.030, max p 4.989e-01, max p2 4.992e-01
+[19:49:31] u_c=12.0 bisection done, min Delta_c 0.044, max p 4.987e-01, max p2 4.989e-01
+[19:49:33] u_c=12.5 bisection done, min Delta_c 0.065, max p 4.986e-01, max p2 4.987e-01
+[19:49:34] u_c=13.0 bisection done, min Delta_c 0.095, max p 4.985e-01, max p2 4.986e-01
+[19:49:36] u_c=13.5 bisection done, min Delta_c 0.138, max p 4.984e-01, max p2 4.985e-01
+[19:49:37] u_c=14.0 bisection done, min Delta_c 0.202, max p 4.983e-01, max p2 4.984e-01
+[19:49:38] u_c=14.5 bisection done, min Delta_c 0.295, max p 4.983e-01, max p2 4.983e-01
+[19:49:40] u_c=15.0 bisection done, min Delta_c 0.429, max p 4.982e-01, max p2 4.982e-01
+[19:49:41] u_c=15.5 bisection done, min Delta_c 0.622, max p 4.982e-01, max p2 4.982e-01
+[19:49:42] u_c=16.0 bisection done, min Delta_c 0.897, max p 4.981e-01, max p2 4.981e-01
+[19:54:42] non-candidates: n=38865, sample sigma2 max 0.497, d_G max 0.447, bound 7.64e-08
+{"xi": 0.12, "presc": "L", "P_surv_noKick": 0.8409380494032308, "n_traj": 63863, "n_surv": 51689, "n_candidates": 2744, "cand_per_uc": {"7.5": 2744, "8.0": 1901, "8.5": 1307, "9.0": 893, "9.5": 608, "10.0": 411, "10.5": 283, "11.0": 188, "11.5": 128, "12.0": 89, "12.5": 58, "13.0": 33, "13.5": 25, "14.0": 18, "14.5": 10, "15.0": 10, "15.5": 7, "16.0": 6}, "W_candidates": 3.914819125644625e-05, "restart_artifact_weight": {"7.5": -1.551338624079282e-05, "8.0": -1.551338624079282e-05, "8.5": -1.551338624079282e-05, "9.0": -1.551338624079282e-05, "9.5": -1.551338624079282e-05, "10.0": -1.551338624079282e-05, "10.5": -1.551338624079282e-05, "11.0": -1.551338624079282e-05, "11.5": -1.551338624079282e-05, "12.0": -1.551338624079282e-05, "12.5": -1.551338624079282e-05, "13.0": -1.551338624079282e-05, "13.5": -1.551338624079282e-05, "14.0": -1.551338624079282e-05, "14.5": -1.551338624079282e-05, "15.0": -1.551338624079282e-05, "15.5": -1.551338624079282e-05, "16.0": -1.551338624079282e-05}, "P_extra_est": 1.7220748774415998e-06, "P_extra_bound": 5.233606673125954e-06, "P_extra_bound_candidates": 5.157188173105863e-06, "P_extra_bound_noncandidates": 7.641850002009133e-08, "P_extra_noncand_worstcase": 0.0051182094821033385, "noncand_sample_sigma2_max": 0.4968296789162016, "noncand_dG_max": 0.44668728580772493, "W_candidates_positive": 6.0243315518354376e-05, "sigma_max_candidates": 185.43137334191874, "prefilter_margin": 0.013482076710882281, "time_s": 635.6455509662628}

@@ -38,7 +38,7 @@
   {
    "id": "C72_dmc_full",
    "what": "production DMC energies, extrapolated per case (rows are stored in completion order)",
-   "paper": "PRD App. B 2",
+   "paper": "PRD App. B 2; report Sec. 4.4",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C72/C72_dmc_results.json",
@@ -72,7 +72,7 @@
   {
    "id": "C72_analysis",
    "what": "C72 analysis parts A-E",
-   "paper": "PRD Sec. IV B; App. B 2",
+   "paper": "PRD Sec. II C; App. B 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C72/C72_analysis_results.json"
@@ -100,7 +100,7 @@
   {
    "id": "C72_summary",
    "what": "C72 summary (r band, Higgs cost, fossil table)",
-   "paper": "PRD Sec. IV B; App. B 2",
+   "paper": "PRD Sec. II C; App. B 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C72/C72_summary.json"
@@ -128,7 +128,7 @@
   {
    "id": "xi_dmc_lam001",
    "what": "zero-mode fraction xi (exact-local DMC, lambda = 0.01) = 0.2999",
-   "paper": "PRD Sec. IV B; App. B 2 (BKG-11)",
+   "paper": "PRD Sec. II C; App. B 2 (BKG-11)",
    "computed": {
     "file": "WORK:fu/C72/C72_summary.json",
     "key": [
@@ -201,7 +201,7 @@
   {
    "id": "C78",
    "what": "next-order holonomy curvature, dQ, dr",
-   "paper": "PRD Sec. IV B; App. B 2",
+   "paper": "PRD Sec. II C; App. B 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C78/C78_results.json"
@@ -229,7 +229,7 @@
   {
    "id": "C81",
    "what": "Higgs zero-mode mass, r_first_order = 0.2826",
-   "paper": "PRD Sec. IV B; App. B 2",
+   "paper": "PRD Sec. II C; App. B 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C81/C81_results.json"
@@ -257,7 +257,7 @@
   {
    "id": "xi_next",
    "what": "next-order xi = 0.2826 (about 0.28)",
-   "paper": "PRD Sec. IV B (BKG-11 next order)",
+   "paper": "PRD Sec. II C (BKG-11 next order)",
    "computed": {
     "file": "WORK:fu/C81/C81_results.json",
     "key": "r_first_order/landau_3pol"

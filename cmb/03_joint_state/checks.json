@@ -4,7 +4,7 @@
   {
    "id": "joint_state",
    "what": "C147 joint-state results",
-   "paper": "PRD Sec. VIII B; report Sec. 21",
+   "paper": "PRD Sec. VI B; report Sec. 21",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/joint_state/run01/joint_state_results.json"
@@ -64,7 +64,7 @@
   {
    "id": "sigma_B3",
    "what": "inflaton width sigma_phi = 0.009737",
-   "paper": "PRD Sec. VIII B (JOINT-01)",
+   "paper": "PRD Sec. VI B (JOINT-01)",
    "computed": {
     "file": "WORK:ai/joint_state/run01/joint_state_results.json",
     "key": "T3/B3/ref/sigma_B3"
@@ -79,7 +79,7 @@
   {
    "id": "floor_sigma_N",
    "what": "sigma_N >= 0.935",
-   "paper": "PRD Sec. VIII B (JOINT-02)",
+   "paper": "PRD Sec. VI B (JOINT-02)",
    "computed": {
     "file": "WORK:ai/joint_state/run01/joint_state_results.json",
     "key": "T3/response/ref/floor_sigma_N"
@@ -94,7 +94,7 @@
   {
    "id": "dphi_window",
    "what": "Delta phi_b to enter the typical window = 6.18e-4",
-   "paper": "PRD Sec. VIII B (JOINT-04)",
+   "paper": "PRD Sec. VI B (JOINT-04)",
    "computed": {
     "file": "WORK:ai/joint_state/run01/joint_state_results.json",
     "key": "T4/typical_fossil_window/dphi_window"
@@ -109,7 +109,7 @@
   {
    "id": "C145_interface",
    "what": "interface table to C145",
-   "paper": "PRD Sec. VIII B",
+   "paper": "PRD Sec. VI B",
    "mode": "tree",
    "computed": {
     "file": "WORK:ai/joint_state/run01/C145_interface.json"
@@ -169,7 +169,7 @@
   {
    "id": "b3_text",
    "what": "B3 slope SymPy output identical to the archive",
-   "paper": "PRD Sec. VIII B (B3 width)",
+   "paper": "PRD Sec. VI B (B3 width)",
    "computed": {
     "file": "WORK:checks/b3_textcheck.json",
     "key": "n_diff_lines"

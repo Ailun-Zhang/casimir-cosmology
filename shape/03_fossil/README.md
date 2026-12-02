@@ -30,11 +30,11 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number (id) | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. VII C, Eqs. `eq:s-Tsym`, `eq:s-family` | floor, natural/floor, gain 216.46 (free) | `r5/C58_turning_point_states/C58_results.json` : `SM_AAA/aspect/*` | `04_calculations/results/20261009_claude_R5/C58_turning_point_states/C58_results.json` |
-| PRD Sec. VII E, Table III | σ_E: 0.0589 (free), 0.1041 (ξ = 0.2999, C60/C76 convention), vs ξ (FOS-01, 02; FLOOR-06) | `fu/C82/C82_results.json` : `sigma_E_leading/*` | `.../20261011_claude_followup/C82/C82_results.json` |
+| PRD Sec. IV C, Eqs. `eq:s-Tsym`, `eq:s-family` | floor, natural/floor, gain 216.46 (free) | `r5/C58_turning_point_states/C58_results.json` : `SM_AAA/aspect/*` | `04_calculations/results/20261009_claude_R5/C58_turning_point_states/C58_results.json` |
+| PRD Sec. IV E, Table III | σ_E: 0.0589 (free), 0.1041 (ξ = 0.2999, C60/C76 convention), vs ξ (FOS-01, 02; FLOOR-06) | `fu/C82/C82_results.json` : `sigma_E_leading/*` | `.../20261011_claude_followup/C82/C82_results.json` |
 | PRD Table III | side difference 18 % / 10 %; median coefficient 1.588 (FOS-04, 05) | same : `typical_side_difference_plateau/*`, `median_coeff` | same |
 | PRD Table III | plateau free σ_E 0.0587 | `r5/C63_rolling_fossil/C63_results.json` : `SM_AAA/modes/aspect/natural_rms` | `.../C63_rolling_fossil/` |
-| PRD Sec. VII E, Eq. `eq:s-scaling` | K(19.32) = 24.5501; dlnσ/dlnκ = 1.366; LiteBIRD 3.1 %, CMB-S4 1.6 %; σ ratio 0.6306 at r = 1e-4 (FLOOR-01, FOS-14..16) | `r2/observables/run01/C143_observables.json` : `F_kappaE`, `dlnsigma_dlnkappa`, `LiteBIRD_*`, `CMBS4_*`, `sigma_vs_r` | `.../20261013_claude_v12_r2/observables/run01/C143_observables.json` |
-| PRD Sec. VII E (error budget) | NL/linear aspect variance 1.043 / 1.045 (FOS-07) | `fu/C76/C76_summary.json` : `sets/{hi,ind}/*` ; also `../04` C142 `regression/C76_reference` | `.../C76/C76_summary.json` |
-| report Fig. 20 | fossil distributions (free 2048, ξ = 0.30 2048) | `r5/nonlinear_SM/C60_summary.json`, `fu/C76/C76_summary.json` + trajectory archives | `.../nonlinear_SM/`, `.../C76/` |
-| PRD Sec. IV C (`sec:turning`) | φ_b, N_post, hL_b of the SM pivot | `r5/C62_SM_pivot/C62_results.json` : `SM_AAA/*` | `.../C62_SM_pivot/` |
+| PRD Sec. IV E, Eq. `eq:s-scaling` | K(19.32) = 24.5501; dlnσ/dlnκ = 1.366; LiteBIRD 3.1 %, CMB-S4 1.6 %; σ ratio 0.6306 at r = 1e-4 (FLOOR-01, FOS-14..16) | `r2/observables/run01/C143_observables.json` : `F_kappaE`, `dlnsigma_dlnkappa`, `LiteBIRD_*`, `CMBS4_*`, `sigma_vs_r` | `.../20261013_claude_v12_r2/observables/run01/C143_observables.json` |
+| report Sec. 15.6 (error budget) | NL/linear aspect variance 1.043 / 1.045 (FOS-07) | `fu/C76/C76_summary.json` : `sets/{hi,ind}/*` ; also `../04` C142 `regression/C76_reference` | `.../C76/C76_summary.json` |
+| PRD Fig. 5; report Fig. 20 | fossil distributions (free 2048, ξ = 0.30 2048) | `r5/nonlinear_SM/C60_summary.json`, `fu/C76/C76_summary.json` + trajectory archives | `.../nonlinear_SM/`, `.../C76/` |
+| PRD Sec. II D (`sec:turning`) | φ_b, N_post, hL_b of the SM pivot | `r5/C62_SM_pivot/C62_results.json` : `SM_AAA/*` | `.../C62_SM_pivot/` |

@@ -1,0 +1,661 @@
+{
+ "step": "08_survival_bound",
+ "checks": [
+  {
+   "id": "fatemap_quick_dir_00",
+   "what": "re-bisected boundary of D at 0 deg vs archive",
+   "paper": "PRD Sec. IV D",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/fatemap_quick/bisect/dir_00.json",
+    "key": "result/a_crit"
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/fatemap/bisect/dir_00.json",
+    "key": "result/a_crit"
+   },
+   "tol_abs": null,
+   "tol_rel": 1.0000000010000002e-09,
+   "modes": [
+    "quick"
+   ]
+  },
+  {
+   "id": "fatemap_quick_dir_04",
+   "what": "re-bisected boundary of D at 30 deg, cusp vs archive",
+   "paper": "PRD Sec. IV D",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/fatemap_quick/bisect/dir_04.json",
+    "key": "result/a_crit"
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/fatemap/bisect/dir_04.json",
+    "key": "result/a_crit"
+   },
+   "tol_abs": null,
+   "tol_rel": 1.0000000010000002e-09,
+   "modes": [
+    "quick"
+   ]
+  },
+  {
+   "id": "fatemap_quick_dir_12",
+   "what": "re-bisected boundary of D at 90 deg, minimum vs archive",
+   "paper": "PRD Sec. IV D",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/fatemap_quick/bisect/dir_12.json",
+    "key": "result/a_crit"
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/fatemap/bisect/dir_12.json",
+    "key": "result/a_crit"
+   },
+   "tol_abs": null,
+   "tol_rel": 1.0000000010000002e-09,
+   "modes": [
+    "quick"
+   ]
+  },
+  {
+   "id": "A_fatemap",
+   "what": "fate map: a_crit in 48 directions",
+   "paper": "PRD Sec. IV D (sec:s-theorem); Fig. 4",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/A_fatemap.csv",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/A_fatemap.csv",
+    "key": ""
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "A_conv_dep",
+   "what": "convergence and dependence tests of the boundary",
+   "paper": "PRD App. C 3 (app:v13-lp)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/A_dep.csv",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/A_dep.csv",
+    "key": ""
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "A_conv",
+   "what": "integrator/force convergence of the boundary",
+   "paper": "PRD App. C 3",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/A_conv.csv",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/A_conv.csv",
+    "key": ""
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "B_lambda0",
+   "what": "concentration eigenvalue lambda_0(G), disk checks (complex64 matrices, iterative SVD: 1e-5)",
+   "paper": "PRD Sec. IV D (sec:s-theorem); App. C 3",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/B_lambda0.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/B_lambda0.json",
+    "key": ""
+   },
+   "tol_abs": 1e-05,
+   "tol_rel": 1e-05,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "B_lowG",
+   "what": "lambda_0 at small G (complex64 matrices, iterative SVD: 1e-5)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/B_lowG.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/B_lowG.json",
+    "key": ""
+   },
+   "tol_abs": 1e-05,
+   "tol_rel": 1e-05,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "results",
+   "what": "summary: region D, B table, thresholds, Gaussian check, archived draws (1e-5 as B_lambda0)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/results.json",
+    "key": ""
+   },
+   "tol_abs": 1e-05,
+   "tol_rel": 1e-05,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s",
+    "B_lowG",
+    "cost",
+    "A_dep_summary",
+    "log"
+   ]
+  },
+  {
+   "id": "D_run01",
+   "what": "survival vs X in D on the archived run01 draws",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/D_archived_run01.csv",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E2_survival_bound/D_archived_run01.csv",
+    "key": ""
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "tx_99",
+   "what": "h|t_x| <= 0.31 for 99% (region D enlarged by 5%)",
+   "paper": "PRD Sec. IV D; Fig. 3; abstract",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "thresholds_h_tx/0.99_D_x1.05"
+   },
+   "expected": {
+    "value": 0.31
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "tx_90",
+   "what": "h|t_x| <= 0.41 for 90% (region D enlarged by 5%)",
+   "paper": "PRD Sec. IV D; Fig. 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "thresholds_h_tx/0.9_D_x1.05"
+   },
+   "expected": {
+    "value": 0.41
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "tx_90_abstract",
+   "what": "within 0.4 Hubble times (90%)",
+   "paper": "PRD abstract; Sec. I",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "thresholds_h_tx/0.9_D_x1.05"
+   },
+   "expected": {
+    "value": 0.4
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_99",
+   "what": "Gaussian states reach 0.24 (99%)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "C_gaussian_thresholds/0.99"
+   },
+   "expected": {
+    "value": 0.24
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_90",
+   "what": "Gaussian states reach 0.36 (90%)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "C_gaussian_thresholds/0.90"
+   },
+   "expected": {
+    "value": 0.36
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_caption_99",
+   "what": "Gaussian survival crosses 99% at h|t_x| = 0.237",
+   "paper": "PRD Sec. IV D (0.237)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "C_gaussian_thresholds/0.99"
+   },
+   "expected": {
+    "value": 0.237
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_caption_90",
+   "what": "Gaussian survival crosses 90% at h|t_x| = 0.355",
+   "paper": "PRD Sec. IV D (0.355)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "C_gaussian_thresholds/0.90"
+   },
+   "expected": {
+    "value": 0.355
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_caption_50",
+   "what": "Gaussian survival crosses 50% at h|t_x| = 0.631",
+   "paper": "report Fig. 21, Sec. 15.9.3 (0.631)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "C_gaussian_thresholds/0.50"
+   },
+   "expected": {
+    "value": 0.631
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "D_min",
+   "what": "boundary of D at |b| = 0.79 (one cycle shrinks)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "A/min"
+   },
+   "expected": {
+    "value": 0.79
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "D_between",
+   "what": "boundary of D at 0.94 between the cusps (0 deg)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "A/a_crit/0"
+   },
+   "expected": {
+    "value": 0.94
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "D_cusp",
+   "what": "cusps of D at 2.46",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "A/max"
+   },
+   "expected": {
+    "value": 2.46
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "D_area",
+   "what": "Area D = 372 sigma_floor^2",
+   "paper": "PRD Sec. IV D (about 3.7e2)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "area_over_sigma_floor2"
+   },
+   "expected": {
+    "value": 372
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "N_D",
+   "what": "N_D = (Area D/4 pi sigma_floor^2)^2 ~ 9e2",
+   "paper": "PRD abstract; Secs. I, IV D, Eq. (30)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "N_D"
+   },
+   "expected": {
+    "value": 900
+   },
+   "tol_abs": 50.000000050000004,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_PXinD",
+   "what": "P(X in D) = 0.9082 at h|t_x| = 0.35",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "D_gaussian/3/P_XinD_main"
+   },
+   "expected": {
+    "value": 0.9082
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "gauss_S2",
+   "what": "surviving fraction 0.9087 at h|t_x| = 0.35 (archived)",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "D_gaussian/3/S2_archived"
+   },
+   "expected": {
+    "value": 0.9087
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "B_8.26",
+   "what": "bound 0.9988 at G = 8.26",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "B_table/8/B"
+   },
+   "expected": {
+    "value": 0.9988
+   },
+   "tol_abs": 5.0000000050000005e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "B_20",
+   "what": "bound 0.930 at G = 20",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "B_table/24/B"
+   },
+   "expected": {
+    "value": 0.93
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "B_45.1",
+   "what": "bound 0.773 at G = 45.1",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "B_table/42/B"
+   },
+   "expected": {
+    "value": 0.773
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "B_313.8",
+   "what": "bound 0.547 at G = 313.8",
+   "paper": "PRD Sec. IV D (sec:s-theorem)",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/results.json",
+    "key": "B_table/59/B"
+   },
+   "expected": {
+    "value": 0.547
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "disk_check",
+   "what": "disk: numerical eigenvalues agree with the prolate values to 1e-6 (one significant digit)",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "disk_check_max_abs_diff"
+   },
+   "expected": {
+    "value": 0.0
+   },
+   "tol_abs": 1.5000000015e-06,
+   "tol_rel": null
+  },
+  {
+   "id": "conv_1e-5",
+   "what": "lambda_0 on D converged to 1e-5 in the discretisation (one significant digit)",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "region_D_max_dlam"
+   },
+   "expected": {
+    "value": 0.0
+   },
+   "tol_abs": 1.5000000015000002e-05,
+   "tol_rel": null
+  },
+  {
+   "id": "boundary_0.007",
+   "what": "uncertainty of the boundary of D changes the bound by at most 0.007 (0.0066 at G = 101)",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "cusp_refinement_max_dB"
+   },
+   "expected": {
+    "value": 0.007
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "dep_3.5",
+   "what": "boundary moves by at most 3.5% away from the cusps",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "dep_away_from_cusp_max_abs_shift"
+   },
+   "expected": {
+    "value": 0.035
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "dep_cusp_out",
+   "what": "at the cusps up to 5% outward (lower bracket end)",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "dep_cusp_max_outward_bracket/0"
+   },
+   "expected": {
+    "value": 0.05
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "dep_cusp_in",
+   "what": "at the cusps up to 11% inward (lower bracket end)",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "dep_cusp_max_inward_bracket/0"
+   },
+   "expected": {
+    "value": -0.11
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "dep_inside_1.05D",
+   "what": "all surviving histories inside D enlarged by 5%",
+   "paper": "PRD App. C 3",
+   "computed": {
+    "file": "WORK:v13/E2_survival_bound/derived_E2.json",
+    "key": "dep_largest_surviving_radius_rel"
+   },
+   "expected": {
+    "value": 0.0
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  }
+ ]
+}

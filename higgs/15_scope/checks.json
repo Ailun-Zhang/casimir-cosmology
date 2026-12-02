@@ -1,0 +1,399 @@
+{
+ "step": "15_scope",
+ "checks": [
+  {
+   "id": "conventions",
+   "what": "delta per lambda_hphi and per zeta, h, mu_b",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "conventions"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "conventions"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s",
+    "potential",
+    "delta_definition",
+    "conformal_mass_term"
+   ]
+  },
+  {
+   "id": "realtime_neg",
+   "what": "delta < 0 from the archived real-time table (midpoint of the prescriptions)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "portal/negative_delta_realtime"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "portal/negative_delta_realtime"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "realtime_neg_full",
+   "what": "delta < 0, both prescriptions",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "portal/negative_delta_realtime_full"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "portal/negative_delta_realtime_full"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "seesaw",
+   "what": "seesaw lines, y_max(M), node weights",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "seesaw"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "seesaw"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "singlet",
+   "what": "singlet: running, tree threshold, zero-mode estimate",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "singlet"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "singlet"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "bsm_checks",
+   "what": "checks of the running (tensor formula, seesaw threshold, uniform Delta lambda)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "checks"
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": "checks"
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "test_node",
+   "what": "portal model at M^2 = 0 reproduces the run05 widths (test node, |rel| < 1e-9)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/sections.json",
+    "key": "test_node_regression_max_rel"
+   },
+   "expected": {
+    "value": 0.0
+   },
+   "tol_abs": 1.0000000010000002e-09,
+   "tol_rel": null,
+   "modes": [
+    "quick"
+   ]
+  },
+  {
+   "id": "results",
+   "what": "results.json, all parts (recomputed)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E5_scope/results.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E5_scope/results.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "delta_lam",
+   "what": "Delta xi_H = 3.5e10 lambda_hphi",
+   "paper": "PRD Sec. V D; PRL End Matter B (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "delta_per_lambda_hphi"
+   },
+   "expected": {
+    "value": 35000000000.0
+   },
+   "tol_abs": 500000000.50000006,
+   "tol_rel": null
+  },
+  {
+   "id": "delta_zeta",
+   "what": "31 zeta",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "delta_per_zeta"
+   },
+   "expected": {
+    "value": 31
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "lam_low",
+   "what": "-3.6e-12 < lambda_hphi",
+   "paper": "PRD Sec. V D, Fig. 7; PRL End Matter B (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "lambda_hphi_window/0"
+   },
+   "expected": {
+    "value": -3.6e-12
+   },
+   "tol_abs": 5.0000000050000006e-14,
+   "tol_rel": null
+  },
+  {
+   "id": "lam_high",
+   "what": "lambda_hphi < 6.8e-11",
+   "paper": "PRD Sec. V D, Fig. 7; PRL End Matter B (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "lambda_hphi_window/1"
+   },
+   "expected": {
+    "value": 6.8e-11
+   },
+   "tol_abs": 5.000000005000001e-13,
+   "tol_rel": null
+  },
+  {
+   "id": "zeta_low",
+   "what": "-0.004 < zeta",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "zeta_window/0"
+   },
+   "expected": {
+    "value": -0.004
+   },
+   "tol_abs": 0.0005000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "zeta_high",
+   "what": "zeta < 0.08",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "zeta_window/1"
+   },
+   "expected": {
+    "value": 0.08
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "seesaw_MN",
+   "what": "M_N < 5e13 GeV (one neutrino, m_nu = 0.05 eV)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "seesaw_MN_n1_mnu0p05"
+   },
+   "expected": {
+    "value": 50000000000000.0
+   },
+   "tol_abs": 5000000005000.0,
+   "tol_rel": null
+  },
+  {
+   "id": "singlet_run",
+   "what": "+0.07 GeV (singlet, lambda_HS = 0.1, m_S = 1e9 GeV)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "singlet_running_lamHS0p1_mS1e9"
+   },
+   "expected": {
+    "value": 0.07
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "singlet_zm",
+   "what": "about 0.16 GeV through the constant mode (estimate)",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "singlet_zero_mode_lamHS0p1"
+   },
+   "expected": {
+    "value": 0.16
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "one_percent",
+   "what": "1% condition: lambda_hphi >= -2.6e-12",
+   "paper": "PRD Sec. V D (scope of the assumptions)",
+   "computed": {
+    "file": "WORK:v13/E5_scope/named.json",
+    "key": "lambda_hphi_at_xi_0p074"
+   },
+   "expected": {
+    "value": -2.6e-12
+   },
+   "tol_abs": 5.0000000050000006e-14,
+   "tol_rel": null
+  }
+ ]
+}

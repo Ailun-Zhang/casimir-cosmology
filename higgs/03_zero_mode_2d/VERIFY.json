@@ -18,7 +18,7 @@
    {
     "id": "lam0_Q_all",
     "what": "lam = 0 local ground states: 1D_G/1D_ex/2D_G/2D_ex/SEP, tilts, grid variants (v11 couplings)",
-    "paper": "PRD Sec. V B (4.45086 / 4.5077 / DMC 4.4478(13))",
+    "paper": "report Secs. 7.2, 18.5 (4.45086 / 4.5077 / DMC 4.4478(13))",
     "tol_abs": 1e-09,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "lam0_Q_2D_ex",
     "what": "2D_ex ground state at lam = 0",
-    "paper": "PRD Sec. V B",
+    "paper": "report Sec. 18.5",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -49,7 +49,7 @@
    {
     "id": "lam0_minus_DMC",
     "what": "2D_ex minus the full-dimensional DMC (C72 4.4478(13))",
-    "paper": "PRD Sec. V B (+0.0031)",
+    "paper": "report Sec. 18.5 (+0.0031)",
     "tol_abs": 2e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -63,7 +63,7 @@
    {
     "id": "node_u0_run02",
     "what": "T14b run02 node u = 0 (10 masses, alpha_s 0.1180): 2D roots Q2, gamma2, box check",
-    "paper": "PRD Sec. V B–D",
+    "paper": "PRD Sec. V B; App. D 1",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -80,7 +80,7 @@
    {
     "id": "mc_run02_2D_direct_NNLO",
     "what": "critical m_t, 2D direct + NNLO mapping (no cross term): 172.5826/173.0775/173.5784",
-    "paper": "report Sec. 11.1 (Table 14) (+NNLO row)",
+    "paper": "report Sec. 11.1 (Table 19) (+NNLO row)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -97,7 +97,7 @@
    {
     "id": "P1_run02_2D_direct",
     "what": "P1(m_t) grid, 2D direct + NNLO",
-    "paper": "report Sec. 11.1 (2D direct row)",
+    "paper": "report Sec. 11.1 (Table 19) (2D direct row)",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "tree",
@@ -114,7 +114,7 @@
    {
     "id": "rows_1D_run02",
     "what": "1D chain rows (MU, MU_CW, MC, 1D_ex, lo, Ueff, UeffG) with NNLO couplings",
-    "paper": "report Sec. 11.1 (Table 14)",
+    "paper": "report Sec. 11.1 (Table 19)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -131,7 +131,7 @@
    {
     "id": "mc_run01_2D_direct_R14",
     "what": "critical m_t, 2D direct with the R14 mapping: 172.5185/173.0140/173.5155",
-    "paper": "report Sec. 11.1 (Table 14) (2D direct row); keystone blind 172.521/173.017/173.520",
+    "paper": "report Sec. 11.1 (Table 19) (2D direct row); keystone blind 172.521/173.017/173.520",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -148,7 +148,7 @@
    {
     "id": "mc_run01_2D_G",
     "what": "critical m_t, 2D_G (no DMC shape), R14 mapping",
-    "paper": "report Sec. 11.1 (Table 14) (172.467/172.941)",
+    "paper": "report Sec. 11.1 (Table 19) (172.467/172.941)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -165,7 +165,7 @@
    {
     "id": "convergence_table_run01",
     "what": "convergence table MU -> ... -> 2D direct (R14 mapping)",
-    "paper": "report Sec. 11.1 (Table 14)",
+    "paper": "report Sec. 11.1 (Table 19)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -221,7 +221,7 @@
    {
     "id": "lam0_Q_all",
     "what": "lam = 0 local ground states: 1D_G/1D_ex/2D_G/2D_ex/SEP, tilts, grid variants (v11 couplings)",
-    "paper": "PRD Sec. V B (4.45086 / 4.5077 / DMC 4.4478(13))",
+    "paper": "report Secs. 7.2, 18.5 (4.45086 / 4.5077 / DMC 4.4478(13))",
     "tol_abs": 1e-09,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -237,7 +237,7 @@
    {
     "id": "lam0_Q_2D_ex",
     "what": "2D_ex ground state at lam = 0",
-    "paper": "PRD Sec. V B",
+    "paper": "report Sec. 18.5",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -251,7 +251,7 @@
    {
     "id": "lam0_minus_DMC",
     "what": "2D_ex minus the full-dimensional DMC (C72 4.4478(13))",
-    "paper": "PRD Sec. V B (+0.0031)",
+    "paper": "report Sec. 18.5 (+0.0031)",
     "tol_abs": 2e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -265,7 +265,7 @@
    {
     "id": "node_u0_run02",
     "what": "T14b run02 node u = 0 (10 masses, alpha_s 0.1180): 2D roots Q2, gamma2, box check",
-    "paper": "PRD Sec. V B–D",
+    "paper": "PRD Sec. V B; App. D 1",
     "tol_abs": 1e-12,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -281,7 +281,7 @@
    {
     "id": "mc_run02_2D_direct_NNLO",
     "what": "critical m_t, 2D direct + NNLO mapping (no cross term): 172.5826/173.0775/173.5784",
-    "paper": "report Sec. 11.1 (Table 14) (+NNLO row)",
+    "paper": "report Sec. 11.1 (Table 19) (+NNLO row)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -297,7 +297,7 @@
    {
     "id": "P1_run02_2D_direct",
     "what": "P1(m_t) grid, 2D direct + NNLO",
-    "paper": "report Sec. 11.1 (2D direct row)",
+    "paper": "report Sec. 11.1 (Table 19) (2D direct row)",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "tree",
@@ -313,7 +313,7 @@
    {
     "id": "rows_1D_run02",
     "what": "1D chain rows (MU, MU_CW, MC, 1D_ex, lo, Ueff, UeffG) with NNLO couplings",
-    "paper": "report Sec. 11.1 (Table 14)",
+    "paper": "report Sec. 11.1 (Table 19)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -329,7 +329,7 @@
    {
     "id": "mc_run01_2D_direct_R14",
     "what": "critical m_t, 2D direct with the R14 mapping: 172.5185/173.0140/173.5155",
-    "paper": "report Sec. 11.1 (Table 14) (2D direct row); keystone blind 172.521/173.017/173.520",
+    "paper": "report Sec. 11.1 (Table 19) (2D direct row); keystone blind 172.521/173.017/173.520",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -345,7 +345,7 @@
    {
     "id": "mc_run01_2D_G",
     "what": "critical m_t, 2D_G (no DMC shape), R14 mapping",
-    "paper": "report Sec. 11.1 (Table 14) (172.467/172.941)",
+    "paper": "report Sec. 11.1 (Table 19) (172.467/172.941)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -361,7 +361,7 @@
    {
     "id": "convergence_table_run01",
     "what": "convergence table MU -> ... -> 2D direct (R14 mapping)",
-    "paper": "report Sec. 11.1 (Table 14)",
+    "paper": "report Sec. 11.1 (Table 19)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",

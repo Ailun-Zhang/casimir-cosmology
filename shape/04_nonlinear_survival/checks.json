@@ -4,7 +4,7 @@
   {
    "id": "C142_summary",
    "what": "D114 analysis (amplitude scan, R1, controls)",
-   "paper": "PRD Sec. VII F; report Table 27 (Sec. 15)",
+   "paper": "PRD Sec. IV E; report Fig. 21, Table 27 (Sec. 15)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r2/shape_nonlinear_threshold/run01/C142_summary.json"
@@ -45,7 +45,7 @@
   {
    "id": "surv_s3",
    "what": "survival at s = 3 (xi = 0.30, N = 256) = 0.973",
-   "paper": "PRD Sec. VII F (NL-01)",
+   "paper": "PRD Sec. IV E (NL-01)",
    "computed": {
     "file": "WORK:r2/shape_nonlinear_threshold/run01/C142_summary.json",
     "key": "sets/amp_s3/survival"
@@ -60,7 +60,7 @@
   {
    "id": "C160_plateau",
    "what": "plateau background: 0/2560 fate flips",
-   "paper": "PRD Sec. VII F (NL-14)",
+   "paper": "PRD Fig. 3 (plateau background); report Sec. 15.7 (NL-14)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/plateau/C160_plateau_summary.json"
@@ -101,7 +101,7 @@
   {
    "id": "C153_run02",
    "what": "run02 analysis incl. s99",
-   "paper": "PRD Sec. VII F; report Sec. 15",
+   "paper": "PRD Sec. IV E; report Sec. 15",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json"
@@ -142,7 +142,7 @@
   {
    "id": "s99_loglin",
    "what": "s99 = 2.76 (log-linear, N = 2048)",
-   "paper": "PRD Sec. VII F (NL-06)",
+   "paper": "PRD Sec. IV E (NL-06)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "lo_amp/s99_loglinear/central"
@@ -157,7 +157,7 @@
   {
    "id": "s99_logit",
    "what": "s99 = 2.86 (logistic)",
-   "paper": "PRD Sec. VII F (NL-07)",
+   "paper": "PRD Sec. IV E (NL-07)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "lo_amp/s99_logistic_in_ln_s/s99"
@@ -172,7 +172,7 @@
   {
    "id": "s99_next",
    "what": "next-order s99 = 3.16",
-   "paper": "PRD Sec. VII F (NL-09)",
+   "paper": "PRD Sec. IV E (NL-09)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run02/C153_run02_summary.json",
     "key": "nx_amp/s99_loglinear/central"
@@ -187,7 +187,7 @@
   {
    "id": "C153_nl_summary",
    "what": "run01 analysis (next group)",
-   "paper": "PRD Sec. VII F (NL-10)",
+   "paper": "PRD Sec. IV E (NL-10)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/C153_nl_summary.json"

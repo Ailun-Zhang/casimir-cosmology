@@ -217,9 +217,10 @@ For $\xiH=0$ the zero mode runs away.
 At $m_t=172.6\GeV$ the fraction that is not yet classified as runaway after $30$, $60$, and $120$ $e$-folds is $0.345$, $0.147$, and $0.052$ (for $\lambda$ at $1/L$), almost all of it on undecided trajectories, and it tends to zero as the number of $e$-folds grows. %
 For a homogeneous field in de~Sitter space with $R=12H^2$ the curvature barrier is $\Delta V=36\xiH^2H^4/|\lambda|$, and the Hawking--Moss exponent is $B=8\pi^2\Delta V/(3H^4)=96\pi^2\xiH^2/|\lambda|$~\cite{Hawking:1981fz}. %
 At $\xiH=\xic$ the zero mode's own quantum width at $\tau=6$ is $11$ to $60$ times the de~Sitter kick $H/2\pi$ per $e$-fold, so stochastic kicks are a small perturbation of a spread that the Wigner evolution already contains. %
-The evolution of the zero mode together with the non-zero modes after the lowest non-zero modes leave the Hubble radius, at $\tau\approx7.6$, is not simulated; it can only lower $P_{\rm surv}$, by an estimated few percent of the probability near the barrier at $\xiH\approx\xic$. %
+After the lowest non-zero modes leave the Hubble radius, at $\tau\approx7.6$, a region of the torus is lost when its coarse-grained field leaves the basin of the origin, even if the mean does not; the zero-mode evolution above does not contain this. %
 Inside the curvature barrier, for $y_b/\sqrt3<y<y_b$ with $y_b$ the top of the barrier, the potential is concave, so superhorizon non-zero modes grow there. %
-They grow only briefly, before the zero mode is pulled back, so the instability acts only on the part of the probability that reaches the barrier; since it can only lower $P_{\rm surv}$, it can only raise $\xic$. %
+Because the non-zero modes have zero spatial mean, every zero-mode trajectory that runs away loses a region, so the effect can only lower $P_{\rm surv}$ and can only raise $\xic$.
+Section~\ref{sec:rb-nonzero} computes it: for the trajectories that linger at the top of the barrier the non-zero modes grow for many $e$-folds at the rate of the zero mode's own displacement, and they remove a further $(5$--$8)\times10^{-4}$ of the probability at $\xiH=0.07$, which raises $\xic$ by $0.0017(2)$ at $m_t=172.6\GeV$. %
 
 \begin{figure}[t]
 \centering
@@ -606,3 +607,113 @@ The couplings are frozen at those of $m_t=172.60\GeV$ for every $\lambda$, so th
 Thresholds that need $\Gamma>0.08/L$ have no narrow-resonance meaning.
 The $\kappa$ scan is a diagnostic without cross terms, and $\kappa_{\min}$ and $\kappa_{\rm thr}$ are resolved to $\pm0.01$.
 The static-box calculation reuses the production code of the expanding torus; it was checked by regression to the archived widths, by the exact $\kappa$ scaling and by the coupling-derivative prediction (above and Sec.~\ref{sec:v11-numerics}), but it was not reimplemented independently (Sec.~\ref{sec:v19-summary}).
+
+\subsection{Half-life, equivalent duration and a later start}
+\label{sec:v12-lifetime}
+
+The survival probability along the turn, Eq.~(\ref{eq:rb-hazard}), and the static box of Sec.~\ref{sec:v11-static-box} can be read as a race between a duration and a half-life.
+This subsection states that reading, its accuracy, and its consequence for a universe that joins the turning-point solution later.
+All widths are the archived ones: the box widths of Sec.~\ref{sec:v11-static-box}, interpolated by a cubic spline of $\ln\Gamma$ in $|\lambda|^{-1/2}$ over the narrow points, and the widths at the eleven nodes of Sec.~\ref{sec:rb-hazard}, interpolated and integrated as there; $\alpha_s(M_Z)=0.1180$ and $M_h=125.13\GeV$ throughout. %
+
+\paragraph{Half-life.}
+In a static box at $\mub$ the probability that the zero mode is still in the resonance halves every
+\begin{equation}
+N^*(m_t)=\frac{\ln2}{\Gamma_{\rm A}\bigl(\lambda_{\rm SM}(\mub;m_t)\bigr)}
+\label{eq:v12-Nstar}
+\end{equation}
+light-crossing times, where $\Gamma_{\rm A}$ is the width of box~A at the couplings of $m_t=172.60\GeV$ and only $\lambda$ follows $m_t$.
+Table~\ref{tab:v12-identity} lists $N^*$ from $172.0$ to $173.8\GeV$: it is $970$ at $172.60\GeV$ and falls from $1.03\times10^4$ at $172.2\GeV$ to $219$ at $173.0\GeV$. %
+Toward lower masses it rises steeply, to $6.1\times10^4$ at $172.0\GeV$ and $3.7\times10^7$ at $171.6\GeV$, and diverges at $\lambda(\mub)=0$, $m_t=171.09\GeV$. %
+On the full grid of $0.05\GeV$ from $171.50$ to $174.00\GeV$ the points at $171.50$ and $171.55\GeV$ lie beyond the computed widths ($\lambda>-0.00309$) and are linear extrapolations of $\ln\Gamma$ in $|\lambda|^{-1/2}$, and those from $173.85\GeV$ up use widths $\Gamma L>0.018$ outside the narrow-resonance fits.
+The couplings of each mass, instead of those of $172.60\GeV$, would change $\Gamma$ by about $+2.2\%$ at $172.2\GeV$ and $-1.7\%$ at $173.0\GeV$, as in Sec.~\ref{sec:v11-static-torus}.
+In the other boxes the half-life at $172.2$, $172.6$ and $173.0\GeV$ is $4.91\times10^3$, $587$ and $152$ in box~D ($10\mub$), $3.95\times10^4$, $2.32\times10^3$ and $404$ in box~B ($\mub/10$), $4.76\times10^5$, $1.05\times10^4$ and $1.14\times10^3$ in box~C ($\mub/100$), and $9.79\times10^7$, $1.81\times10^5$ and $7.07\times10^3$ in box~E ($\mub/1000$); the spline reproduces the directly computed values of Table~\ref{tab:v11-boxes} to $3\times10^{-4}$. %
+
+\paragraph{Equivalent duration.}
+The duration of Eq.~(\ref{eq:v11-Neff}) at $\Pone=1/2$ is
+\begin{equation}
+N_{\rm eff}=\frac{-\ln\Pone}{\Gamma_{\rm A}(\lamc^{\rm haz})}=247.85,\qquad \lamc^{\rm haz}=\lambda_{\rm SM}(\mub;m_c)=-0.0121415,\qquad \Gamma_{\rm A}(\lamc^{\rm haz})=0.00279663. %
+\end{equation}
+Since $\ln2/\Gamma_{\rm A}(\lambda_{\rm SM}(\mub;m_c))=N^*(m_c)$, the equivalent duration is the half-life at the critical mass, $N_{\rm eff}=N^*(m_c)$, and
+\begin{equation}
+\Pone=2^{-N_{\rm eff}/N^*(m_t)},\qquad N_{\rm eff}=248,
+\label{eq:v12-race}
+\end{equation}
+holds exactly at $m_t=m_c$ by construction.
+At other masses it is an approximation, because $N_{\rm eff}$ is defined at one top mass.
+Defined at each mass, $N_{\rm eff}(m_t)=I(m_t)/\Gamma_{\rm A}(\lambda_{\rm SM}(\mub;m_t))$ runs from $224.4$ at $172.2\GeV$ through $239.6$ at $172.6\GeV$ and $248.7$ at $173.0\GeV$ to $255.0$ at $173.4\GeV$, $-9.5\%$ and $+2.9\%$ about $247.85$; with the widths of the first node at the couplings of each mass it runs from $219.6$ to $262.7$. %
+Equation~(\ref{eq:v12-race}) therefore gives $\Pone=0.8377$ at $172.60\GeV$ against $0.8426$ from the hazard, and $0.4562$ against $0.4549$ at $173.0\GeV$ (Table~\ref{tab:v12-identity}); with the rounded $N_{\rm eff}=250$ the values are $0.8364$ and $0.4531$. %
+The statement that the turn is equivalent to a static box at $\mub$ lasting $N_{\rm eff}\approx\NeffHalf$ light-crossing times is thus exact at the critical mass and holds to $1\%$ in $\Pone$ at $172.60\GeV$.
+Survival on the branch is a race between a nearly fixed duration of about $250$ light-crossing times, shorter than $\eta_\infty=299.8$ because the width falls along the branch, and a half-life that changes by a factor of $47$ between $172.2$ and $173.0\GeV$.
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{9.A}\renewcommand{\theHtable}{rb.9.A}
+\centering
+\caption{Half-life $N^*$ of the zero mode in box~A at $\mub$, Eq.~(\ref{eq:v12-Nstar}), the single-branch survival $\Pone=e^{-I}$ of the turn, Eq.~(\ref{eq:rb-hazard}), its approximation $2^{-N_{\rm eff}/N^*}$ with $N_{\rm eff}=247.85$, and the equivalent duration $N_{\rm eff}(m_t)=I/\Gamma_{\rm A}$ defined at each top mass ($\alpha_s=0.1180$; box couplings of $m_t=172.60\GeV$). This table is numbered within Sec.~\ref{rep:h-survival} so that the numbers of the existing tables are unchanged.}
+\label{tab:v12-identity}
+\begin{tabular}{lcccc}
+\toprule
+$m_t$ (GeV) & $N^*$ & $\Pone$ & $2^{-N_{\rm eff}/N^*}$ & $N_{\rm eff}(m_t)$\\
+\midrule
+172.0 & $6.10\times10^4$ & 0.9976 & 0.9972 & 212.1\\ %
+172.2 & $1.03\times10^4$ & 0.9850 & 0.9834 & 224.4\\
+172.4 & 2722 & 0.9424 & 0.9388 & 233.0\\
+172.6 & 969.8 & 0.8426 & 0.8377 & 239.6\\
+172.8 & 426.4 & 0.6721 & 0.6684 & 244.5\\
+173.0 & 218.9 & 0.4549 & 0.4562 & 248.7\\
+173.2 & 126.3 & 0.2508 & 0.2566 & 252.0\\
+173.4 & 79.8 & 0.1093 & 0.1162 & 255.0\\
+173.6 & 54.2 & 0.0372 & 0.0420 & 257.4\\
+173.8 & 39.0 & 0.0099 & 0.0122 & 259.7\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\paragraph{A later start.}
+A universe that joins the turning-point solution at $\tau_0>0$, with edge $L_0=\Lb(\cosh2\tau_0)^{1/2}$, traverses only the part of the branch after $\tau_0$.
+We assume that the zero mode is in the metastable resonance at $\tau_0$, with preparation weight $w_0=1$ as in Sec.~\ref{sec:rb-measure}, and that the widths at $\tau\geq\tau_0$ are the same nodal widths, since the quasi-static resonance does not depend on when it was prepared.
+The survival probability is then
+\begin{equation}
+P(\tau_0)=\exp\Bigl(-\int_{\tau_0}^5\frac{\Gamma(m_t,\tau)\,d\tau}{h\Lb(\cosh2\tau)^{1/2}}\Bigr),
+\label{eq:v12-later}
+\end{equation}
+with the remaining conformal duration $\eta_{\rm rem}$ to $\tau=5$; to $\tau\to\infty$ it is longer by $2.18$.
+Table~\ref{tab:v12-later} lists $P(\tau_0)$ and the critical mass $m_c(\tau_0)$ at which it equals $1/2$.
+$P$ rises monotonically with $\tau_0$ at every top mass, as we checked on a grid of $0.1$ in $\tau_0$ up to $4.5$, and the critical mass rises from $172.959\GeV$ at the turn to $173.373\GeV$ for $L_0=1.94\,\Lb$. %
+For $\tau_0\geq2$ the critical mass lies above the computed nodes, which end at $173.8\GeV$, and is a linear extrapolation of $\ln I$ in $m_t$.
+The nodes at $\alpha_s=0.1189$, shifted by their difference of $0.349\GeV$ at $\tau_0=0$, reproduce the critical masses for $\tau_0\leq1$ to $0.001\GeV$ but do not reach $\tau_0\geq1.5$. %
+The remaining equivalent duration, $I(\tau_0)/\Gamma(\tau_0)$ in light-crossing times of the box at $\mu_0=\mub/(\cosh2\tau_0)^{1/2}$, is $0.74$, $0.81$ and $0.85$ of $\eta_{\rm rem}$ at the turn and $0.58$, $0.69$ and $0.77$ at $\tau_0=3$, for $172.2$, $172.6$ and $173.0\GeV$. %
+For the cubic torus on this turning solution the turning point is thus the hardest case: the criterion $m_t<m_c$ is sufficient for survival with probability above $1/2$ in the whole class of beginnings on this solution and necessary for its smallest member.
+The statement does not extend to other shapes or other solutions.
+The body-centered cubic shape of Sec.~\ref{rA:sh-landscape} turns at the smaller edge $\Lb=686.5\,\MPbar^{-1}$, that is at a higher matching scale, and we have not computed the survival of the zero mode there; a lower plateau scale also changes the duration and the matching scale of the turn, and the error budget of Sec.~\ref{rep:h-budget} covers it only over the range of the plateau scale varied there. %
+
+\begin{table}[tbp]
+\renewcommand{\thetable}{9.B}\renewcommand{\theHtable}{rb.9.B}
+\centering
+\caption{A later start on the turning-point solution: edge $L_0/\Lb=(\cosh2\tau_0)^{1/2}$, matching scale $\mu_0$, remaining conformal duration $\eta_{\rm rem}$ to $\tau=5$, survival probability $P(\tau_0)$ of Eq.~(\ref{eq:v12-later}) for four top masses, and the critical mass $m_c(\tau_0)$ for $P=1/2$; values marked $^\dagger$ are linear extrapolations above the computed nodes ($m_t\leq173.8\GeV$). This table is numbered within Sec.~\ref{rep:h-survival} so that the numbers of the existing tables are unchanged.}
+\label{tab:v12-later}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+$\tau_0$ & $L_0/\Lb$ & $\mu_0$ (GeV) & $\eta_{\rm rem}$ & $P$(172.2) & $P$(172.6) & $P$(173.0) & $P$(173.4) & $m_c(\tau_0)$ (GeV)\\
+\midrule
+0 & 1.000 & $3.37\times10^{15}$ & 297.7 & 0.9850 & 0.8426 & 0.4549 & 0.1093 & 172.959\\ %
+0.25 & 1.062 & $3.18\times10^{15}$ & 241.6 & 0.9888 & 0.8768 & 0.5411 & 0.1750 & 173.040\\
+0.5 & 1.242 & $2.72\times10^{15}$ & 191.5 & 0.9920 & 0.9076 & 0.6300 & 0.2648 & 173.137\\
+1 & 1.940 & $1.74\times10^{15}$ & 116.6 & 0.9963 & 0.9516 & 0.7799 & 0.4783 & 173.373\\
+1.5 & 3.173 & $1.06\times10^{15}$ & 70.0 & 0.9983 & 0.9759 & 0.8783 & 0.6708 & 173.663\\
+2 & 5.226 & $6.45\times10^{14}$ & 41.6 & 0.9993 & 0.9884 & 0.9359 & 0.8087 & $173.99^\dagger$\\
+3 & 14.20 & $2.38\times10^{14}$ & 13.9 & 0.9999 & 0.9976 & 0.9842 & 0.9457 & $174.6^\dagger$\\
+\bottomrule
+\end{tabular}
+\addtocounter{table}{-1}
+\end{table}
+
+\paragraph{Baseline.}
+The Standard Model quartic vanishes at $\mub$ for $m_0=171.092\GeV$, and the critical mass of the turn is $m_c=172.959\GeV$, so the zero mode survives with probability above $1/2$ in a window of $1.867\GeV$ above the mass at which $\lambda(\mub)$ changes sign. %
+Over this window the half-life falls from infinity to $N_{\rm eff}\approx248$ light-crossing times.
+
+\paragraph{Rounded values and two branches.}
+In round numbers the equivalent duration is $N_{\rm eff}=240$ at $m_t=172.60\GeV$ and $248$ at the critical mass (Table~\ref{tab:v12-identity}); the value $\NeffHalf$ used in the Letter is the same quantity rounded to two figures. %
+Survival on both branches is not a probability in the decoherent-histories sense (Sec.~\ref{sec:rb-branches}), and any joint probability obeys only the Fr\'echet bounds~(\ref{eq:rb-frechet}).
+If the two branches decayed independently, the joint survival $\Pone^2$ would equal one half at $m_t=172.76\GeV$, against $172.96\GeV$ for $\Pone=1/2$. %

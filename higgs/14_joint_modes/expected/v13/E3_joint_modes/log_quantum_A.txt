@@ -1,0 +1,15 @@
+mt=172.60 xi=0.0200 u_sw=6.0 P_surv=0.734013794 P_surv_rg=0.682463978 mad=0.733111214 n=63490 | archive diff 4.8e-14 4.1e-14 4.9e-14
+mt=172.60 xi=0.0200 u_sw=6.5 P_surv=0.733604997 P_surv_rg=0.685717811 mad=0.733120788 n=63435 | archive diff 5.0e-14 4.3e-14 4.9e-14
+  time 29.1 s
+mt=172.60 xi=0.0400 u_sw=6.0 P_surv=0.813079569 P_surv_rg=0.800456555 mad=0.812989712 n=63431 | archive diff 1.7e-13 1.8e-13 1.7e-13
+mt=172.60 xi=0.0400 u_sw=6.5 P_surv=0.813092736 P_surv_rg=0.802045173 mad=0.813027494 n=63649 | archive diff 1.7e-13 1.7e-13 1.7e-13
+  time 28.3 s
+mt=172.60 xi=0.0600 u_sw=6.0 P_surv=0.830528688 P_surv_rg=0.827460023 mad=0.830508720 n=63557 | archive diff -1.3e-13 -1.1e-13 -1.2e-13
+mt=172.60 xi=0.0600 u_sw=6.5 P_surv=0.830576499 P_surv_rg=0.827889578 mad=0.830565187 n=63676 | archive diff -1.3e-13 -1.2e-13 -1.2e-13
+  time 26.5 s
+mt=172.60 xi=0.0800 u_sw=6.0 P_surv=0.836615597 P_surv_rg=0.835691158 mad=0.836618480 n=63844 | archive diff 5.9e-14 6.1e-14 6.2e-14
+mt=172.60 xi=0.0800 u_sw=6.5 P_surv=0.836542058 P_surv_rg=0.835815694 mad=0.836610592 n=63621 | archive diff 6.4e-14 6.6e-14 6.6e-14
+  time 25.9 s
+mt=172.60 xi=0.0900 u_sw=6.0 P_surv=0.838220550 P_surv_rg=0.837685262 mad=0.838213460 n=63926 | archive diff 1.3e-13 1.3e-13 1.4e-13
+mt=172.60 xi=0.0900 u_sw=6.5 P_surv=0.838218945 P_surv_rg=0.837823278 mad=0.838210505 n=63683 | archive diff 1.4e-13 1.3e-13 1.4e-13
+  time 24.0 s

@@ -48,7 +48,7 @@
   {
    "id": "C55_main",
    "what": "C55 production (7 slices x 97 q)",
-   "paper": "PRD Eq. eq:s-windowR",
+   "paper": "PRD Sec. III C (window factor R)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C55_window_gate/C55_window_gate.json"
@@ -92,7 +92,7 @@
   {
    "id": "C55_refined",
    "what": "C55 refined (401 q)",
-   "paper": "PRD Eq. eq:s-windowR",
+   "paper": "PRD Sec. III C (window factor R)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C55_window_gate/C55_window_gate_refined.json"
@@ -136,7 +136,7 @@
   {
    "id": "log10R_free_j1",
    "what": "log10 R(j=1), free Casimir = 93.86",
-   "paper": "PRD Sec. VI B (GATE-08)",
+   "paper": "PRD Sec. III C (GATE-08)",
    "computed": {
     "file": "WORK:r5/C55_window_gate/C55_window_gate.json",
     "key": "slices/0/log10_R"
@@ -195,7 +195,7 @@
   {
    "id": "C56_NC100",
    "what": "C56 NC100 occupations",
-   "paper": "PRD Fig. 5(b)",
+   "paper": "report Fig. 18(b)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C56_preparation_gate/C56_NC100.json"
@@ -239,7 +239,7 @@
   {
    "id": "C56_SM_AAA",
    "what": "C56 SM_AAA occupations",
-   "paper": "PRD Sec. VI C",
+   "paper": "PRD Sec. III C, Fig. 2",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C56_preparation_gate/C56_SM_AAA.json"
@@ -283,7 +283,7 @@
   {
    "id": "C153_emptiness",
    "what": "all emptiness-gate numbers (v12); 'nq' is ignored: the archived C55 production file predates that meta key",
-   "paper": "PRD Sec. VI A-C; report Table 23 (Sec. 13)",
+   "paper": "PRD Secs. III A, III C; report Table 23 (Sec. 13)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json"
@@ -348,7 +348,7 @@
   {
    "id": "budget_xi0258",
    "what": "sum|n| < 5.047 at xi = 0.258",
-   "paper": "PRD Sec. VI A (GATE-04)",
+   "paper": "PRD Sec. III A (GATE-04)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json",
     "key": [
@@ -371,7 +371,7 @@
   {
    "id": "xi_budget5",
    "what": "budget = 5 at xi = 0.2649",
-   "paper": "PRD Sec. VI A (GATE-06)",
+   "paper": "PRD Sec. III A (GATE-06)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json",
     "key": [
@@ -392,7 +392,7 @@
   {
    "id": "log10R_xi030_j1",
    "what": "log10 R(j=1) = 94.04 at xi = 0.30",
-   "paper": "PRD Sec. VI B (GATE-09)",
+   "paper": "PRD Sec. III C (GATE-09)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json",
     "key": [
@@ -417,7 +417,7 @@
   {
    "id": "log10R_xi030_j85",
    "what": "log10 R(j=85) = 96.48",
-   "paper": "PRD Sec. VI B (GATE-10)",
+   "paper": "PRD Sec. III C (GATE-10)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json",
     "key": [
@@ -465,7 +465,7 @@
   {
    "id": "T3dof_0044",
    "what": "3-dof budget crossing T = 6.91",
-   "paper": "PRD Sec. VI C (GATE-13)",
+   "paper": "PRD Sec. III C, Fig. 2 (GATE-13)",
    "computed": {
     "file": "WORK:r3/shape_hardening/run01/emptiness/C153_emptiness.json",
     "key": [

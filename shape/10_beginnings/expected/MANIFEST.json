@@ -1,0 +1,47 @@
+{
+ "v13/E9_beginnings/REPORT.md": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/REPORT.md",
+  "sha256": "75968d852862b9154f13c5bd3e1258fadf261b37b4740d8ed9d79d482cd2b883",
+  "bytes": 42588
+ },
+ "v13/E9_beginnings/p1_products.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p1_products.json",
+  "sha256": "ebbaf35b50e77bbc4dbb05dcf8efe6321e3c7dc9994a802c65cea90796ecfaa9",
+  "bytes": 4513
+ },
+ "v13/E9_beginnings/p2_tetragonal.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p2_tetragonal.json",
+  "sha256": "ee26ba28d85775577021986bc4aa23c391492f44e4177c4f1cd6458f587c61ad",
+  "bytes": 26319
+ },
+ "v13/E9_beginnings/p3_aspect_map.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p3_aspect_map.json",
+  "sha256": "1f8ac915ac6667c139953a44f1564ecd0f2fe1bc8ad0d3a2920901d5136a59bc",
+  "bytes": 54661
+ },
+ "v13/E9_beginnings/p4_rhombo_bcc.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p4_rhombo_bcc.json",
+  "sha256": "6e1b8575cc4e005ab0e03bb6e0c216a87760ee36d1c757efa0c1ff5d27226082",
+  "bytes": 20103
+ },
+ "v13/E9_beginnings/p5_quantum.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p5_quantum.json",
+  "sha256": "0eeb9fe4144d6399fcf1151a9844e121a47d197d4cc3c608086c79d35438ce2e",
+  "bytes": 4877
+ },
+ "v13/E9_beginnings/p6_euclid_inflaton.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p6_euclid_inflaton.json",
+  "sha256": "287a90ec26acc4d0f7d27463c8cd2c50e56f22ee0d37a194943de997af866430",
+  "bytes": 3969
+ },
+ "v13/E9_beginnings/p7_edge_checks.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/p7_edge_checks.json",
+  "sha256": "85347e99c1620804d4bd084f9bb37b38b5c55186b7a58f8df1ca4e827fd43507",
+  "bytes": 11798
+ },
+ "v13/E9_beginnings/t0_checks.json": {
+  "source": "04_calculations/results/20261201_restructure/E9_beginnings/t0_checks.json",
+  "sha256": "2da39828a7cb868ef44f7437027c9c98a1dc2fb08bc119bbc21c2ff6a064f440",
+  "bytes": 488
+ }
+}

@@ -1,3 +1,6 @@
+# PROVENANCE: 04_calculations/code/20261201_restructure/figures/fig_prd_turning_state.py (copied 2026-12-01 for package version 1.3.0)
+# v13 (2026-12-01): copied from 08_release/casimir-cosmology/figures; wording only ("instant of time symmetry",
+# "one branch only"); output to 06_paper_draft/versions/v13/PRD/figures via _out_v13.publish.
 # PROVENANCE: copied from 06_paper_draft/figures/v11/fig4_turning_point_state.py on 2026-10-15 by fig-shape, then
 # rewritten for v12: Standard Model with the zero-mode share f0 = 0.30 as the benchmark (free fields as the variant),
 # leading turning-point solution throughout, new panel (d) G(|t_x|) with the survival thresholds t_*, style_v12.
@@ -30,6 +33,7 @@ from matplotlib.patches import Ellipse
 
 import style_v12 as st
 import _helpers_shape as hs
+from _out_v13 import publish
 
 st.use()
 C153 = st.load_json("shape/C153_summary.json")
@@ -240,14 +244,14 @@ d.annotate(r"$G(|t_x|)$, $\kappa_E=$" + f"{K_D:.2f}", (0.66, float(hs.G_two_bran
 d.annotate(r"$\kappa_E=$" + f"{K_N:.1f}", (1.55, float(hs.G_two_branch(K_N, 1.55)[0])), xytext=(1.75, 60),
            fontsize=7, color=st.INK2, ha="left", va="center",
            arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=2, shrinkB=2))
-d.annotate(r"single branch $G_+(t_x)$, $t_x>0$", (0.85, float(hs.G_plus_single(K_D, 0.85)[0])),
-           xytext=(1.20, 0.08), fontsize=7, color=st.INK2, ha="left", va="center",
+d.annotate("one branch only\n" + r"$G_+(t_x)$, $t_x>0$", (0.88, float(hs.G_plus_single(K_D, 0.88)[0])),
+           xytext=(1.05, 0.065), fontsize=7, color=st.INK2, ha="right", va="bottom", linespacing=1.1,
            arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=2, shrinkB=2))
 d.set_yscale("log")
 d.set_xlim(0.0, XMAX)
 d.set_ylim(1.5e-3, 2e4)
 hs.plain_log(d, "y")
-d.set_xlabel(r"moment of reality $h|t_x|$")
+d.set_xlabel(r"instant of time symmetry $h|t_x|$")
 d.set_ylabel("outgoing variance / floor")
 st.panel_label(d, "(d)", x=0.015, y=0.96)
 
@@ -256,4 +260,5 @@ print(f"t99 = {t99:.4f}, t90 = {t90:.4f}, G(t99) = {hs.G_two_branch(K_D, t99)[0]
       f"sigma_E free = {sigE_free:.5f}, sigma_T2 = {sigT:.5f}/{sigT_free:.5f}; 2Gain = {Ginf_lo:.2f}/{Ginf_nx:.2f}")
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    print(st.save(fig, "prd_turning_state", width=st.DOUBLE, papers=("prd",)))
+    print(st.save(fig, "prd_turning_state", width=st.DOUBLE, papers=()))
+    print(publish("prd_turning_state"))

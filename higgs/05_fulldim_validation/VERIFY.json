@@ -18,7 +18,7 @@
    {
     "id": "profile",
     "what": "adiabatic 2D_ex barrier and wall positions (lam = -0.010/-0.013)",
-    "paper": "PRD Sec. V B",
+    "paper": "PRD App. D 4",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "dmc_shard_bitwise",
     "what": "DMC shard m010_rw5.12 tau 0.04 k 0 (seeded) recomputed",
-    "paper": "PRD Sec. V B",
+    "paper": "PRD App. D 4",
     "tol_abs": 1e-12,
     "tol_rel": 1e-10,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "dmc_combined",
     "what": "tau -> 0 extrapolated walled DMC energies, all 11 cases",
-    "paper": "PRD Sec. V B (Q_full)",
+    "paper": "report Sec. 18.5 (Q_full)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -69,7 +69,7 @@
    {
     "id": "lam0_regression",
     "what": "lam = 0 regression: Q_full = 4.44659(94) vs C72 4.4478(13), 2D_ex same wall",
-    "paper": "PRD Sec. V B",
+    "paper": "report Sec. 18.5",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -86,7 +86,7 @@
    {
     "id": "dQ_m010",
     "what": "Delta Q = Q_full - Q_2D_ex (same wall), lam = -0.010",
-    "paper": "PRD Sec. V B (-0.0032(8))",
+    "paper": "PRL End Matter A (-0.003); report Sec. 18.5 (-0.0032(8))",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -100,7 +100,7 @@
    {
     "id": "dQ_m013",
     "what": "Delta Q, lam = -0.013",
-    "paper": "PRD Sec. V B (-0.0034(9))",
+    "paper": "PRL End Matter A (-0.003); report Sec. 18.5 (-0.0034(9))",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -114,7 +114,7 @@
    {
     "id": "lam_neg_tree",
     "what": "lam < 0: walls, tail fit A, conversion d ln gamma/dQ, WKB ratios",
-    "paper": "PRD Sec. V B; report Sec. 18.6 (four gamma estimates)",
+    "paper": "PRD App. D 4; report Sec. 18.6 (four gamma estimates)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -131,7 +131,7 @@
    {
     "id": "delta_m_c",
     "what": "Delta m_c from the full-dimensional check (+0.0043(10)/+0.0070(17) GeV)",
-    "paper": "PRL Table I 'full-dimensional validation'",
+    "paper": "PRL End Matter A (+0.008 GeV); PRD App. D 4",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -187,7 +187,7 @@
    {
     "id": "profile",
     "what": "adiabatic 2D_ex barrier and wall positions (lam = -0.010/-0.013)",
-    "paper": "PRD Sec. V B",
+    "paper": "PRD App. D 4",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -203,7 +203,7 @@
    {
     "id": "dmc_shard_bitwise",
     "what": "DMC shard m010_rw5.12 tau 0.04 k 0 (seeded) recomputed",
-    "paper": "PRD Sec. V B",
+    "paper": "PRD App. D 4",
     "tol_abs": 1e-12,
     "tol_rel": 1e-10,
     "mode": "tree",
@@ -219,7 +219,7 @@
    {
     "id": "dmc_combined",
     "what": "tau -> 0 extrapolated walled DMC energies, all 11 cases",
-    "paper": "PRD Sec. V B (Q_full)",
+    "paper": "report Sec. 18.5 (Q_full)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -235,7 +235,7 @@
    {
     "id": "lam0_regression",
     "what": "lam = 0 regression: Q_full = 4.44659(94) vs C72 4.4478(13), 2D_ex same wall",
-    "paper": "PRD Sec. V B",
+    "paper": "report Sec. 18.5",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -251,7 +251,7 @@
    {
     "id": "dQ_m010",
     "what": "Delta Q = Q_full - Q_2D_ex (same wall), lam = -0.010",
-    "paper": "PRD Sec. V B (-0.0032(8))",
+    "paper": "PRL End Matter A (-0.003); report Sec. 18.5 (-0.0032(8))",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -265,7 +265,7 @@
    {
     "id": "dQ_m013",
     "what": "Delta Q, lam = -0.013",
-    "paper": "PRD Sec. V B (-0.0034(9))",
+    "paper": "PRL End Matter A (-0.003); report Sec. 18.5 (-0.0034(9))",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -279,7 +279,7 @@
    {
     "id": "lam_neg_tree",
     "what": "lam < 0: walls, tail fit A, conversion d ln gamma/dQ, WKB ratios",
-    "paper": "PRD Sec. V B; report Sec. 18.6 (four gamma estimates)",
+    "paper": "PRD App. D 4; report Sec. 18.6 (four gamma estimates)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -295,7 +295,7 @@
    {
     "id": "delta_m_c",
     "what": "Delta m_c from the full-dimensional check (+0.0043(10)/+0.0070(17) GeV)",
-    "paper": "PRL Table I 'full-dimensional validation'",
+    "paper": "PRL End Matter A (+0.008 GeV); PRD App. D 4",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -311,7 +311,7 @@
    {
     "id": "full_3d_model",
     "what": "3D collective-coordinate model gamma_3D/gamma_2D",
-    "paper": "PRD Sec. V B (0.9992-1.0000)",
+    "paper": "report Sec. 18.6 (0.9992-1.0000)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",

@@ -37,7 +37,7 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL one sentence; PRD Sec. V D, App. D 2 | P₂ = P₁² critical 172.376/172.759/173.124 (run02 base) | `r3/two_branch/run01/C159_summary.json` : `headline/crit_as0p1180` | same archived file |
-| PRD Sec. V D, App. D 2 | GH interference ε 0.9948–0.99997 | same : `headline/GH_interference_eps` | same |
-| PRD Sec. V D, App. D 2 | Fréchet bands [172.372, 172.498], [172.713, 172.954] | same : `crit` | same |
-| PRD Sec. V D, App. D 2 | static-spectrum check | `r3/two_branch/run01/static_check.json` : `runs` | same |
+| PRD Sec. V B (P₂ = P₁² at 172.76 GeV); report Sec. 9.6 | P₂ = P₁² critical 172.376/172.759/173.124 (run02 base) | `r3/two_branch/run01/C159_summary.json` : `headline/crit_as0p1180` | same archived file |
+| PRD Sec. V B; report Sec. 9.6 | GH interference ε 0.9948–0.99997 | same : `headline/GH_interference_eps` | same |
+| PRD Sec. V B; report Sec. 9.6 | Fréchet bands [172.372, 172.498], [172.713, 172.954] | same : `crit` | same |
+| PRD Sec. V B; report Sec. 9.6 | static-spectrum check | `r3/two_branch/run01/static_check.json` : `runs` | same |

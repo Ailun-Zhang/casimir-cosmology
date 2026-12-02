@@ -28,6 +28,7 @@ Every later chapter refers to these assumptions by number and does not repeat th
 
 The measured Higgs and top-quark masses place the Standard Model vacuum close to the boundary between stability and metastability~\cite{Degrassi:2012ry,Buttazzo:2013uya,Bednyakov:2015sca,Andreassen:2017rzq}.
 Run to high energies, the Higgs quartic coupling $\lambda$ turns negative far below the Planck scale and stays small and negative up to it, so the electroweak vacuum is metastable, with a lifetime much longer than the age of the universe~\cite{Andreassen:2017rzq}.
+A metastable Higgs vacuum has been followed through the singular bounces of a cyclic universe~\cite{Bars:2013vba}; here the turn is regular, and the constant gauge modes hold the Higgs zero mode.
 Whether the vacuum survives the early universe is a separate question.
 During inflation the Higgs field fluctuates and feels the spacetime curvature through its non-minimal coupling $\xiH$~\cite{Espinosa:2007qp,Herranen:2014cua,Kearney:2015vba,Espinosa:2015qea,Joti:2017fwe,Markkanen:2018pdo}.
 For a minimally coupled plateau inflaton survival requires $\xiH\gtrsim0.06$ at the electroweak scale~\cite{Mantziris:2020rzh}, and $\xiH\gtrsim0.1$ in $R^2$ gravity~\cite{Mantziris:2022fuu}. %
@@ -36,7 +37,8 @@ All of these bounds concern a universe that is already large and inflating.
 
 A universe that begins small poses the question in a different form.
 A contracting flat universe can turn into an expanding one only if its total energy becomes non-positive at the turning point and its stress becomes negative enough to make $\dot H$ positive (Sec.~\ref{rep:trace}).
-Classical fields that violate the null energy condition by that much tend to carry ghost or gradient instabilities~\cite{Dubovsky:2005xd,Kobayashi:2016xpl}, and avoiding them takes carefully engineered higher-derivative theories~\cite{Ijjas:2016tpn}.
+Classical fields that violate the null energy condition by that much tend to carry ghost or gradient instabilities~\cite{Dubovsky:2005xd}.
+Kinetic gravity braiding avoids these instabilities while the condition is violated~\cite{Deffayet:2010qz,Easson:2011zy,Ijjas:2016tpn}, but in Horndeski theories, which include it, a nonsingular bounce cannot avoid them at all times~\cite{Kobayashi:2016xpl,Dobre:2017pnt}.
 Quantum fields offer a source without new classical degrees of freedom: on a compact flat space the vacuum energy of untwisted massless bosons is negative and grows as $L^{-4}$ when the space shrinks~\cite{DeWitt:1979dd}.
 With a positive vacuum energy this Casimir energy turns a contracting three-torus around along an exact, regular solution, found by Zel'dovich and Starobinsky~\cite{Zeldovich:1984vk} and written in closed form by Guth and Vilenkin~\cite{Guth:2025dal}.
 Toroidal universes that begin small were also discussed in Refs.~\cite{Coule:1999wg,Linde:2004nz,Fornal:2026qfq}.
@@ -70,7 +72,8 @@ The shape of a torus is unstable under Casimir back-reaction in two dimensions a
 If the fundamental domain is smaller than the last-scattering sphere, the cosmic microwave background (CMB) shows matched circles~\cite{Cornish:1997ab}.
 Their absence requires the shortest translation of a three-torus to exceed $0.985$ times the last-scattering diameter $\dLSS\simeq27.7$\,Gpc~\cite{Vaudrevange:2012da,COMPACT:2022nsu}, and Planck likelihood searches give comparable limits~\cite{Planck:2015gmu,COMPACT:2026uzi}. %
 A torus somewhat larger than the last-scattering sphere still imprints correlations that are detectable in principle~\cite{COMPACT:2023rkp,Himeno:2026lgh}.
-Directional null energy controls the completeness of anisotropic flat cosmologies and bounds their net change of shape, the fossil anisotropy~\cite{Zhou:2026szo}; a Casimir turning point is a concrete quantum source for that fossil.
+Directional null energy controls the completeness of anisotropic flat cosmologies, and it bounds the net change of shape of an anisotropic episode between static epochs (Proposition~9 of Ref.~\cite{Zhang:2026gva}).
+That bound needs static ends and does not apply at a Casimir turning point, whose two ends inflate; the net change of shape that the turning point leaves, its quantum fossil, is computed in Sec.~\ref{rA:s-fossil}.
 
 \paragraph{Results derived in Part~I.}
 Our main result concerns the Higgs zero mode (Secs.~\ref{rep:h-matching}--\ref{rep:h-universality}).
@@ -90,6 +93,7 @@ The criterion lies about $\mcMinusMzero$\,GeV above the line $\lambda(\mub)=0$, 
 Marginalizing over the measured $\mt$ and $\alpha_s$ gives a survival probability $\Pbar\simeq\PbarOneAbs$, between $\PbarMSR$ and $\PbarSigma$ depending on how the measured top mass is interpreted (Sec.~\ref{rep:h-budget}).
 Current data neither favor nor disfavor survival: the Bayes factors of Sec.~\ref{rep:h-budget} obey $|\ln B|\leq\BayesMax$.
 Survival through the expanding branch also needs a curvature coupling $\xiH(\mub)\gtrsim\xiHmin$; at the measured $\mt$ this condition, defined with a $1\%$ tolerance, lies above the inflationary bound for the same plateau, and the conformal value $1/6$ meets both (Sec.~\ref{rep:h-universality}).
+The criterion itself, at $\Pone=1/2$, needs only a looser condition: its critical mass moves by less than $0.05\GeV$ for $0.04\lesssim\xiH(\mub)\lesssim2.6$, a range that contains every curvature coupling that vacuum stability during and after inflation allows there (Sec.~\ref{sec:rb-scope}).
 FCC-ee can test this beginning: a measured pole mass above $\mExclFCC$\,GeV would establish $\Pone<0.1$ at $95\%$ confidence; at the threshold the central $\Pone$ is $\approx\PoneAtExclFCC$ and the Bayes factor $B_{\rm ex}\approx\BexFCC$ (Sec.~\ref{rep:h-budget}). %
 The companion Letter~\cite{v12PRL} computes the finite-volume threshold of a static box as a function of its duration, its size and the couplings, shows that the gauge zero modes cause it, tests the mechanism in the abelian Higgs model, and applies the resonance to a universe that begins at a Casimir turning point; the companion paper~\cite{v12PRD} gives the full argument in compressed form.
 
@@ -291,7 +295,7 @@ Space is a flat three-torus; the fermions are antiperiodic around all three cycl
 The Standard Model, with a non-minimal coupling $\xiH R\,\Phi^\dagger\Phi$ of the Higgs doublet to the Ricci scalar, holds up to the scale $2\pi\mub$ of the lowest non-zero modes, where $\mub\equiv1/\Lb=\MPbar/722\simeq3.4\times10^{15}$\,GeV is the matching scale. %
 Its $\MSbar$ couplings at $\mub$ follow from next-to-next-to-leading-order (NNLO) matching at the top-quark mass and three-loop running, with $M_h=125.13$\,GeV and $\alpha_s(M_Z)=0.1180$~\cite{ParticleDataGroup:2026mpi} (Sec.~\ref{rep:h-smmap}). %
 New states below $\mub$ that couple to the Higgs would change $\lambda(\mub)$: Yukawa couplings of heavy right-handed neutrinos lower it~\cite{Casas:1999cd,Rodejohann:2012px} and would move the criterion of Sec.~\ref{rep:h-smmap} to smaller $\mt$, whereas extra scalars can raise it; the criterion tests the Standard Model up to $2\pi\mub$.
-Heavier states that couple to the Higgs field would generate a term $c\,\phi^6/M^2$ with $M<\MPbar$, and the criterion assumes that such states, if present, lie near $\MPbar$ or couple weakly to the Higgs field (Sec.~\ref{sec:v11-mechanism-context}).
+Heavier states that couple to the Higgs field would generate a term $c\,\phi^6/M^2$ with $M<\MPbar$, as such operators do for the stability of the vacuum in infinite volume~\cite{Branchina:2013jra}, and the criterion assumes that such states, if present, lie near $\MPbar$ or couple weakly to the Higgs field (Sec.~\ref{sec:v11-mechanism-context}).
 \item[(A3)]\rAassume{assump:A3}
 An inflaton with a plateau potential supplies the negative trace at the turning point (Sec.~\ref{rep:trace}) and the inflation that follows.
 Our benchmark member of this family is

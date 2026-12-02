@@ -3739,6 +3739,234 @@
     "+        with open(GEN, encoding=\"utf-8\") as f:  # use the shipped generated module, report its source hash",
     "+            return re.search(r\"sha256=([0-9a-f]{64})\", f.read(600)).group(1)"
    ]
+  },
+  "higgs/13_lifetime/e4_sm.py": {
+   "source": "04_calculations/code/20261201_restructure/E4_lifetime/e4_sm.py",
+   "source_sha256": "44da77c99a2fa49af2b4eaae4109aa2ca1b863f76bf07e1dd03cde34acb2f1df",
+   "copy_sha256": "46e4acb78e5d458b515284ab5f9edfd2098b3cae57d7e94baa138a53425704b8",
+   "substitutions": [
+    {
+     "line": 5,
+     "old": "R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), \"..\", \"..\", \"..\", \"..\"))\n",
+     "new": "R = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 6,
+     "old": "ZM = os.path.join(R, \"08_release\", \"casimir-cosmology\", \"higgs\", \"zmlib\")\n",
+     "new": "ZM = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), \"zmlib\")  # package: higgs/zmlib\n"
+    },
+    {
+     "line": 7,
+     "old": "SCR = os.environ.get(\"E4_SCRATCH\") or os.path.join(R, \"04_calculations\", \"results\", \"20261201_restructure\",\n                                                   \"E4_lifetime\", \"_work\")\n",
+     "new": "SCR = os.environ.get(\"E4_SCRATCH\") or os.environ.get(\"DNEC_HIGGS_WORK\") or os.path.join(\n    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), \"output\", \"higgs\", \"manual\")\n# package: the work tree of the higgs chain (set by run.py)\n"
+    }
+   ]
+  },
+  "higgs/13_lifetime/e4_lifetime.py": {
+   "source": "04_calculations/code/20261201_restructure/E4_lifetime/e4_lifetime.py",
+   "source_sha256": "fc96ccac0a24531ca1818d04d6ca613eee0afef0beaa7753b15d706e1d7330b5",
+   "copy_sha256": "207f3ae164681e9506931f758474edaed3a8cbf263ab17b5c74af0e47fa8582c",
+   "substitutions": [
+    {
+     "line": 33,
+     "old": "C170 = os.path.join(R, \"04_calculations\", \"results\", \"20261019_prl_independence\", \"C170\")\n",
+     "new": "C170 = os.path.join(HERE, \"inputs\", \"C170\")  # package: copies of the C170 inputs (inputs/MANIFEST.json)\n"
+    },
+    {
+     "line": 34,
+     "old": "HIG = os.path.join(R, \"08_release\", \"casimir-cosmology\", \"higgs\")\n",
+     "new": "HIG = os.path.dirname(HERE)  # package: higgs/ of this package\n"
+    },
+    {
+     "line": 37,
+     "old": "OUT = os.path.join(R, \"04_calculations\", \"results\", \"20261201_restructure\", \"E4_lifetime\")\n",
+     "new": "OUT = os.path.join(e4_sm.SCR, \"v13\", \"E4_lifetime\")  # package: work tree of the higgs chain\n"
+    }
+   ]
+  },
+  "higgs/14_joint_modes/e3_common.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_common.py",
+   "source_sha256": "43cf8eb20f0028eb27e982f27c3fbd4ec4eb75e9d1024046f28a0f80a3386414",
+   "copy_sha256": "d2831201d68ca753da424da9e4a315bff01dee91e4d558c67d3607b677206c82",
+   "substitutions": [
+    {
+     "line": 15,
+     "old": "R = \"<RESEARCH_ROOT>\"\n",
+     "new": "R = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 17,
+     "old": "RES = os.path.join(R, \"04_calculations\", \"results\", \"20261201_restructure\", \"E3_joint_modes_fable\")\n",
+     "new": "_WORK = os.environ.get(\"DNEC_HIGGS_WORK\") or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), \"output\", \"higgs\", \"manual\")  # package: work tree of the higgs chain\nRES = os.path.join(_WORK, \"v13\", \"E3_joint_modes\")\n"
+    },
+    {
+     "line": 19,
+     "old": "ZMLIB = os.path.join(R, \"08_release\", \"casimir-cosmology\", \"higgs\", \"zmlib\")\n",
+     "new": "ZMLIB = os.path.join(os.path.dirname(HERE), \"zmlib\")  # package: higgs/zmlib\n"
+    },
+    {
+     "line": 20,
+     "old": "TABDIR = os.path.join(R, \"04_calculations\", \"results\", \"20261015_claude_v12_writing\", \"claims_run05\", \"run01\",\n                      \"xi_run05\", \"tables\")\n",
+     "new": "TABDIR = os.path.join(HERE, \"inputs\", \"tables\")  # package: copies of the run05 potential tables (inputs/MANIFEST.json)\n"
+    },
+    {
+     "line": 21,
+     "old": "ARCH = os.path.join(R, \"08_release\", \"casimir-cosmology\", \"higgs\", \"07_realtime_xi\", \"expected\", \"w\",\n                    \"claims_run05\", \"run01\", \"xi_run05\")\n",
+     "new": "ARCH = os.path.join(os.path.dirname(HERE), \"07_realtime_xi\", \"expected\", \"w\", \"claims_run05\", \"run01\",\n                    \"xi_run05\")  # package: archive of higgs/07\n"
+    },
+    {
+     "line": 23,
+     "old": "SCRATCH = os.environ.get(\"E3_SCRATCH\") or os.path.join(tempfile.gettempdir(), \"e3_fable_zm_work\")\n",
+     "new": "SCRATCH = os.environ.get(\"E3_SCRATCH\") or _WORK  # package: the zmlib path shim writes into the work tree\n"
+    }
+   ]
+  },
+  "higgs/14_joint_modes/e3_cascade.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_cascade.py",
+   "source_sha256": "a0bede9afbad6f621d11e7030fd104d448b5e4a22524e1a7d24b274cbbdc5f71",
+   "copy_sha256": "bb49fc6c97910819387f5d8d04c11cefa8aacd119b8c9fa45a0e16396b56b938",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_classical.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_classical.py",
+   "source_sha256": "826d6206417c3a8bba184e4320d4117b2e5f03ef94d7ac65f507d7e144bc2dbf",
+   "copy_sha256": "aa63da56754f36eda1c34f332540cb8ed340fc526e6516d92c3f54aae360f103",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_joint.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_joint.py",
+   "source_sha256": "17d00e670b7280b8df2ff37aaf3c7793c3d17defacab91fc15925e8bf7fdba6c",
+   "copy_sha256": "aa657224dc48e96f4ec252e23024a0caa383978a1d7972c9cc853b501446009c",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_langevin.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_langevin.py",
+   "source_sha256": "bf681f4da2b6c96b2157f1589bcfbce58142b6f3181d28489c3a0f982b7554a8",
+   "copy_sha256": "be6fb4e52aa3cb0ef4e1dd09d1f40b0743fb8f82e30316ea6fc4a8b4e4d5a7fa",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_maxfield.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_maxfield.py",
+   "source_sha256": "a87fc6500c2fcf0c4728179d9abb942ca5851559cad476a81d54e1d880418478",
+   "copy_sha256": "31c50400b79fbd12b2a074443d8d7dad2793d27f25ffb887533f66aadc621065",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_modes.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_modes.py",
+   "source_sha256": "e306537224bfc711ed58cd75e85b1f0fc16c7d65cdc8d4a792978bf94bd5c6a4",
+   "copy_sha256": "5fe91dc3dfa4bfc1200f1398768a4d352553f6c21bfd9536e7a04023e78d5eaf",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_obsfrac.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_obsfrac.py",
+   "source_sha256": "3c2893eb95bbda43f39e564942b5ec5fa00d287f80e57559ae5a6c14599e40e9",
+   "copy_sha256": "c3bf76e5510925f2ad3784ef3336b1235b1b72deaf0c1da90b3d34665ff8ab93",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_quantum.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_quantum.py",
+   "source_sha256": "a730d1bb1f7a1757305b5deca6bcbad46eb7173c961e8b67c51b95f295a95c68",
+   "copy_sha256": "959a65fe182b5391c3c31597726ed97b5ee53b53d3382478879fa523d8e964ca",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_rgcheck.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_rgcheck.py",
+   "source_sha256": "2fbbb4e90d73f5b43f67e41b222dfd386eea4954264866d2da92fecbef7a4299",
+   "copy_sha256": "11ba997cb0929ae197243c58e7cf96aa509edb2a7bca78ef54c0fb8b89345e83",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_summary.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_summary.py",
+   "source_sha256": "ea5b4eb998d11867db0a5d2c4128b8f03afaa3db8118eb6b3a4f842186659af8",
+   "copy_sha256": "617035d901db3f15fe941cd959db72ce825e38362962e0091b3c05f8d7794e92",
+   "substitutions": []
+  },
+  "higgs/14_joint_modes/e3_tables.py": {
+   "source": "04_calculations/code/20261201_restructure/E3_joint_modes_fable/e3_tables.py",
+   "source_sha256": "22542c6de5426bab633083c1188eececdfacd7f60b09c46ad2aa5c857e7d8020",
+   "copy_sha256": "f7fa40fe546139c51e635abba5e520e7fa477d8489d3f50192788f5ff67a3d3a",
+   "substitutions": []
+  },
+  "higgs/15_scope/E5_portal_nodes.py": {
+   "source": "04_calculations/code/20261201_restructure/E5_scope/E5_portal_nodes.py",
+   "source_sha256": "3f92ad7687ef0ec36e6255c96c6c1ce1537e11b355f6993e4f85d41be7451993",
+   "copy_sha256": "1b9f3cbc2a2c6bff1ba5be275c30c10a50fb5a529783783d4616108ce795fde4",
+   "substitutions": [
+    {
+     "line": 25,
+     "old": "ROOTP = \"<RESEARCH_ROOT>\"\n",
+     "new": "ROOTP = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 26,
+     "old": "PKG = os.path.join(ROOTP, \"08_release\", \"casimir-cosmology\")\n",
+     "new": "PKG = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # package root\n"
+    },
+    {
+     "line": 28,
+     "old": "WORK = os.environ.get(\"E5_WORK\") or os.path.join(os.environ.get(\"TEMP\", \".\"), \"E5_work\")\n",
+     "new": "WORK = os.environ.get(\"E5_WORK\") or os.environ.get(\"DNEC_HIGGS_WORK\") or os.path.join(PKG, \"output\", \"higgs\", \"manual\")  # package: work tree of the higgs chain\n"
+    },
+    {
+     "line": 31,
+     "old": "PROF_SRC = os.path.join(ROOTP, \"00_HANDOFF\", \"20261015_Claude_v12_Writing\", \"code_runs_output\", \"higgs\", \"full\",\n                        \"r3\", \"twod_direct_sm\", \"run02\")\n",
+     "new": "PROF_SRC = os.path.join(WORK, \"r3\", \"twod_direct_sm\", \"run02\")  # package: profiles of higgs/03 if present, else\n# C149_direct computes them into the step work folder (MYPROF)\n"
+    },
+    {
+     "line": 33,
+     "old": "RESDIR = os.path.join(ROOTP, \"04_calculations\", \"results\", \"20261201_restructure\", \"E5_scope\")\n",
+     "new": "RESDIR = os.path.join(WORK, \"v13\", \"E5_scope\")  # package: work tree\n"
+    }
+   ]
+  },
+  "higgs/15_scope/E5_bsm_running.py": {
+   "source": "04_calculations/code/20261201_restructure/E5_scope/E5_bsm_running.py",
+   "source_sha256": "fe8ecd6ef89b9b727d39337e8981d6a3298f9959bb434690acaa033b0b550b09",
+   "copy_sha256": "8641c7cafafb51f922688c54d9fe6da1a267d33e340cec7e5fa184ef3f4916d0",
+   "substitutions": [
+    {
+     "line": 36,
+     "old": "ROOTP = \"<RESEARCH_ROOT>\"\n",
+     "new": "ROOTP = None  # package: the research tree is not shipped\n"
+    },
+    {
+     "line": 37,
+     "old": "PKG = os.path.join(ROOTP, \"08_release\", \"casimir-cosmology\")\n",
+     "new": "PKG = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # package root\n"
+    },
+    {
+     "line": 38,
+     "old": "WORK = os.environ.get(\"E5_WORK\") or os.path.join(os.environ.get(\"TEMP\", \".\"), \"E5_work\")\n",
+     "new": "WORK = os.environ.get(\"E5_WORK\") or os.environ.get(\"DNEC_HIGGS_WORK\") or os.path.join(PKG, \"output\", \"higgs\", \"manual\")  # package: work tree of the higgs chain\n"
+    }
+   ]
+  },
+  "higgs/15_scope/E5_summary.py": {
+   "source": "04_calculations/code/20261201_restructure/E5_scope/E5_summary.py",
+   "source_sha256": "2ed597b354ded9e2dccd728b38821f59ff0f1072b87ef9625df8ed77ecfc953f",
+   "copy_sha256": "16e66632ff289e1087fadf8836b85b4b34a3bb15e35aeecfc2683b0d3fd7bc52",
+   "substitutions": [
+    {
+     "line": 22,
+     "old": "ROOTP = \"<RESEARCH_ROOT>\"\n",
+     "new": "ROOTP = None  # package: the research tree is not shipped\nPKG = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # package root\n"
+    },
+    {
+     "line": 24,
+     "old": "WORK = os.environ.get(\"E5_WORK\") or os.path.join(os.environ.get(\"TEMP\", \".\"), \"E5_work\")\n",
+     "new": "WORK = os.environ.get(\"E5_WORK\") or os.environ.get(\"DNEC_HIGGS_WORK\") or os.path.join(PKG, \"output\", \"higgs\", \"manual\")  # package: work tree of the higgs chain\n"
+    },
+    {
+     "line": 25,
+     "old": "RESDIR = os.path.join(ROOTP, \"04_calculations\", \"results\", \"20261201_restructure\", \"E5_scope\")\n",
+     "new": "RESDIR = os.path.join(WORK, \"v13\", \"E5_scope\")  # package: work tree\n"
+    },
+    {
+     "line": 26,
+     "old": "RT = os.path.join(ROOTP, \"08_release\", \"casimir-cosmology\", \"higgs\", \"07_realtime_xi\", \"expected\", \"w\", \"claims_run05\",\n                  \"run01\", \"xi_run05\", \"C157_xi_quick.json\")\n",
+     "new": "RT = os.path.join(PKG, \"higgs\", \"07_realtime_xi\", \"expected\", \"w\", \"claims_run05\",\n                  \"run01\", \"xi_run05\", \"C157_xi_quick.json\")  # package: archive of higgs/07\n"
+    }
+   ]
   }
  }
 }

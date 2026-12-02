@@ -108,13 +108,13 @@ Most of a branch is spent near the turn: half of $\eta_\infty$ elapses by $ht=0.
 The solution is null geodesically complete.
 Along a null geodesic with conserved comoving momentum $\bm p$, the physical frequency is $\omega=|\bm p|/L$ and the affine parameter obeys $d\lambda=L\,dt/|\bm p|$.
 Since $\int L\,dt=\Lb\int\sqrt{\cosh2ht}\,dt$ diverges at both ends, every null geodesic has infinite affine length in both directions.
-By Corollary~3.3 of Ref.~\cite{Zhou:2026szo}, a non-static Bianchi~I spacetime that obeys the null energy condition has every null geodesic incomplete, so the Casimir state must violate that condition.
+By Corollary~3 of Ref.~\cite{Zhang:2026gva}, every null geodesic of a non-static Bianchi~I spacetime that obeys the null energy condition is incomplete in at least one affine direction, so the Casimir state must violate that condition.
 It does: $\rho+p=\tfrac43\rho_C<0$.
 
 \subsection{The averaged null energy}
 \label{rA:turn-anec}
 
-The averaged null energy along every null geodesic quantifies the violation, and we find it in closed form.
+The averaged null curvature $\int R_{kk}\,d\lambda$ along every null geodesic quantifies the violation, and we find it in closed form; the averaged null energy is $\int T_{kk}\,d\lambda=\MPbar^2\int R_{kk}\,d\lambda$.
 For the isotropic leading background $R_{kk}\equiv R_{\mu\nu}k^\mu k^\nu=(\rho+p)\,\omega^2/\MPbar^2$ with $\rho+p=\tfrac43\rho_C=-\tfrac43C_{\rm eff}/L^4$, and Eq.~\eqref{eq:rA-turning-solution} gives $C_{\rm eff}/(\MPbar^2\Lb^4)=3h^2$.
 With $d\lambda=dt/\omega$ and $\omega=|\bm p|/L$,
 \begin{equation}
@@ -133,7 +133,7 @@ Since $\int{\rm sech}^{5/2}x\,dx=\sqrt\pi\,\Gamma(\tfrac54)/\Gamma(\tfrac74)$ an
 The result is negative for every null geodesic and proportional to its frequency at the turn.
 
 \paragraph{The averaged sum rule.}
-The violation satisfies the averaged sum rule $I_p=-J_p$ that Proposition~4.1 of Ref.~\cite{Zhou:2026szo} establishes for complete null geodesics, where $I_p=\int R_{kk}\,d\lambda$ and $J_p=\int\Tr B_p^2\,d\lambda$.
+The violation satisfies the averaged sum rule $I_p=-J_p$ that Proposition~1 of Ref.~\cite{Zhang:2026gva} establishes for complete null geodesics, where $I_p=\int R_{kk}\,d\lambda$ is the averaged null curvature and $J_p=\int\Tr B_p^2\,d\lambda$; in Einstein gravity it reads $\int T_{kk}\,d\lambda=-\MPbar^2J_p$, Eq.~(27) of that reference.
 The optical tensor is $B_p=\omega H\,\rAone_2$, so $J_p=2|\bm p|\int H^2L^{-1}dt$.
 On the solution this is
 \begin{equation}
@@ -145,6 +145,7 @@ The identity is the integrated null Raychaudhuri equation, $d(\Tr B_p)/d\lambda=
 
 \paragraph{Achronal averaged null energy condition.}
 Every null geodesic of the torus winds around it and is not achronal, so this violation is consistent with the achronal averaged null energy condition, the version free of known violations by quantum fields~\cite{Graham:2007va}.
+Reference~\cite{Zhang:2026gva} (its Sec.~V\,B) obtains the same value of $J_p$ and shows that no null geodesic of this solution is achronal for $h\Lb<2c_\times/\sqrt3\approx3.03$, where $c_\times=\sqrt\pi\,\Gamma(\tfrac14)/[2\Gamma(\tfrac34)]\approx2.622$ and light crosses the comoving cell $c_\times/(h\Lb)$ times during the whole history; here $h\Lb=0.0044$, and light crosses the cell about $600$ times. %
 
 \subsection{The plateau turning point and its calibration}
 \label{rA:turn-plateau}

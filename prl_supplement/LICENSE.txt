@@ -19,9 +19,9 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 ## Data, figures and text
 Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
 
-## Modules of the code release v1.0.0
-The production modules copied by `c170/setup_from_release.py` from the release (Zenodo 10.5281/zenodo.23434068) are
-not distributed here. They keep the release licenses: MIT, except `higgs/zmlib/_smdr_betas.py`, which is derived from
+## Modules and data of the code release
+The production modules copied by `c170/setup_from_release.py` and the archived input files copied by
+`e4/setup_from_release.py` from the code release (Zenodo 10.5281/zenodo.23434067) are not distributed here. They keep
+the release licenses: MIT for code and CC BY 4.0 for data, except `higgs/zmlib/_smdr_betas.py`, which is derived from
 SMDR 1.3 (S. P. Martin and D. G. Robertson) and is licensed under the GNU General Public License, version 2 or (at your
-option) any later version. The style files `figures/style_v12.py` and `figures/_helpers_higgs.py` are copied from the
-release (MIT).
+option) any later version. The style file `figures/style_v12.py` is copied from the release (MIT).

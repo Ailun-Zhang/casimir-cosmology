@@ -18,7 +18,7 @@
    {
     "id": "joint_state",
     "what": "C147 joint-state results",
-    "paper": "PRD Sec. VIII B; report Sec. 21",
+    "paper": "PRD Sec. VI B; report Sec. 21",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "sigma_B3",
     "what": "inflaton width sigma_phi = 0.009737",
-    "paper": "PRD Sec. VIII B (JOINT-01)",
+    "paper": "PRD Sec. VI B (JOINT-01)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -49,7 +49,7 @@
    {
     "id": "floor_sigma_N",
     "what": "sigma_N >= 0.935",
-    "paper": "PRD Sec. VIII B (JOINT-02)",
+    "paper": "PRD Sec. VI B (JOINT-02)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -63,7 +63,7 @@
    {
     "id": "dphi_window",
     "what": "Delta phi_b to enter the typical window = 6.18e-4",
-    "paper": "PRD Sec. VIII B (JOINT-04)",
+    "paper": "PRD Sec. VI B (JOINT-04)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -77,7 +77,7 @@
    {
     "id": "C145_interface",
     "what": "interface table to C145",
-    "paper": "PRD Sec. VIII B",
+    "paper": "PRD Sec. VI B",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -94,7 +94,7 @@
    {
     "id": "b3_text",
     "what": "B3 slope SymPy output identical to the archive",
-    "paper": "PRD Sec. VIII B (B3 width)",
+    "paper": "PRD Sec. VI B (B3 width)",
     "tol_abs": 0.0,
     "tol_rel": null,
     "mode": "scalar",
@@ -145,7 +145,7 @@
    {
     "id": "joint_state",
     "what": "C147 joint-state results",
-    "paper": "PRD Sec. VIII B; report Sec. 21",
+    "paper": "PRD Sec. VI B; report Sec. 21",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -161,7 +161,7 @@
    {
     "id": "sigma_B3",
     "what": "inflaton width sigma_phi = 0.009737",
-    "paper": "PRD Sec. VIII B (JOINT-01)",
+    "paper": "PRD Sec. VI B (JOINT-01)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -175,7 +175,7 @@
    {
     "id": "floor_sigma_N",
     "what": "sigma_N >= 0.935",
-    "paper": "PRD Sec. VIII B (JOINT-02)",
+    "paper": "PRD Sec. VI B (JOINT-02)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -189,7 +189,7 @@
    {
     "id": "dphi_window",
     "what": "Delta phi_b to enter the typical window = 6.18e-4",
-    "paper": "PRD Sec. VIII B (JOINT-04)",
+    "paper": "PRD Sec. VI B (JOINT-04)",
     "tol_abs": null,
     "tol_rel": 1e-08,
     "mode": "scalar",
@@ -203,7 +203,7 @@
    {
     "id": "C145_interface",
     "what": "interface table to C145",
-    "paper": "PRD Sec. VIII B",
+    "paper": "PRD Sec. VI B",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -219,7 +219,7 @@
    {
     "id": "b3_text",
     "what": "B3 slope SymPy output identical to the archive",
-    "paper": "PRD Sec. VIII B (B3 width)",
+    "paper": "PRD Sec. VI B (B3 width)",
     "tol_abs": 0.0,
     "tol_rel": null,
     "mode": "scalar",

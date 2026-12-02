@@ -199,7 +199,7 @@ Its observers see their own expansion, inflation and reheating, with an arrow of
 We call this the two-branch reading: both branches are futures of the turning point.
 The geometric completeness of the solution (Sec.~\ref{rA:turn-complete}) is then no eternal past.
 The thermodynamic past of every observer ends at the turn, and the past-incompleteness theorem for expanding spacetimes~\cite{BordeGuthVilenkin2003} does not apply because $H$ averages to zero along every complete geodesic.
-The low entropy at the turn is imposed, not explained.
+Here the vacuum at the turn, and with it the vanishing of $\mathcal S_{\rm cg}$ there, is imposed; Sec.~\ref{rA:g-entropy} shows that a low entropy at the turn, though not the vacuum, follows from the constraint.
 
 In this reading the Casimir turning point is a beginning, at a torus $\Lb\simeq722\,\MPbar^{-1}$ across, a few thousand Planck lengths. %
 This is in the spirit of toroidal quantum creation~\cite{Linde:2004nz,Godet:2026gqw}; in the creation scenario of Refs.~\cite{Zeldovich:1984vk,Guth:2025dal} the Lorentzian history starts at the turning point of the same solution.
@@ -281,3 +281,90 @@ The cheapest neutral excitation of the nonzero modes, the fermion--antifermion p
 \paragraph{Conclusion.}
 The quantum fossil of Sec.~\ref{rA:s-fossil} is therefore a property of the ground state of every light sector, zero modes included, and the gate gives no reason to prefer that state.
 Excited zero modes mimic a larger $\fzm$, while a photon pair leaves a much larger deformation, deterministic at the center of its branch, which a measured shape would distinguish from the fossil.
+
+\subsection{The entropy of a turning point}
+\label{rA:g-entropy}
+
+The budget~\eqref{eq:rA-emptiness} limits the number of states in which the light fields can be at a turning point, and with it their entropy.
+The count below is made at the cubic shape; the last paragraph of this subsection treats other shapes, at which the budget is different.
+
+\paragraph{Mode counting.}
+On the cube the non-zero modes of the Standard Model fields and of the graviton form two towers.
+The bosons have $30$ states for each momentum $\bm n\neq0$, two polarizations for each of the $12$ gauge fields, four real Higgs components and two graviton polarizations, with energy $2\pi|\bm n|/L$.
+The fermions have $90$ states for each $\bm n$, particle and antiparticle for each of the $45$ Weyl fermions, with energy $2\pi|\bm n-\bm\vartheta|/L$ and $\bm\vartheta=(\tfrac12,\tfrac12,\tfrac12)$.
+The lowest levels hold $6\times30=180$ bosonic states at $|\bm n|=1$ and $8\times90=720$ fermionic states at $|\bm n-\bm\vartheta|=\sqrt3/2$.
+In units of $2\pi/L$ the total excitation energy of a Fock state must lie below $b=\rANeff\rAgam/2\pi$, which is $4.76$ for the Standard Model at $\fzm=0.30$ and $6.80$ for free fields (Table~\ref{tab:rA-budget}). %
+
+\paragraph{Number of states.}
+We enumerated the Fock states exactly, level by level, with $\binom{g+k-1}{k}$ ways of placing $k$ bosons and $\binom gk$ ways of placing $k$ fermions on a level of degeneracy $g$.
+The non-zero modes have
+\begin{equation}
+\mathcal N(E_{\rm exc}<|E_C|)=5\,276\,533\,929\,880\approx5.3\times10^{12}\qquad(\ln\mathcal N=29.29)
+\label{eq:rA-g-nstates}
+\end{equation}
+Fock states below the budget at $\fzm=0.30$, and $3.4\times10^{17}$ ($\ln\mathcal N=40.38$) for free fields. %
+The momentum constraint and Gauss's law, which a physical state of the torus obeys, are not imposed, so these numbers are upper limits.
+A state whose excitation energy lies below the budget with certainty therefore has a von Neumann entropy of at most $\ln\mathcal N=29.3$.
+
+\paragraph{Gibbs maximum.}
+If the budget is imposed only on the mean excitation energy, as the semiclassical constraint does, the state of largest entropy is the Gibbs state whose mean energy equals the budget.
+For the non-zero modes at $\fzm=0.30$ its temperature is $0.171$ in units of $2\pi/L$, that is $L\Theta=1.07$, and its entropy is
+\begin{equation}
+S_{\max}=33.1
+\label{eq:rA-g-Smax}
+\end{equation}
+in units of the Boltzmann constant; for free fields $L\Theta=1.15$ and $S_{\max}=44.7$. %
+The Gibbs value exceeds $\ln\mathcal N$ because the Gibbs state also populates states above the budget.
+
+\paragraph{Zero modes.}
+The zero modes of the gauge and Higgs fields add levels below the same budget (Sec.~\ref{rA:g-excited}).
+Their lowest levels lie $1.47/L$ ($SU(3)$) and $1.24/L$ ($SU(2)$) above the ground state~\cite{vanBaal:1988va,Pavel:2021mxn}, and near $0.46/L$ for hypercharge, a variational value that bounds that gap from above (Sec.~\ref{rA:g-excited}); their full spectrum is not known.
+The Higgs zero mode is counted in its metastable well (Sec.~\ref{rep:h-survival}): at the turn its quartic coupling is negative, so its Hamiltonian is unbounded from below outside the well, and the estimate refers to the states in the well, in which the zero mode starts.
+As an estimate we treat their $28$ physical coordinates, the $24$ constant gluon components and the $16$ constant components of the electroweak gauge and Higgs fields less the $12$ Gauss constraints, as harmonic oscillators: $16$ with the gap $1.47/L$, $9$ with $1.24/L$ and $3$ with $0.46/L$.
+The Gibbs state of the non-zero modes and these oscillators at mean energy $b$ then has $S_{\max}=43.7$ at $\fzm=0.30$, of which the oscillators carry $23.4$, and it lies between $36.6$ and $55.2$ when all gaps are doubled or halved. %
+For free fields the same estimate gives $56.3$, between $48.7$ and $68.4$. %
+The estimate assumes equally spaced levels above the known lowest gaps; the factor of two in the gaps stands for the unknown higher levels.
+It depends on each gap only logarithmically: an oscillator whose gap $\omega$ lies well below the temperature carries the entropy $1+\ln(\Theta/\omega)$.
+Since the hypercharge value is an upper bound on that gap, its three oscillators can carry more than estimated, by $3\ln(0.46/L\omega_Y)$ if the true gap $\omega_Y$ is smaller; a gap ten times smaller adds about $7$.
+With the zero modes included, the entropy of the light fields at a turning point is therefore at most a few tens.
+
+\paragraph{Comparison with today.}
+The photon and neutrino backgrounds have an entropy density of $2.9\times10^3\,{\rm cm}^{-3}$, so a cell of edge $\dLSS\simeq27.7$\,Gpc, the size of a torus near the observational limit today (Secs.~\ref{rep:setup} and~\ref{rep:sky}), carries $1.8\times10^{90}$; the radiation in the same comoving volume thus has an entropy of order $10^{90}$~\cite{Egan:2009yy}. %
+
+\paragraph{The direction of the thermodynamic arrow.}
+In every solution of the model that turns at the cubic shape, the entropy of the light fields at the turn is at most a few tens: $\ln\mathcal N=29.3$ if the budget holds for every state of the ensemble, and $33.1$ if it holds for the mean energy, with the zero-mode estimate above added in either case.
+The bound uses only the constraint at $H=0$, so it holds for every state of the non-zero modes, whatever the history on either side of the turn.
+It is an upper bound at one instant and does not by itself imply that the entropy grows away from the turn.
+What it implies is that no branch can carry more than a few tens of units of entropy into the turning point.
+Each branch, followed away from the turn, expands, inflates and reheats, and its entropy is then larger by more than eighty orders of magnitude; that entropy was produced on the way out.
+The thermodynamic arrow of every branch with a macroscopic entropy therefore points away from the turning point: an observer on either branch, whose records follow the growth of entropy, has the turning point in the past.
+In this sense the turning point is the beginning of both branches, the two-branch reading of Sec.~\ref{rA:g-beginning}.
+That section takes the vacuum of the light fields at the turn as an assumption (assumption~\ref{assump:A4}), and with it the vanishing of the coarse-grained entropy there; the bound shows that low entropy at the turn, though not the vacuum itself, follows from the constraint, given a turning point at which the torus is nearly cubic, which survival of both branches requires in the aspect directions (Sec.~\ref{rA:s-beginnings} and the next paragraph).
+The gravitons are among the $30$ bosonic states of the count, so the statement holds for matter and for gravitational waves alike.
+In cosmologies with a singular beginning the low entropy of the early universe is a separate postulate about the initial state~\cite{Penrose:1980ge}.
+Arrows of time that point away from a central surface appear in time-symmetric cosmologies~\cite{Carroll:2004pn,Barbour:2014bga}, in past-eternal inflation, where the surface is null~\cite{Aguirre:2001ks,Aguirre:2003ck}, in the bouncing histories of the no-boundary state~\cite{Hartle:2011rb}, and at a CPT-symmetric bang~\cite{Boyle:2018tzc}.
+Nonsingular universes with two arrows of time have been argued to need special low-entropy conditions at the bounce~\cite{Vilenkin:2013rza}; here the surface is a regular turning point, and the constraint enforces its low entropy.
+The count covers the light fields; the inflaton, which is classical here, and the five shape moduli, whose state Sec.~\ref{rep:quantum-shape} treats, are not included.
+
+\paragraph{Dependence on the shape.}
+The budget depends on the shape of the torus at the turn.
+At a shape $G$ with the zero-mode energy $Q/L$ independent of the shape (Sec.~\ref{rep:zeromodes}), the constraint at $H=0$ bounds the excitation energy in units of $2\pi/L$, with $L^3$ the volume, by
+\begin{equation*}
+b(G)=\frac{Z_{\rm eff}(G)-\fzm Z_{\rm eff}(\rAone)}{2\pi^3},\qquad \frac{b(G)}{b(\rAone)}=\frac{Z_{\rm eff}(G)-\fzm Z_{\rm eff}(\rAone)}{(1-\fzm)Z_{\rm eff}(\rAone)},
+\end{equation*}
+with $Z_{\rm eff}$ of Sec.~\ref{rA:sh-landscape}.
+On strongly deformed tori the bound is lost.
+Consider a slab, $L_2=L_3=\alpha L_1$ with $\alpha\gg1$, whose short cycle is antiperiodic.
+Its Casimir energy density approaches $-c_1/L_1^4$ with $c_1=(\pi^2/45)(15+45\times\tfrac78)=11.93$ (Sec.~\ref{rA:s-beginnings}), while the modes of the $30$ bosonic states that are constant along the short cycle form a $(2+1)$-dimensional gas of energy density $30\zeta(3)\Theta^3/(\pi L_1)$.
+If this gas takes half of $|\rho_C|$, the other half balances the potential at a turn with $\dot H>0$, at $\Theta L_1=0.804$, and the gas carries the entropy
+\begin{equation*}
+S=30\,\frac{3\zeta(3)}{2\pi}\,(\Theta L_1)^2\,\alpha^2\simeq11.1\,\alpha^2,
+\end{equation*}
+which grows without limit with the aspect ratio (an estimate: the inflaton and the zero modes are left out).
+A slab-shaped torus can therefore turn with an unbounded excitation energy and entropy, and the bound of this subsection is a statement about turning points near the cube.
+Such shapes do not keep both branches regular: the time-symmetric turning points from which all three cycles inflate on both branches have edges within $9\%$ of each other, apart from three thin spikes of elongated shapes, and edge angles within $30^\circ$ of a right angle (Sec.~\ref{rA:s-beginnings}).
+Over this set we evaluated $b(G)/b(\rAone)$ with the Ewald code of Sec.~\ref{rA:sh-landscape}.
+In the body of the set it exceeds one by at most a few percent: $1.019$ at the slab-side boundary of the tetragonal axis ($c/a=0.912$), $1.030$ at $c/a=1.13$ on the rod side, and $1.044$ on the boundary at $45^\circ$ between the two axes.
+It rises along the thin rod spikes, to $1.87$ at their tips ($c/a=2.03$), and it lies below one along the angle directions: $0.81$ at a single shear of $0.38$, the boundary for an edge angle ($60.5^\circ$), $0.817$ at the body-centered cubic shape and $0.84$ at the obtuse end of the rhombohedral family ($111.6^\circ$), falling to $0.37$ at its acute end ($56.75^\circ$). %
+The Gibbs entropy of the non-zero modes at the budget, computed with the spectrum of each shape, is $33.1$ at the cube, $33.7$ at $c/a=0.912$, $34.3$ on the boundary at $45^\circ$, $55.3$ at the tip of a rod spike, $28.6$ at the body-centered cubic shape and $29.2$ at $111.6^\circ$. %
+Over the turning points that keep both branches regular the entropy of the non-zero modes therefore stays within $4\%$ of its cubic value except on the thin spikes, where it reaches $55$; with the zero modes it is at most a few tens everywhere.

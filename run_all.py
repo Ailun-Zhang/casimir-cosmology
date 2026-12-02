@@ -33,9 +33,9 @@ from dnec_common import paths as P  # noqa: E402
 
 CHAINS = ["casimir", "higgs", "shape", "cmb"]
 FULL_PLAN = [  # (chain, what, wall time on the 16-core test machine, from the chain READMEs)
-    ("casimir", "01-03 --full: Ewald sums, DMC of the zero-mode Hamiltonians, shape Hessian", "~11 min"),
-    ("higgs", "01-12 --full: SMDR refits (if built), FV matching, 2D node jobs, run05 cross terms, DMC shards, real time, claims scan, universality", "~2.6 h"),
-    ("shape", "01-06 --full: about 62 600 nonlinear trajectories (C153, C142, C76, C60, plateau), Moyal/WDW", "~3.2 h"),
+    ("casimir", "01-04 --full: Ewald sums, DMC of the zero-mode Hamiltonians, shape Hessian, size of the torus", "~17 min"),
+    ("higgs", "01-15 --full: SMDR refits (if built), FV matching, 2D node jobs, run05 cross terms, DMC shards, real time, claims scan, universality, lifetime, non-zero modes, scope (15: several hours)", "~3 h + 15"),
+    ("shape", "01-10 --full: about 64 000 nonlinear trajectories (C153, C142, C76, C60, plateau, survival region D), Moyal/WDW, entropy bound, stationary shapes, time-symmetric beginnings", "~3.9 h"),
     ("cmb", "01 --full --c59-only: C59 covariance production (128 tasks, 1.3 GB cache) + analysis", "~1 h"),
     ("cmb", "01 --full (with --with-c75): + C75 v11-window production (668 MB cache)", "+ several h (optional)"),
     ("cmb", "02 --reduced: covariance -> KL -> profile -> analysis path (l <= 12); 02 --full (l <= 80 table shipped in cmb/02_ensemble/data; ~70 min on 12 workers, 15.5 GB cache) only by hand: python cmb/02_ensemble/run.py --full", "~30 s"),

@@ -1,0 +1,395 @@
+{
+ "step": "10_beginnings",
+ "checks": [
+  {
+   "id": "t0_checks",
+   "what": "output of t0_checks.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/t0_checks.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/t0_checks.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p1_products",
+   "what": "output of p1_products.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p1_products.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p1_products.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p2_tetragonal",
+   "what": "output of p2_tetragonal.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p2_tetragonal.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p2_tetragonal.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p3_aspect_map",
+   "what": "output of p3_aspect_map.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p3_aspect_map.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p3_aspect_map.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p5_quantum",
+   "what": "output of p5_quantum.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p5_quantum.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p5_quantum.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p6_euclid_inflaton",
+   "what": "output of p6_euclid_inflaton.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p6_euclid_inflaton.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p6_euclid_inflaton.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "p7_edge_checks",
+   "what": "output of p7_edge_checks.py",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p7_edge_checks.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E9_beginnings/p7_edge_checks.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "derived",
+   "what": "derived numbers and the p4 runs keyed by job (order-independent)",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/derived_E9.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "WORK:v13/E9_beginnings/archived/derived_E9.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "edges_9pct",
+   "what": "edges agree to within about 9% (one edge at most 8.8% shorter)",
+   "paper": "PRD Secs. II C, IV D",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/derived_E9.json",
+    "key": "edge_shortening_max"
+   },
+   "expected": {
+    "value": 0.09
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "rod_spike",
+   "what": "spikes to c/a = 2.03",
+   "paper": "PRD Secs. II C, IV D ('up to twice as long')",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/derived_E9.json",
+    "key": "c_over_a_rod_boundary"
+   },
+   "expected": {
+    "value": 2.03
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "angle_30deg",
+   "what": "an edge angle may differ from 90 deg by about 30 deg (29.47)",
+   "paper": "PRD Secs. II C, IV D",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/derived_E9.json",
+    "key": "edge_angle_max_deviation_deg"
+   },
+   "expected": {
+    "value": 30
+   },
+   "tol_abs": 1.000000001,
+   "tol_rel": null
+  },
+  {
+   "id": "a0_755",
+   "what": "one cycle stays at 755 / M_P (dS_3 x S^1)",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p1_products.json",
+    "key": "a0"
+   },
+   "expected": {
+    "value": 755
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "B0_676",
+   "what": "two cycles stay at 676 / M_P (dS_2 x T^2)",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings); Euclidean cap",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p1_products.json",
+    "key": "B0"
+   },
+   "expected": {
+    "value": 676
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "offset_low",
+   "what": "mean aspect offset below 0.06 (slab axis, 90%)",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p5_quantum.json",
+    "key": "shortcut/0/rho90"
+   },
+   "expected": {
+    "value": 0.06
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "offset_high",
+   "what": "mean aspect offset below 0.085 (45 deg, 90%)",
+   "paper": "PRD Sec. IV D (time-symmetric beginnings)",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p5_quantum.json",
+    "key": "shortcut/2/rho90"
+   },
+   "expected": {
+    "value": 0.085
+   },
+   "tol_abs": 0.001000000001,
+   "tol_rel": null
+  },
+  {
+   "id": "ratio_627",
+   "what": "one cycle 627 times longer than the other two",
+   "paper": "PRD Sec. IV D (Euclidean continuation)",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/p1_products.json",
+    "key": "ratio_Euclid"
+   },
+   "expected": {
+    "value": 627
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "cap_3e5",
+   "what": "capping L_b needs 3e5 times the curvature the stress supplies",
+   "paper": "PRD Sec. IV D",
+   "computed": {
+    "file": "WORK:v13/E9_beginnings/derived_E9.json",
+    "key": "cap_curvature_ratio"
+   },
+   "expected": {
+    "value": 300000.0
+   },
+   "tol_abs": 50000.00005,
+   "tol_rel": null
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "step": "13_lifetime",
+ "checks": [
+  {
+   "id": "E4_results",
+   "what": "N_eff definition, identity rows, later starts, baseline",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/E4_results.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E4_lifetime/E4_results.json",
+    "key": ""
+   },
+   "tol_abs": 1e-12,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E4_identity_vs_mt",
+   "what": "E4_identity_vs_mt.csv (comment line and rows)",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "tables/E4_identity_vs_mt.csv"
+   },
+   "expected": {
+    "file": "WORK:v13/E4_lifetime/archived/derived_E4.json",
+    "key": "tables/E4_identity_vs_mt.csv"
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E4_Nstar_boxA_grid",
+   "what": "E4_Nstar_boxA_grid.csv (comment line and rows)",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "tables/E4_Nstar_boxA_grid.csv"
+   },
+   "expected": {
+    "file": "WORK:v13/E4_lifetime/archived/derived_E4.json",
+    "key": "tables/E4_Nstar_boxA_grid.csv"
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E4_Nstar_boxes",
+   "what": "E4_Nstar_boxes.csv (comment line and rows)",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "tables/E4_Nstar_boxes.csv"
+   },
+   "expected": {
+    "file": "WORK:v13/E4_lifetime/archived/derived_E4.json",
+    "key": "tables/E4_Nstar_boxes.csv"
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E4_later_start",
+   "what": "E4_later_start.csv (comment line and rows)",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "tables/E4_later_start.csv"
+   },
+   "expected": {
+    "file": "WORK:v13/E4_lifetime/archived/derived_E4.json",
+    "key": "tables/E4_later_start.csv"
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "E4_race_panel",
+   "what": "E4_race_panel.csv (comment line and rows)",
+   "paper": "PRL",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "tables/E4_race_panel.csv"
+   },
+   "expected": {
+    "file": "WORK:v13/E4_lifetime/archived/derived_E4.json",
+    "key": "tables/E4_race_panel.csv"
+   },
+   "tol_abs": 0,
+   "tol_rel": 0,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "Nstar_172.2",
+   "what": "N* = 1.0e4 for m_t = 172.2 GeV",
+   "paper": "PRL introduction",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "Nstar_A_172.2"
+   },
+   "expected": {
+    "value": 10000.0
+   },
+   "tol_abs": 500.00000050000006,
+   "tol_rel": null
+  },
+  {
+   "id": "Nstar_172.6",
+   "what": "N* = NstarA (970) for m_t = 172.60 GeV",
+   "paper": "PRL introduction (macro NstarA)",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "Nstar_A_172.6"
+   },
+   "expected": {
+    "value": 970
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "Nstar_173.0",
+   "what": "N* = 219 for m_t = 173.0 GeV",
+   "paper": "PRL introduction",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "Nstar_A_173.0"
+   },
+   "expected": {
+    "value": 219
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "m0",
+   "what": "lambda(mu_b) >= 0 corresponds to m_t < 171.1 GeV",
+   "paper": "PRL introduction; 'Top-quark criterion'",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "m0"
+   },
+   "expected": {
+    "value": 171.1
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "Neff_172.6",
+   "what": "N_eff = 240 for m_t = 172.60 GeV",
+   "paper": "PRL 'A universe that begins small'",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "Neff_A_172.6"
+   },
+   "expected": {
+    "value": 240
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "P1_172.6",
+   "what": "P_1 = 0.84 for m_t = 172.60 GeV",
+   "paper": "PRL 'A universe that begins small'",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "P1_172.6"
+   },
+   "expected": {
+    "value": 0.84
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "start_1.06",
+   "what": "start at 1.06 L_b",
+   "paper": "PRL Fig. 2",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "L0_over_Lb_tau0.25"
+   },
+   "expected": {
+    "value": 1.06
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "start_1.24",
+   "what": "start at 1.24 L_b",
+   "paper": "PRL Fig. 2",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "L0_over_Lb_tau0.50"
+   },
+   "expected": {
+    "value": 1.24
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "start_1.94",
+   "what": "start at 1.94 L_b",
+   "paper": "PRL Fig. 2",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "L0_over_Lb_tau1.00"
+   },
+   "expected": {
+    "value": 1.94
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "shift_0.08",
+   "what": "critical mass raised by 0.08 GeV",
+   "paper": "report Table 9.B (Sec. 9.10)",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "m_c_shift_tau0.25"
+   },
+   "expected": {
+    "value": 0.08
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "shift_0.18",
+   "what": "critical mass raised by 0.18 GeV",
+   "paper": "report Table 9.B (Sec. 9.10)",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "m_c_shift_tau0.50"
+   },
+   "expected": {
+    "value": 0.18
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "shift_0.41",
+   "what": "critical mass raised by 0.41 GeV",
+   "paper": "PRL 'A universe that begins small'",
+   "computed": {
+    "file": "WORK:v13/E4_lifetime/derived_E4.json",
+    "key": "m_c_shift_tau1.00"
+   },
+   "expected": {
+    "value": 0.41
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  }
+ ]
+}

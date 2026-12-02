@@ -18,7 +18,7 @@
    {
     "id": "static_check",
     "what": "static-spectrum propagation: w0, P1, K, G, eps at m_t = 172.6/172.2",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "headline",
     "what": "C159 headline: P2 = P1^2 critical masses, GH interference eps, laws",
-    "paper": "PRD Sec. V D, App. D 2; PRL (172.376/172.759/173.124, run02 base)",
+    "paper": "PRD Sec. V B (P2 = P1^2 at 172.76); report Sec. 9.6 (172.376/172.759/173.124, run02 base)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "crit_tables",
     "what": "critical-mass tables for P1, P2_lin, Frechet band",
-    "paper": "PRD Sec. V D, App. D 2 (Frechet [172.372, 172.498], [172.713, 172.954])",
+    "paper": "PRD Sec. V B (Frechet bounds); report Sec. 9.6 (Frechet [172.372, 172.498], [172.713, 172.954])",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -107,7 +107,7 @@
    {
     "id": "static_check",
     "what": "static-spectrum propagation: w0, P1, K, G, eps at m_t = 172.6/172.2",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -123,7 +123,7 @@
    {
     "id": "headline",
     "what": "C159 headline: P2 = P1^2 critical masses, GH interference eps, laws",
-    "paper": "PRD Sec. V D, App. D 2; PRL (172.376/172.759/173.124, run02 base)",
+    "paper": "PRD Sec. V B (P2 = P1^2 at 172.76); report Sec. 9.6 (172.376/172.759/173.124, run02 base)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -139,7 +139,7 @@
    {
     "id": "crit_tables",
     "what": "critical-mass tables for P1, P2_lin, Frechet band",
-    "paper": "PRD Sec. V D, App. D 2 (Frechet [172.372, 172.498], [172.713, 172.954])",
+    "paper": "PRD Sec. V B (Frechet bounds); report Sec. 9.6 (Frechet [172.372, 172.498], [172.713, 172.954])",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -155,7 +155,7 @@
    {
     "id": "full_tdse",
     "what": "TDSE results recomputed",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.6",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",

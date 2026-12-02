@@ -1,0 +1,12 @@
+{
+ "v13/E5_scope/README.md": {
+  "source": "04_calculations/results/20261201_restructure/E5_scope/README.md",
+  "sha256": "bba1389cb2e8fc5ab1ae85a3fd8dc92c955586bfe194c4615d503d3cc82cb61d",
+  "bytes": 9045
+ },
+ "v13/E5_scope/results.json": {
+  "source": "04_calculations/results/20261201_restructure/E5_scope/results.json",
+  "sha256": "674a1add28aee839176a404fb1f7442251c29ba9dcba22ec53c4cc194437908f",
+  "bytes": 32524
+ }
+}

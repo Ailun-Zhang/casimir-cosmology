@@ -1,0 +1,672 @@
+{
+ "v13/E3_joint_modes/E3_dP_table.csv": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/E3_dP_table.csv",
+  "sha256": "bdf76c32eef4993c2a13b13755d7ef77b29d153dd960fd3d65d9872bd5d6073f",
+  "bytes": 16664
+ },
+ "v13/E3_joint_modes/E3_results.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/E3_results.json",
+  "sha256": "14cae907d1068a39d1cad57f6a6f3358ff834358d5177a4520bb9e8ef89ac331",
+  "bytes": 93500
+ },
+ "v13/E3_joint_modes/E3_xic.csv": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/E3_xic.csv",
+  "sha256": "d6b38239d0d8124c3e29856cff8fe27d3bf0129e8660cec9091ee0fda4077e09",
+  "bytes": 4506
+ },
+ "v13/E3_joint_modes/REPORT.md": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/REPORT.md",
+  "sha256": "cd1d0f2ca2ca7152cfa94907461153d6fbd70122aabb6e95442a276b5701d8d4",
+  "bytes": 49056
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0300_lam0.00324_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0300_lam0.00324_K4.json",
+  "sha256": "7f36fe16eea065b1318d7e8eea81ff04ecf5f3d4e55a7267fac03f082fb7dd14",
+  "bytes": 4533
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0300_lam0.00324_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0300_lam0.00324_K8.json",
+  "sha256": "b87a7b8180397273926bf3a236fd9df703ecdf4302a471e7cf140e18a3161811",
+  "bytes": 4552
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0300_lam0.00585_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0300_lam0.00585_K4.json",
+  "sha256": "d1a7899995367a3785c4a1b65b89b0fc8c80c2628b23da4365dddbb70189d76e",
+  "bytes": 4523
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0300_lam0.00585_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0300_lam0.00585_K8.json",
+  "sha256": "b60d976f9c9a93785515b1d9d4accc0040d7caf4906eaca0d19f4194bad1c34f",
+  "bytes": 4549
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00324_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00324_K4.json",
+  "sha256": "5f3fdbbed6263e1f2d04521699d89b5129d0ed325a29c4a1b9fc7344eb8bb76b",
+  "bytes": 4522
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00324_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00324_K8.json",
+  "sha256": "5b58baf195db84b9d51f2196d2041b4aa98e5c68a6f192b6b76e17303f02ac7a",
+  "bytes": 4548
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00576_K16.json",
+  "sha256": "07526a398ba27a7517d4b7bb1aee34422d202abfd617d839f6fc953945e0ce0a",
+  "bytes": 3561
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00576_K4.json",
+  "sha256": "ef88f1c56885236bf03c625e5f14e968c28ac5ea395f5b06faf8a82622aabcfa",
+  "bytes": 4522
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00576_K8.json",
+  "sha256": "ac23c09f2c522e2c7070470f83bff4d4befaa215845c729c8fd41d51385b090b",
+  "bytes": 4544
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00592_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00592_K4.json",
+  "sha256": "252418ae5ce80c9a6cb87def0fd1ca6e07aaf28db5c9a5eca39eec6159235d78",
+  "bytes": 4525
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00592_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00592_K8.json",
+  "sha256": "da1795634d69fc7c2eb1f93f94bc380892bf2acc952a23fce2629a4f94275e1c",
+  "bytes": 4543
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00842_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00842_K16.json",
+  "sha256": "d07ed104b492e8781763711a75b75b12b54d1aa58e25f0a8388d5823f94fa8d4",
+  "bytes": 3564
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00842_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00842_K4.json",
+  "sha256": "56419a843f650221300af31b071cb4272b3be4ee1c2c4829cf1cbe3bb374849a",
+  "bytes": 4525
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0400_lam0.00842_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0400_lam0.00842_K8.json",
+  "sha256": "f98ded0e9aa753961d0b820395e8efbc0ff2f802b83fa97bdb89fef3c57bfab3",
+  "bytes": 4542
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0500_lam0.00324_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0500_lam0.00324_K4.json",
+  "sha256": "24d337e78a81fd57c003ed15b2d2f26491680f0af3a8d8d30d3bdac1a601082a",
+  "bytes": 4534
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0500_lam0.00324_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0500_lam0.00324_K8.json",
+  "sha256": "2e8d8f06cb41bd17220534912ae6a68d4a4b1dafda4dd50f67f86c562de3b58f",
+  "bytes": 4560
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0500_lam0.00598_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0500_lam0.00598_K4.json",
+  "sha256": "60389745acdb2ae9e6754f2e689fcc442988b7ec893b2b3bca30734e2f046ede",
+  "bytes": 4539
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0500_lam0.00598_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0500_lam0.00598_K8.json",
+  "sha256": "e8ab2611fe0b0ceb9bd0f9be011441bb47c6da5b1a10fbbe6fbf4c5a25086698",
+  "bytes": 4561
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00576_K16.json",
+  "sha256": "6091e226d26fc950fd3b8a50b7dc90e9ec20a5a50cebc88dac654debcc86b66c",
+  "bytes": 3576
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00576_K4.json",
+  "sha256": "14be903f2cec375a9556f47cb5b21fa324d6d815a8325d5f28bd69efe6ebc2cc",
+  "bytes": 4531
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00576_K8.json",
+  "sha256": "6cb135b8a6dd2ad3b2159d95f503ce7d371ef761f14dcc43bd8a3291502c0030",
+  "bytes": 4551
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00853_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00853_K16.json",
+  "sha256": "1748d848cac9c9872488f8c13620d7af99a46b3c6e59f359e859dd72ba78b97c",
+  "bytes": 3575
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00853_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00853_K4.json",
+  "sha256": "00b11144e8ef92373e5fcc03c9528bf1005b588f5e26afd928552560b50089ea",
+  "bytes": 4520
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0600_lam0.00853_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0600_lam0.00853_K8.json",
+  "sha256": "27acb79a723181f9d4d3aa44b5702af81e037033abd0c5669b23e1ff31061f89",
+  "bytes": 4549
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00576_K16.json",
+  "sha256": "06997f84d731bd1bd09fd46c54ddbb5f6c82c0637373e542d22c8253db5e7fc2",
+  "bytes": 3590
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00576_K32.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00576_K32.json",
+  "sha256": "17c22eb33f8929b64ed917f8d779540fedf78f5a14f7037263227877f00798fd",
+  "bytes": 1392
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00576_K4.json",
+  "sha256": "e052cf8628682626830084e6dfe3bc3f7b01b33bd7bffffbb615b2c7cad05472",
+  "bytes": 4545
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00576_K8.json",
+  "sha256": "78065457979221ee151aa161bbdc6b0a6a2909c71e56d210ab614cbeb96cfe91",
+  "bytes": 4567
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00857_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00857_K16.json",
+  "sha256": "9155b52da4c5c2bc74d441c496ffdbe0c3a31e3e59ceda5f6fb6fdd164a1ada4",
+  "bytes": 3594
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00857_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00857_K4.json",
+  "sha256": "6ccc1ff686680802ccec518ee1712720f142cc067c3953e2c9ea6912a74d140c",
+  "bytes": 4551
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0700_lam0.00857_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0700_lam0.00857_K8.json",
+  "sha256": "8ae86e11d8f3174f97e870d9e4ce3ee23b8b8f43159e6bcb3eadcb5c621be7a5",
+  "bytes": 4569
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00576_K16.json",
+  "sha256": "9e2a1097208782685ee0bcef99d807a404631a21114ff289b2d8cc083b717ced",
+  "bytes": 3581
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00576_K4.json",
+  "sha256": "de594153c546bec6f5c9951051e115fb2a8c1ecfcab1aae59acce28a3547cb8d",
+  "bytes": 4530
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00576_K8.json",
+  "sha256": "c9b5f624a96c6fe9c106f0089b53ad33abc7068a8d91ccea6f0da1a5383b4fdc",
+  "bytes": 4541
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00860_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00860_K16.json",
+  "sha256": "ab34858519b9838420be7ba0189eae7f5b2c487d8818476bf091a8c4aec97548",
+  "bytes": 3576
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00860_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00860_K4.json",
+  "sha256": "891403adcd3476f89e4865eb511fdae78d6025d91e324d6932dfc4ca6ef7b3b4",
+  "bytes": 4526
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0800_lam0.00860_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0800_lam0.00860_K8.json",
+  "sha256": "9eeb1363b089af2cf3aaca8db9958843eb10ec89dcf5931ac120a3d13850a1d6",
+  "bytes": 4542
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00576_K16.json",
+  "sha256": "ad3ee44785247a7ef47d2d5ea6855f86a143cab0234ce33eba06b9a3fd71ae4f",
+  "bytes": 3557
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00576_K4.json",
+  "sha256": "ceda54ca4ba5ad9c86b5fd59cfc6706d0f6261ea2d1f6b4974bedfb3ade9a8b6",
+  "bytes": 4505
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00576_K8.json",
+  "sha256": "18ad145facdb08af97a8e9c9fe078002a6e062a6892ebe4d824889a183c5e49c",
+  "bytes": 4525
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00863_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00863_K16.json",
+  "sha256": "bf50b91dab071a4db992b7014b45267070a50df7d503dea7e81d7c10cc8ddc59",
+  "bytes": 3552
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00863_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00863_K4.json",
+  "sha256": "5215a39c4ebe94dc76b7775364af75f60d71fef7a9f30b0c8c56efc98fe7b05f",
+  "bytes": 4503
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.0900_lam0.00863_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.0900_lam0.00863_K8.json",
+  "sha256": "7ee7e5e99ccbe1dbac082d0518493054f582b94b47247bacc428c500f35f1436",
+  "bytes": 4522
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00576_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00576_K16.json",
+  "sha256": "28cab47c1dbac0590733ebbe90d064aa2bba743c5f121a16a4090eadfb9d5c3d",
+  "bytes": 3596
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00576_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00576_K4.json",
+  "sha256": "a0a4e771ad945da8a3dd192ed5261c6053bb94787c16a8713b090b2b217de1fa",
+  "bytes": 4544
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00576_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00576_K8.json",
+  "sha256": "3af3cbbbdcf239ba62313bb79581e35c266827043644e87fc8a8d2cfb16210db",
+  "bytes": 4569
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00866_K16.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00866_K16.json",
+  "sha256": "82c9a554b6d2c6e97a12d6d0e8beb10b8dd07e50840f428d94a1ffbaada76177",
+  "bytes": 3596
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00866_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00866_K4.json",
+  "sha256": "8085098b578aa093ea22e7340c2757c6ddf7b430649d5c8455a978c2be871765",
+  "bytes": 4545
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1000_lam0.00866_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1000_lam0.00866_K8.json",
+  "sha256": "0f55f7ba5fe0e9c294273b10c90bc4320b000446815d388ec3e2b8c787aa5252",
+  "bytes": 4567
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1100_lam0.00805_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1100_lam0.00805_K4.json",
+  "sha256": "7f47947dc5218e16b5736a4aa9c53b50aa53b80c4aefd7efaa509b6515a4a36a",
+  "bytes": 4527
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1100_lam0.00805_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1100_lam0.00805_K8.json",
+  "sha256": "7d1a8fb9fcc58ca9f9eb3a63b082ec4945a95e204e766972875c26c77c3fc338",
+  "bytes": 4557
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1100_lam0.01098_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1100_lam0.01098_K4.json",
+  "sha256": "5c4c28b83951918cd5f595f61657305f1cfb76f56d979c587df1e9fa6405afd7",
+  "bytes": 4525
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1100_lam0.01098_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1100_lam0.01098_K8.json",
+  "sha256": "26d1c1bcc8ad2f91966580139eee5058645cf888b46cd8816cb87d91076d6a5f",
+  "bytes": 4559
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1200_lam0.00805_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1200_lam0.00805_K4.json",
+  "sha256": "5646ba72640ffdcc9854b0f7c5d75edb63c71322c9abb4975163dfd48c627dce",
+  "bytes": 4528
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1200_lam0.00805_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1200_lam0.00805_K8.json",
+  "sha256": "18ad1c660421c5577affa143a1ab4c7ad28a73db8da3315b8a6d7a33efed9cff",
+  "bytes": 4550
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1200_lam0.01100_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1200_lam0.01100_K4.json",
+  "sha256": "67f98f3051edee51438e7180e1eafff02a3a04e3011318f66e7b2c3ce928541b",
+  "bytes": 4529
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1200_lam0.01100_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1200_lam0.01100_K8.json",
+  "sha256": "e4b11902d5e0fd48a13bfc752fac48709eac925ee785ac8aa2186768b16cb50d",
+  "bytes": 4541
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1300_lam0.00805_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1300_lam0.00805_K4.json",
+  "sha256": "f6d8836e8a10188bafb212ede060c6eec31bd95fb1d778699bbfa6b2dbb762c1",
+  "bytes": 4536
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1300_lam0.00805_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1300_lam0.00805_K8.json",
+  "sha256": "581c80222deb306ed4127dfb4a894643a33a474850ffe30a5489df6d49dc3bfc",
+  "bytes": 4561
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1300_lam0.01102_K4.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1300_lam0.01102_K4.json",
+  "sha256": "bcec7a2dbe353978e3618ea7da1b66785d49e06f9387fbb3b26e9c27c3660620",
+  "bytes": 4532
+ },
+ "v13/E3_joint_modes/cascade_mc_xi0.1300_lam0.01102_K8.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_mc_xi0.1300_lam0.01102_K8.json",
+  "sha256": "6f8791101f4fb3d37499b71f07f275e704abb7ec2f8b379727fcca516a64ece2",
+  "bytes": 4558
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0300_lam0.00324.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0300_lam0.00324.json",
+  "sha256": "a78d74a22e38ddb0f54f02eb390ee012b661677dccf7384246116d88baf66bed",
+  "bytes": 3031
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0300_lam0.00585.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0300_lam0.00585.json",
+  "sha256": "deb0d4ac6d534c587df110436aa686b089985c2ae2979ef184f0484492e98f57",
+  "bytes": 3023
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0400_lam0.00324.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0400_lam0.00324.json",
+  "sha256": "d59e73eb935c632bfa823632a173c1e810a09d7f7e8f5e3eec3f3c62a5114982",
+  "bytes": 3020
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0400_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0400_lam0.00576.json",
+  "sha256": "bb4cbc753f135aea9adc70f23f69c55dce20ecc9cca171235792a6d8cfd203ae",
+  "bytes": 3029
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0400_lam0.00592.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0400_lam0.00592.json",
+  "sha256": "7098b77d663742a6cf334482452cfed166624e83817e6f930744860f409e5e8b",
+  "bytes": 3018
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0400_lam0.00842.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0400_lam0.00842.json",
+  "sha256": "4890793e2c471840909edf59eeb38b939861acdde060463c13ffb5930841da45",
+  "bytes": 3027
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0500_lam0.00324.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0500_lam0.00324.json",
+  "sha256": "f30acdf0cb255f8b733a1449a1b783a930e80e8acc07d22a21b0a5bd0ec08fa7",
+  "bytes": 3034
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0500_lam0.00598.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0500_lam0.00598.json",
+  "sha256": "af2b275602c82f2c42e857a809f327fa1006eb18d9cdfae2c31e7efe2be14ffa",
+  "bytes": 3034
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0600_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0600_lam0.00576.json",
+  "sha256": "8171b66166bbac8aa5df44d8ba7a3a58d5c0f96de0b759816887bebeeae4c05d",
+  "bytes": 3025
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0600_lam0.00853.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0600_lam0.00853.json",
+  "sha256": "b0942b2c341751001a8f3ab4742959db3df9ca328fa8b6c359a3f5640bfc45e2",
+  "bytes": 3020
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0700_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0700_lam0.00576.json",
+  "sha256": "32b5e2e5d931c7e375294dfa1b944d9ca42a90ae44b0365cfb68daab68d333f3",
+  "bytes": 3043
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0700_lam0.00857.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0700_lam0.00857.json",
+  "sha256": "96a9a7ac7360a8613135004df38bbaa6a01d2a60d0898522e378ee3f0df11ab5",
+  "bytes": 3039
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0800_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0800_lam0.00576.json",
+  "sha256": "602ed1e42b1a4974d207b5ac9a278d4a36c06537a526662531644aca346c4806",
+  "bytes": 3021
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0800_lam0.00860.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0800_lam0.00860.json",
+  "sha256": "5d1a4090afbd62d5468ec22ba5da50e6eee1b9cb123be75c7b6e08630373ee4d",
+  "bytes": 3030
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0900_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0900_lam0.00576.json",
+  "sha256": "85eb8642f330031567b171000dd202a7bb0a21ec11dc546c781c60db06a0988a",
+  "bytes": 2996
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.0900_lam0.00863.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.0900_lam0.00863.json",
+  "sha256": "4c8f17a28ef31e3b5f1330d5287a9802d0b5efc4cae19b14316e49b077a6e55c",
+  "bytes": 2991
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1000_lam0.00576.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1000_lam0.00576.json",
+  "sha256": "9cdb9d390f49380eb7eb09c478299524141f4cbdc30cc9f8be0dd3e50c8beba3",
+  "bytes": 3042
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1000_lam0.00866.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1000_lam0.00866.json",
+  "sha256": "7c172f91a17e2ebdf777d6be1311a12591c3a50fcc67a614c545411fb7b713be",
+  "bytes": 3047
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1100_lam0.00805.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1100_lam0.00805.json",
+  "sha256": "ca9d6a1bc54fec9b461f30a43d33a66c37f2ca610911adbb173c41cc774a303f",
+  "bytes": 3025
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1100_lam0.01098.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1100_lam0.01098.json",
+  "sha256": "9d2b7f5b498250851f21cb9e64e12495b6a65b9cb12ded6354a403167f8066f9",
+  "bytes": 3031
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1200_lam0.00805.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1200_lam0.00805.json",
+  "sha256": "f8ddd02ca597d3c5a9e5e51d190b692e1565f3bc79649b9ae9fb6c2d9bb2849f",
+  "bytes": 3022
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1200_lam0.01100.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1200_lam0.01100.json",
+  "sha256": "6b71cc0120ab5d742c5bed4572163f4d4a156705f45dc8efd64d8dec1c16ff00",
+  "bytes": 3006
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1300_lam0.00805.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1300_lam0.00805.json",
+  "sha256": "5aeb20c4ba3de0bcc93cc71f308c90885e32f9565110af3a6950fd8512906c93",
+  "bytes": 3026
+ },
+ "v13/E3_joint_modes/cascade_table_xi0.1300_lam0.01102.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/cascade_table_xi0.1300_lam0.01102.json",
+  "sha256": "200b8c43db64b0cdb85b6add101e2a0cc3489d63f08c4dc3f7e4481a9da6e979",
+  "bytes": 3026
+ },
+ "v13/E3_joint_modes/check_full_ensemble_xi0.07_1L.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/check_full_ensemble_xi0.07_1L.json",
+  "sha256": "ca922ae2984355d52faff2e546031252667eeebe8d8c22e19748e4266bcca84f",
+  "bytes": 1380
+ },
+ "v13/E3_joint_modes/joint_mt172.20_best.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.20_best.json",
+  "sha256": "7f734bbe772b451667e9daabfd867313a046ff101378e5f92ba5f3c96e71d147",
+  "bytes": 13569
+ },
+ "v13/E3_joint_modes/joint_mt172.20_post.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.20_post.json",
+  "sha256": "ebf8a43461a58d864982ecd92706b1f72a031fc0c39dcafd2a66faa9b96e6df1",
+  "bytes": 5891
+ },
+ "v13/E3_joint_modes/joint_mt172.60_best.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_best.json",
+  "sha256": "225d30ff9c38937e6f894239c6196750e28db9c998601e07912cb1f7e47a0292",
+  "bytes": 24721
+ },
+ "v13/E3_joint_modes/joint_mt172.60_best65.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_best65.json",
+  "sha256": "c74589ce0ba75c65519dd67e0ad16e4f7fb0e26c73a9569e6e1ae3950915da76",
+  "bytes": 10261
+ },
+ "v13/E3_joint_modes/joint_mt172.60_bestmad.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_bestmad.json",
+  "sha256": "6ee7607daa658c64accc27ccea2eec57d58dee119466d4f008abd2069313da1d",
+  "bytes": 10136
+ },
+ "v13/E3_joint_modes/joint_mt172.60_mad.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_mad.json",
+  "sha256": "51ee3b566f26c644d62323110db6a28441aec66bc973594114e3986e33a0ef93",
+  "bytes": 28438
+ },
+ "v13/E3_joint_modes/joint_mt172.60_main.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_main.json",
+  "sha256": "90209193692084e511b08986bdd412481bfe140b117f52b94090979079dbb101",
+  "bytes": 28790
+ },
+ "v13/E3_joint_modes/joint_mt172.60_post.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_post.json",
+  "sha256": "d250914af16e6c70253aa5864818f1be90be2a2caa09c9aef51227f38323dfab",
+  "bytes": 53625
+ },
+ "v13/E3_joint_modes/joint_mt172.60_sw65.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_sw65.json",
+  "sha256": "e2f3173ebccaaf1adc10109ac2bbb284d4b1a9ae075d4eb05f42fa77b7f29a52",
+  "bytes": 14472
+ },
+ "v13/E3_joint_modes/joint_mt172.60_um76.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_um76.json",
+  "sha256": "437751f9d19003a6b9e7115e8bec5d2c92694d43b6bcd9f2a292b2a91857eaf5",
+  "bytes": 8689
+ },
+ "v13/E3_joint_modes/joint_mt172.60_um90.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.60_um90.json",
+  "sha256": "418d0f714dc2afa533f8e9be2e6e7bb6dfd9f26f4c218ccdeb0cdddafec4eec5",
+  "bytes": 8674
+ },
+ "v13/E3_joint_modes/joint_mt172.96_best.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.96_best.json",
+  "sha256": "818ec23472dc1cfa19414692a3f0b5fc98b4acb2602b48b893dbb84d75aa97e1",
+  "bytes": 13614
+ },
+ "v13/E3_joint_modes/joint_mt172.96_post.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/joint_mt172.96_post.json",
+  "sha256": "afa5e143a5054d02c859e950a681b1f7202bd7c17fe1249ef394c0a9c2c97e91",
+  "bytes": 5950
+ },
+ "v13/E3_joint_modes/langevin_xi0.0700_K4_eps0.15_full.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/langevin_xi0.0700_K4_eps0.15_full.json",
+  "sha256": "267e03f407ac1b5ecbd8b1732ad03ccda72056674b35cc5c042b9f619b465670",
+  "bytes": 1536
+ },
+ "v13/E3_joint_modes/langevin_xi0.0700_K4_eps0.15_lin.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/langevin_xi0.0700_K4_eps0.15_lin.json",
+  "sha256": "d4c68f6bdfaa3d539aa1237271fa63137cec38c701ff8e0c88a59def8af93669",
+  "bytes": 1532
+ },
+ "v13/E3_joint_modes/langevin_xi0.0700_K4_eps0.30_full.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/langevin_xi0.0700_K4_eps0.30_full.json",
+  "sha256": "6d7a6df22d82e4664aa89dd1fbb8a1dd1261640c44e80d012c94f0b413541ccd",
+  "bytes": 1536
+ },
+ "v13/E3_joint_modes/langevin_xi0.0700_K4_eps0.30_lin.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/langevin_xi0.0700_K4_eps0.30_lin.json",
+  "sha256": "d9ca765ff77c08cf70e8d84716ead9acdc1508abed2a723c9dbd63e69b5e9fc6",
+  "bytes": 1538
+ },
+ "v13/E3_joint_modes/langevin_xi0.0700_K4_eps0.30_nlconst.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/langevin_xi0.0700_K4_eps0.30_nlconst.json",
+  "sha256": "b81b5b439f50772d2e858957e33cb8c1c480c8944aa110aeb2d1e3edf862f032",
+  "bytes": 1536
+ },
+ "v13/E3_joint_modes/log_joint_best65.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_best65.txt",
+  "sha256": "cbce6919e8446b7f1ea3265289497d1ad30e3447038df8451fd15f971a19a098",
+  "bytes": 1899
+ },
+ "v13/E3_joint_modes/log_joint_best_172.20.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_best_172.20.txt",
+  "sha256": "ddc8cffc079784758689fdcfac41c0d5a409292f78f70ca19d8dc5760f654303",
+  "bytes": 9589
+ },
+ "v13/E3_joint_modes/log_joint_best_172.60.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_best_172.60.txt",
+  "sha256": "e17d1c968395bc9de82dcf5ffd652e6fa3326bf884fcb3446c13fca3ac8ac7a1",
+  "bytes": 18818
+ },
+ "v13/E3_joint_modes/log_joint_best_172.60_b.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_best_172.60_b.txt",
+  "sha256": "866a8a7fe008066b109c4374b8b1afc5fd1c1691d646db731ce029d2261b8d4a",
+  "bytes": 1805
+ },
+ "v13/E3_joint_modes/log_joint_best_172.96.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_best_172.96.txt",
+  "sha256": "3e43017eabc15e6483cb413dc46f34abb26f79e06864d014969938a2bea8b5bf",
+  "bytes": 9582
+ },
+ "v13/E3_joint_modes/log_joint_bestmad.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_bestmad.txt",
+  "sha256": "07a25aa51ece476c403b4a6f52fbf6a049d067e981f871a4a09ad597f467ad11",
+  "bytes": 1872
+ },
+ "v13/E3_joint_modes/log_joint_mad.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_mad.txt",
+  "sha256": "6e12c114ee526c238b5407bc679483919e627c00ce9107b8cfca9570b2cd5855",
+  "bytes": 4481
+ },
+ "v13/E3_joint_modes/log_joint_main.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_main.txt",
+  "sha256": "85027df8eb89ae15f0cb3b47a984622c961e95ee024ac9b4a148e9972872793e",
+  "bytes": 4140
+ },
+ "v13/E3_joint_modes/log_joint_sw65.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_sw65.txt",
+  "sha256": "899e301076e3dfb427ccd99fab4dd00862ce5a9a2c91703d90fe4fdbab660e6d",
+  "bytes": 2306
+ },
+ "v13/E3_joint_modes/log_joint_um.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_joint_um.txt",
+  "sha256": "23725d462a71cb52a71f8917755bbdda25c869db0b86d5c885cc1e730241f5dc",
+  "bytes": 2763
+ },
+ "v13/E3_joint_modes/log_maxfield_deep.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_maxfield_deep.txt",
+  "sha256": "b7a3eb6b12d72ff6740fca8de20ca2a9bd26a95234b6eb26bf80ed1d2729bae1",
+  "bytes": 475
+ },
+ "v13/E3_joint_modes/log_maxfield_main.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_maxfield_main.txt",
+  "sha256": "d35b31d21f7542556dfd23947887b3744b32f2b226038c11d16b55075ed7eefd",
+  "bytes": 783
+ },
+ "v13/E3_joint_modes/log_modes.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_modes.txt",
+  "sha256": "e9282914f750409f703f6b64c0647b4448a97c9b95cdbcf5f00c51daf884facf",
+  "bytes": 2443
+ },
+ "v13/E3_joint_modes/log_quantum_A.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_quantum_A.txt",
+  "sha256": "f0ab2319d97708a4811d1cd1ad8a7b95ac567cf48b54bd1ff282d1a1517f5353",
+  "bytes": 1421
+ },
+ "v13/E3_joint_modes/log_quantum_B.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_quantum_B.txt",
+  "sha256": "0cd1c2a91d776d97ca4c4439441bb3bb30e2d0bcab1370e260e9c6d03bf4492d",
+  "bytes": 1150
+ },
+ "v13/E3_joint_modes/log_quantum_C.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_quantum_C.txt",
+  "sha256": "ef8418a396491a6c6785a4162737fd96143f4014d6d8c6ad915b5c6949f01a10",
+  "bytes": 1138
+ },
+ "v13/E3_joint_modes/log_quantum_D.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_quantum_D.txt",
+  "sha256": "cace92389ba91968545fad54512255a76a58a91697fca167799c9665fa8be953",
+  "bytes": 1150
+ },
+ "v13/E3_joint_modes/log_summary.txt": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/log_summary.txt",
+  "sha256": "2a79bf5b16a43419dc9a1df14d4fb917857137bdb31cfc31218d2ad71b62f72b",
+  "bytes": 13213
+ },
+ "v13/E3_joint_modes/maxfield_deep.npz": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/maxfield_deep.npz",
+  "sha256": "7cf961a3b6f46d5df1ee8009a06bad140d5eea5273d4abff18e7fd62977d64f5",
+  "bytes": 4320
+ },
+ "v13/E3_joint_modes/maxfield_main.npz": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/maxfield_main.npz",
+  "sha256": "aed9542c2e07c9f2379f67bf2e5a2949210e9c366f747bd2afde94b58acbff17",
+  "bytes": 62048
+ },
+ "v13/E3_joint_modes/modes_tables.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/modes_tables.json",
+  "sha256": "1f610c2d3f8810dc7d393ae7136d258f6383c94ede8046756876fe37ed8217b6",
+  "bytes": 11345
+ },
+ "v13/E3_joint_modes/obsfrac.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/obsfrac.json",
+  "sha256": "913dab8f21e902106c18a4a8e12c1abe012108388165b2a31e8ec7eedc5780df",
+  "bytes": 1206
+ },
+ "v13/E3_joint_modes/rgcheck.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/rgcheck.json",
+  "sha256": "26a5c6bec45d1580e05e6669a613ee49af2e80f7cdd054b3f5b4a78a8ff152c8",
+  "bytes": 1807
+ },
+ "v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin0.10.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/shell_factors_mt172.60_xi0.0700_cwin0.10.json",
+  "sha256": "9e5576979d8a8665de94178f39a77a734ceab5e01ff8e9547eaa2937e8f51fa7",
+  "bytes": 1465
+ },
+ "v13/E3_joint_modes/shell_factors_mt172.60_xi0.0700_cwin1.50.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/shell_factors_mt172.60_xi0.0700_cwin1.50.json",
+  "sha256": "2c2cf6cff4fc9f679e8bc5dba8afa3d0f022bfa9dc17b6cf0f967d275d66d09b",
+  "bytes": 1426
+ },
+ "v13/E3_joint_modes/tables_zero_vs_modes.json": {
+  "source": "04_calculations/results/20261201_restructure/E3_joint_modes_fable/tables_zero_vs_modes.json",
+  "sha256": "04b6260bfa34e75dd538fb144976fc7469a86f6addbdd05db9f4a490fa5726c7",
+  "bytes": 11917
+ }
+}

@@ -1,29 +1,34 @@
-"""PRD figure prd_nonlinear_survival (Sec. VIII B and D, label fig:s-survival; new in v12) - one conclusion: classical
-nonlinearity ends the shape once the outgoing deformation is large, so 99% of the trajectories survive only up to
-s_99 ~ 2.8-2.95 times the natural amplitude, and a state real at t_x keeps the shape on both branches with 99% (90%)
-probability only for h|t_x| < 0.237 (0.355); the A_s-calibrated plateau history changes no fate.
+# PROVENANCE: 04_calculations/code/20261201_restructure/figures/fig_prd_nonlinear_survival.py (copied 2026-12-01 for package version 1.3.0; path substitutions in PACKAGE_PATCHES.json)
+# v13 (2026-12-01): rebuilt from 08_release/casimir-cosmology/figures/fig_prd_nonlinear_survival.py. Changes: wording
+# ("instant of time symmetry", "never time-symmetric"); panel (b) adds the state-independent bound
+# B = (1 + sqrt(lambda_0))/2 for the survival region enlarged by 5% with its 99% and 90% crossings; new panel (c) the
+# survival region D in the plane of the outgoing aspect amplitudes with the floor circles. Two-column layout.
+"""PRD figure prd_nonlinear_survival (Sec. IV, label fig:s-survival).
 
-(a) Survival vs the amplitude factor s of the natural turning-point state (f0 = 0.30): production runs C142 (N = 256)
-    and C153 run02 (N = 2048), independent implementation R16/T19 (N = 2048), the same draws on the plateau history
-    (C160, fates identical), next order (kappa_E = 18.0; C153), free fields (f0 = 0; C142 N = 128 and the 2048 v11
-    draws at s = 1). Top axis: outgoing linear aspect amplitude sigma_lin = s * sigma_lin(1). Band: s_99 from run02
-    (log-linear interpolation) to T19 (quantile of the critical amplification); tick: s_50 (T19).
-(b) Two-branch survival S2 of the optimal real Gaussian vs the moment of reality h|t_x|: C153 run01 (N = 256-512) and
-    run02 (N = 2048), the blind check R16/V4 (N = 2048), states real at t_x < 0 on the plateau history (C160), and the
-    never-real mirror pairs (C153, 1.2 and 2 times the minimum width) at the right; thresholds t_* for 99%, 90%
-    (interpolated as in D125 run02 note a) and 50%.
-Error bars: Wilson 95% intervals as archived. Data: C142_summary.json, C153_summary.json, C153_run02_summary.json,
-D114_own.json (T19), C160_summary.json, BLIND_RESULTS.json (V4), fossil_draws_R5_hi.csv.
+(a) Survival vs the amplitude factor s of the natural turning-point state (f0 = 0.30), unchanged from v12: production
+    runs C142 (N = 256) and C153 run02 (N = 2048), independent implementation T19 (N = 2048), plateau history (C160),
+    next order, free fields; top axis sigma_lin = s * sigma_lin(1); band s_99; tick s_50.
+(b) Two-branch survival S2 of the optimal time-symmetric Gaussian vs the instant of time symmetry h|t_x| (as v12),
+    plus the bound P(X in 1.05 D) <= B = (1 + sqrt(lambda_0(G/1.05^2)))/2 valid for every time-symmetric state
+    (E2: B(G) table of results.json "B_table", log-linear in G as in cd_analysis.py; G(h|t_x|) from C_B_vs_tx.csv),
+    with its 99% and 90% crossings (0.306, 0.411 = results.json C_thresholds "*_D_x1.05").
+(c) Survival region D in the plane (beta_{d,+}, beta_{d2,+}) of the outgoing aspect amplitudes (E2 fate map, 48
+    directions plus the cusp refinement, results.json A.theta_all_deg / a_crit_all; the 48 directions equal
+    A_fatemap.csv), with circles of radius 1 and 3 sigma_floor (sigma_floor = 0.104, Table of the paper).
+Data: ./data/shape (as v12) and ./data/E2 (copied from 04_calculations/results/20261201_restructure/E2_survival_bound).
 """
 from __future__ import annotations
 
+import csv
 import sys
 
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.patches import Circle, Polygon
 
 import style_v12 as st
 import _helpers_shape as hs
+from _out_v13 import publish
 
 st.use()
 C142 = st.load_json("shape/C142_summary.json")
@@ -33,11 +38,17 @@ T19 = st.load_json("shape/D114_own.json")
 C160 = st.load_json("shape/C160_summary.json")
 V4 = st.load_json("shape/BLIND_RESULTS.json")
 HI = st.load_csv("shape/fossil_draws_R5_hi.csv")
+E2 = st.load_json("shape/E2/results.json")  # package: data/shape/E2
+CB = st.load_csv("shape/E2/C_B_vs_tx.csv")
+FM = st.load_csv("shape/E2/A_fatemap.csv")
 
-fig, (a, b) = plt.subplots(2, 1, figsize=(st.SINGLE, 4.6), gridspec_kw={"hspace": 0.42})
+fig = plt.figure(figsize=(st.DOUBLE, 2.45))
+gs = fig.add_gridspec(1, 3, width_ratios=[1.0, 1.13, 0.93], wspace=0.34, left=0.06, right=0.99, bottom=0.165,
+                      top=0.85)
+a, b, c = (fig.add_subplot(gs[k]) for k in range(3))
 EB = dict(fmt="none", elinewidth=0.6, capsize=0, zorder=3)
 
-# (a) survival vs amplitude factor s --------------------------------------------------------------------------------
+# (a) survival vs amplitude factor s (unchanged) ---------------------------------------------------------------------
 sets = C142["sets"]
 s_pr = np.array([1, 2, 3, 4, 5, 7, 10, 20, 40])
 pr = [sets[f"amp_s{s}"] for s in s_pr]
@@ -83,9 +94,10 @@ a.axvspan(s99_lo, s99_hi, color=st.AQUA_FILL, lw=0, zorder=0)
 a.axhline(0.99, color=st.MUTED, lw=0.5, ls=(0, (3, 2)), zorder=1)
 a.axhline(0.5, color=st.MUTED, lw=0.5, ls=(0, (3, 2)), zorder=1)
 a.plot([s50, s50], [0.0, 0.5], color=st.MUTED, lw=0.6, zorder=1)
-a.text(s99_hi * 1.04, 0.62, rf"$s_{{99}}\simeq{s99_lo:.1f}$" + "–" + f"{s99_hi:.2f}", fontsize=7,
-       color=st.INK2, ha="left", va="center")
-a.text(s50 * 1.05, 0.06, rf"$s_{{50}}={s50:.1f}$", fontsize=7, color=st.INK2, ha="left", va="bottom")
+a.text(1.0, 0.60, rf"$s_{{99}}\simeq$" + "\n" + f"{s99_lo:.1f}–{s99_hi:.2f}", fontsize=7,
+       color=st.INK2, ha="left", va="center", linespacing=1.1)
+a.annotate(rf"$s_{{50}}={s50:.1f}$", (s50, 0.5), xytext=(11.0, 0.545), fontsize=7, color=st.INK2, ha="left",
+           va="center", arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=1, shrinkB=0))
 a.text(45, 0.975, "99%", fontsize=7, color=st.MUTED, ha="right", va="top")
 a.text(45, 0.475, "50%", fontsize=7, color=st.MUTED, ha="right", va="top")
 a.annotate("free fields", (10, fr[10]), xytext=(14, 0.84), fontsize=7, color=st.INK2, ha="left", va="center",
@@ -114,7 +126,7 @@ top.xaxis.set_minor_formatter(lambda v, p: "")
 top.set_xlabel(r"outgoing linear amplitude $\sigma_{\rm lin}$", labelpad=3)
 st.panel_label(a, "(a)", x=0.03, y=0.82)
 
-# (b) two-branch survival vs moment of reality ---------------------------------------------------------------------
+# (b) two-branch survival vs instant of time symmetry -----------------------------------------------------------------
 grid = C153["A1_conditional_theorem"]["grid"]
 t1 = np.array([g["tau"] for g in grid])
 p1 = np.array([g["two_branch"] for g in grid])
@@ -138,43 +150,113 @@ t_pl = {"pl_r1_tx-0.5": 0.5, "pl_r1_tx-1.0": 1.0, "pl_r1_txF": 0.5 * np.arcsinh(
 for k, x in t_pl.items():
     assert pl[k]["n_flips"] == 0
     b.plot([x], [pl[k]["frac"]], "+", ms=7, mew=1.0, color=st.INK2, zorder=6)
-# thresholds
+
+# state-independent bound for the region enlarged by 5%: B(G / 1.05^2), B(G) log-linear in G (cd_analysis.py)
+BT = sorted(E2["B_table"], key=lambda r: r["G"])
+lnG = np.log([r["G"] for r in BT])
+Bv = np.array([r["B"] for r in BT])
+
+
+def B_of_G(g):
+    return np.interp(np.log(np.maximum(g, 1.0)), lnG, Bv)
+
+
+t_cb = np.array([float(r["h_tx"]) for r in CB])
+G_cb = np.array([float(r["G"]) for r in CB])
+hs.check("E2 B(G) table vs C_B_vs_tx (region D)", float(np.max(np.abs(B_of_G(G_cb) - [float(r["B"]) for r in CB])))
+         + 1.0, 1.0, 1e-6)
+B105 = B_of_G(G_cb / 1.05 ** 2)
+thr = E2["C_thresholds"]
+tb99, tb90 = thr["0.99_D_x1.05"]["tx"], thr["0.9_D_x1.05"]["tx"]
+for tq, lev in ((tb99, 0.99), (tb90, 0.90)):            # crossings of the drawn curve agree with the archived roots
+    hs.check(f"bound crossing {lev}", float(np.interp(-lev, -B105, t_cb)), tq, 5e-3)
+assert round(tb99, 2) == 0.31 and round(tb90, 2) == 0.41
+XB = 1.15                                               # the bound is drawn up to the break before the infinity column
+kb = t_cb <= XB
+BCOL, BLS = st.INK2, (0, (5, 1.6))
+b.plot(t_cb[kb], B105[kb], color=BCOL, lw=1.3, ls=BLS, zorder=2)
+
+# thresholds: Gaussian (aqua, solid) and bound (grey, dashed)
 t99 = R02["lo_t"]["t_star_linear_interp"]["0.99"]["central"]
 n35 = next(r for r in rr if abs(r["tau"] - 0.35) < 1e-9)["A"]["p"]
 n40 = next(g for g in grid if abs(g["tau"] - 0.40) < 1e-9)["two_branch"]
 t90 = 0.35 + (n35 - 0.9) / (n35 - n40) * 0.05
 t50 = C153["A1_conditional_theorem"]["t_star_two_branch"]["0.5"]["central"]
+YB = 0.42                                               # bound crossings: dashed drops ending above their labels
+for tv_, lev in ((tb99, 0.99), (tb90, 0.9)):
+    b.plot([tv_, tv_], [YB, lev], color=BCOL, lw=0.7, ls=(0, (2.5, 1.5)), zorder=1)
+    b.plot([0, tv_], [lev, lev], color=st.MUTED, lw=0.5, ls=(0, (3, 2)), zorder=1)
 for tv_, lev in ((t99, 0.99), (t90, 0.9), (t50, 0.5)):
     b.plot([tv_, tv_], [-0.02, lev], color=st.AQUA, lw=0.8, zorder=1)
     b.plot([0, tv_], [lev, lev], color=st.AQUA, lw=0.6, ls=(0, (3, 2)), zorder=1)
-b.text(t99 - 0.012, 0.05, f"{t99:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="right", va="bottom")
-b.text(t90 + 0.012, 0.05, f"{t90:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="left", va="bottom")
-b.text(t50 + 0.012, 0.05, f"{t50:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="left", va="bottom")
-# never-real mirror pairs (the |t_x| -> infinity limit), drawn at a separate abscissa
+b.text(t99 - 0.012, 0.03, f"{t99:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="right", va="bottom")
+b.text(t90 + 0.012, 0.03, f"{t90:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="left", va="bottom")
+b.text(t50 + 0.012, 0.03, f"{t50:.3f}", rotation=90, fontsize=7, color=st.INK2, ha="left", va="bottom")
+for tv_ in (tb99, tb90):
+    b.text(tv_, YB - 0.015, f"{tv_:.2f}", rotation=90, fontsize=7, color=st.INK2, ha="center", va="top")
+xb = 0.86
+b.annotate("bound for any\ntime-symmetric state", (xb, float(np.interp(xb, t_cb, B105))), xytext=(0.80, 0.80),
+           fontsize=7, color=st.INK2, ha="center", va="bottom", linespacing=1.05,
+           arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=1, shrinkB=1.5))
+# never time-symmetric mirror pairs (the |t_x| -> infinity limit), drawn at a separate abscissa
 XNR = 1.27
 for k, r in enumerate(C153["A2_never_real"]["never_real_pair_NL"]):
     tb = r["two_branch"]
     x = XNR + (k - 0.5) * 0.035
     hs.errbar(b, [x], [tb["p"]], [tb["wilson95"][0]], [tb["wilson95"][1]], ecolor=st.INK, **EB)
     b.plot([x], [tb["p"]], "v", ms=3.6, color=st.INK, zorder=5)
-b.text(XNR - 0.015, 0.13, "never\nreal", fontsize=7, color=st.INK2, ha="center", va="bottom", linespacing=1.0)
+b.text(XNR, 0.17, "never time-symmetric", rotation=90, fontsize=7, color=st.INK2, ha="center", va="bottom")
 b.axvline(1.17, color=st.HAIR, lw=0.6, ls=(0, (2, 2)))
 b.set_xlim(0.0, 1.33)
 b.set_ylim(-0.02, 1.04)
 b.set_xticks([0, 0.25, 0.5, 0.75, 1.0, XNR])
 b.set_xticklabels(["0", "0.25", "0.5", "0.75", "1", r"$\infty$"])
-b.set_xlabel(r"moment of reality $h|t_x|$")
+b.set_xlabel(r"instant of time symmetry $h|t_x|$")
 b.set_ylabel(r"two-branch survival $S_2$")
-h = [b.plot([], [], "o", ms=3.4, mfc=st.SURFACE, mec=st.ORANGE, mew=0.9, label="256–512 draws")[0],
-     b.plot([], [], "s", ms=3.4, color=st.ORANGE, label="2048 draws")[0],
-     b.plot([], [], color=st.INK, lw=0.8, label="independent\nimplementation")[0],
-     b.plot([], [], "+", ms=7, mew=1.0, color=st.INK2, label="plateau background")[0]]
-b.legend(handles=h, loc="upper right", bbox_to_anchor=(0.86, 1.0), fontsize=7, handlelength=1.3,
-         handletextpad=0.4, borderaxespad=0.3, labelspacing=0.3)
+# symbols as in (a) (open circles: 256-512 draws here; line: independent implementation), defined in the caption
 st.panel_label(b, "(b)", x=0.03, y=0.13)
 
+# (c) survival region D in the aspect plane -----------------------------------------------------------------------
+A = E2["A"]
+th_all = np.radians(A["theta_all_deg"])
+a_all = np.array(A["a_crit_all"])
+fm = {round(float(r["theta_deg_from_plus_d"]), 2): float(r["a_crit"]) for r in FM}
+for th, ac in zip(A["theta_all_deg"], a_all):           # the 48 bisected directions are those of A_fatemap.csv
+    if round(th, 2) in fm:
+        hs.check(f"a_crit({th:.1f})", ac, fm[round(th, 2)], 1e-6)
+o = np.argsort(th_all)
+th_all, a_all = th_all[o], a_all[o]
+xy = np.c_[a_all * np.cos(th_all), a_all * np.sin(th_all)]
+area = 0.5 * abs(np.sum(xy[:, 0] * np.roll(xy[:, 1], -1) - np.roll(xy[:, 0], -1) * xy[:, 1]))
+hs.check("area of D (polygon) vs E2", area, A["area_main_linear_refined"], 2e-2)
+c.add_patch(Polygon(xy, closed=True, fc=st.AQUA_FILL, ec=st.AQUA, lw=0.9, zorder=2))
+SF = 0.104                                              # sigma_floor per aspect mode (paper value)
+for deg in (90, 210, 330, 30, 150, 270):                # directions of the extrema (threefold symmetry)
+    r_ = float(np.interp(np.radians(deg), th_all, a_all, period=2 * np.pi))
+    ls = (0, (1, 1.2)) if deg in (90, 210, 330) else (0, (3, 1.6))
+    c.plot([0, r_ * np.cos(np.radians(deg))], [0, r_ * np.sin(np.radians(deg))], color=st.INK2, lw=0.5, ls=ls,
+           zorder=3)
+for k in (1, 3):
+    c.add_patch(Circle((0, 0), k * SF, fill=False, ec=st.INK, lw=0.7, zorder=4))
+c.annotate("one cycle shrinks", (0, 0.80), xytext=(0, 1.17), fontsize=7, color=st.INK2, ha="center", va="bottom",
+           arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=1, shrinkB=0.5))
+c.text(0.22, -2.42, "one cycle grows", fontsize=7, color=st.INK2, ha="left", va="center")
+c.annotate(r"$1\sigma_{\rm floor}$, $3\sigma_{\rm floor}$", (-3 * SF * 0.707, -3 * SF * 0.707), xytext=(-2.28, -1.75),
+           fontsize=7, color=st.INK2, ha="left", va="center",
+           arrowprops=dict(arrowstyle="-", lw=0.5, color=st.INK2, shrinkA=1, shrinkB=0.5))
+c.text(0.62, 0.04, r"$D$", fontsize=8.5, color=st.INK, ha="center", va="center", zorder=5)
+c.set_xlim(-2.35, 2.35)
+c.set_ylim(-2.75, 1.65)
+c.set_aspect("equal", adjustable="box", anchor="S")
+c.set_xticks([-2, -1, 0, 1, 2])
+c.set_yticks([-2, -1, 0, 1])
+c.set_xlabel(r"$\beta_{d,+}$")
+c.set_ylabel(r"$\beta_{d2,+}$", labelpad=1)
+st.panel_label(c, "(c)", x=0.04, y=0.115)
+
 print(f"s99 band {s99_lo:.3f}-{s99_hi:.3f}, s50 {s50:.2f}, sigma_lin(1) {sig1:.4f}; t99 {t99:.4f} t90 {t90:.4f} "
-      f"t50 {t50:.4f}; free s=1 {fr[1]:.4f} ({len(HI)} draws)")
+      f"t50 {t50:.4f}; bound(1.05 D) t99 {tb99:.4f} t90 {tb90:.4f}; area D {area:.3f}; free s=1 {fr[1]:.4f}")
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    print(st.save(fig, "prd_nonlinear_survival", width=st.SINGLE, papers=("prd",)))
+    print(st.save(fig, "prd_nonlinear_survival", width=st.DOUBLE, papers=()))
+    print(publish("prd_nonlinear_survival"))

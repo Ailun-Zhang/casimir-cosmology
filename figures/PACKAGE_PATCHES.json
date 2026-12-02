@@ -1,0 +1,88 @@
+{
+ "built_utc": "2026-12-02T00:05:15Z",
+ "note": "Figure scripts copied from the research tree in package version 1.3.0 (earlier figure scripts were written for the package; see their PROVENANCE lines). Only the listed substitutions; plotting code unchanged. The single-column figures of the December 2026 papers (fig_prl_v13_singles.py, fig_prd_v13_singles.py, fig_prd_v13_xi.py) were added on 2026-12-02T04:36:30Z.",
+ "files": {
+  "fig_prd_turning_state.py": {
+   "source": "04_calculations/code/20261201_restructure/figures/fig_prd_turning_state.py",
+   "source_sha256": "00568e82f60d9f18778d601b0ae9a254f3c622090743973cb4033a554adaa0dd",
+   "copy_sha256": "c998667331d23647905dc0cffc73092774ec58905fb32c9cbb3f4468d6c94741",
+   "substitutions": []
+  },
+  "fig_prd_nonlinear_survival.py": {
+   "source": "04_calculations/code/20261201_restructure/figures/fig_prd_nonlinear_survival.py",
+   "source_sha256": "94bdac9e1fdf901c841ef1b5f6cbaf4804a008edcff9eb4cf92398681d1560ba",
+   "copy_sha256": "d87fa45c72544f98914f4fdf97d07c8d957b56389f6886e8c7dc0c6faf7f1909",
+   "substitutions": [
+    {
+     "line": 40,
+     "old": "E2 = st.load_json(\"E2/results.json\")",
+     "new": "E2 = st.load_json(\"shape/E2/results.json\")  # package: data/shape/E2"
+    },
+    {
+     "line": 41,
+     "old": "CB = st.load_csv(\"E2/C_B_vs_tx.csv\")",
+     "new": "CB = st.load_csv(\"shape/E2/C_B_vs_tx.csv\")"
+    },
+    {
+     "line": 42,
+     "old": "FM = st.load_csv(\"E2/A_fatemap.csv\")",
+     "new": "FM = st.load_csv(\"shape/E2/A_fatemap.csv\")"
+    }
+   ]
+  },
+  "fig_prl_fig1_story.py": {
+   "source": "04_calculations/code/20261201_restructure/figures/fig_prl_fig1_story.py",
+   "source_sha256": "0803b408d743311bfa57b67df580831c1d79e2faaf9553ea82d5ca15aa6b0985",
+   "copy_sha256": "2434e41f636749feba3ea240e50e9e357295d209008cfd36c7306f6f26413c5f",
+   "substitutions": [
+    {
+     "line": 39,
+     "old": "PDF_DIR = ROOT / \"06_paper_draft\" / \"versions\" / \"v13\" / \"PRL\" / \"figures\"\n",
+     "new": "PDF_DIR = S.OUT  # package: figures/out\n"
+    },
+    {
+     "line": 40,
+     "old": "PNG_DIR = ROOT / \"00_HANDOFF\" / \"20261201_Claude_Restructure\" / \"drafts\"\n",
+     "new": "PNG_DIR = S.OUT  # package: figures/out\n"
+    },
+    {
+     "line": 42,
+     "old": "DATA = HERE / \"data\"\n",
+     "new": "DATA = HERE / \"data\" / \"higgs\" / \"prl_fig1_story\"  # package: data of this figure\n"
+    }
+   ],
+   "recopied_utc": "2026-12-02T03:44:06Z",
+   "note": "recopied in phase 2b (2026-12-02): the research-tree script changed its axis labels after the first copy; the same three substitutions"
+  },
+  "_out_v13.py": {
+   "source": "04_calculations/code/20261201_restructure/figures/_out_v13.py",
+   "source_sha256": "add59b66da9e172ef73f01f2f15d59e2c49ed00cc1be25798882e171fedee7e6",
+   "copy_sha256": "36e3f3d03730609bbe7e91ca54f583d599ea14c23047180ce7a29c61e9b835f5",
+   "note": "replaced by a package stand-in whose publish() does nothing (figures stay in ./out)"
+  },
+  "fig_prl_v13_singles.py": {
+   "source": "04_calculations/code/20261201_restructure/figures_single/fig_prl_v13_singles.py",
+   "source_sha256": "36d266c5bad2d8fc48c245c04026f2157118592ae468319ebc8b0413e1f511b6",
+   "copy_sha256": "de57759b6f4756a0f314e37c27c767a00b0c5c91f77a8599bbea2fe0c58db1b2",
+   "substitutions": []
+  },
+  "fig_prd_v13_singles.py": {
+   "source": "04_calculations/code/20261201_restructure/figures_single/fig_prd_v13_singles.py",
+   "source_sha256": "5fa73edc138646a3d9c211335baca43960bb7befa4ed6e4196f89ea1f22745d4",
+   "copy_sha256": "daa38d3633a87516b6cdfc9ca18cabe1839d74fc30814b669b042b7032f20446",
+   "substitutions": []
+  },
+  "fig_prd_v13_xi.py": {
+   "source": "04_calculations/code/20261201_restructure/figures_single/fig_prd_v13_xi.py",
+   "source_sha256": "f6bed9cbe51efcafcdbe7946b70dd0b04e6f44401a1fac81d5d21e3f4021e25b",
+   "copy_sha256": "773fcb3550a5da4f73a910b93a9c0e3e7c00cf7d507ac8a5186ff84f421e37d8",
+   "substitutions": [
+    {
+     "line": 27,
+     "old": "E5 = HERE.parents[3] / \"04_calculations\" / \"results\" / \"20261201_restructure\" / \"E5_scope\" / \"results.json\"\n",
+     "new": "E5 = HERE.parent / \"higgs\" / \"15_scope\" / \"expected\" / \"v13\" / \"E5_scope\" / \"results.json\"  # package: archived copy in higgs/15_scope\n"
+    }
+   ]
+  }
+ }
+}

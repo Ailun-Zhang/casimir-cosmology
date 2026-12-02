@@ -4,7 +4,7 @@
   {
    "id": "C141_text",
    "what": "C141 SymPy output identical to the archive",
-   "paper": "PRD App. E 2 (TS-05)",
+   "paper": "PRD App. C 2 (TS-05)",
    "computed": {
     "file": "WORK:checks/C141_textcheck.json",
     "key": "n_diff_lines"
@@ -18,7 +18,7 @@
   {
    "id": "C160_moyal",
    "what": "SM Moyal coefficients and relative corrections",
-   "paper": "PRD Sec. VII E (FOS-08..11)",
+   "paper": "PRD Sec. IV E (FOS-08..11)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/moyal/C160_moyal.json"
@@ -59,7 +59,7 @@
   {
    "id": "moyal_aspect",
    "what": "Moyal correction, aspect variance = -2.03e-4",
-   "paper": "PRD Sec. VII E (FOS-08)",
+   "paper": "PRD Sec. IV E (FOS-08)",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/moyal/C160_moyal.json",
     "key": "SM/xi030/rows/0/rel/a_Heff/aspect"
@@ -74,7 +74,7 @@
   {
    "id": "C160_moyal_1d",
    "what": "exact one-mode quantum vs TWA",
-   "paper": "PRD App. E 2 (FOS-13 analogue)",
+   "paper": "PRD App. C 2 (FOS-13 analogue)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/moyal/C160_moyal_1d.json"
@@ -118,7 +118,7 @@
   {
    "id": "C160_shear",
    "what": "shear criterion with quantum volume",
-   "paper": "PRD App. E 2 (NL-17)",
+   "paper": "PRD App. C 2 (NL-17)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/shear/C160_shear_wdw.json"
@@ -159,7 +159,7 @@
   {
    "id": "C160_b1_zs0",
    "what": "B1 WDW z_s = 0 set",
-   "paper": "PRD App. E 2 (TS-03, TS-04)",
+   "paper": "PRD App. C 2 (TS-03, TS-04)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/C160_b1_wdw_zs0.json"
@@ -245,7 +245,7 @@
   {
    "id": "b1_quick_A_Ai_real@100",
    "what": "B1 WDW case A_Ai_real@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -285,7 +285,7 @@
   {
    "id": "b1_quick_A_sep_control@100",
    "what": "B1 WDW case A_sep_control@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -325,7 +325,7 @@
   {
    "id": "b1_quick_B1_Ai_chi0_plus_Bi_h1_eps1@100",
    "what": "B1 WDW case B1_Ai_chi0_plus_Bi_h1_eps1@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -365,7 +365,7 @@
   {
    "id": "b1_quick_A_Ai_real@2282.49",
    "what": "B1 WDW case A_Ai_real@2282.49 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -405,7 +405,7 @@
   {
    "id": "b1_full_A_Ai_real@100",
    "what": "B1 WDW case A_Ai_real@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -445,7 +445,7 @@
   {
    "id": "b1_full_A_Ai_real@300",
    "what": "B1 WDW case A_Ai_real@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -485,7 +485,7 @@
   {
    "id": "b1_full_A_Ai_real@1000",
    "what": "B1 WDW case A_Ai_real@1000 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -525,7 +525,7 @@
   {
    "id": "b1_full_A_Ai_real@2282.49",
    "what": "B1 WDW case A_Ai_real@2282.49 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -565,7 +565,7 @@
   {
    "id": "b1_full_A_sep_control@100",
    "what": "B1 WDW case A_sep_control@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -605,7 +605,7 @@
   {
    "id": "b1_full_B1_Ai_chi0_plus_Bi_h1_eps1@100",
    "what": "B1 WDW case B1_Ai_chi0_plus_Bi_h1_eps1@100 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -645,7 +645,7 @@
   {
    "id": "b1_full_A_sep_control@300",
    "what": "B1 WDW case A_sep_control@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -685,7 +685,7 @@
   {
    "id": "b1_full_B1_Ai_chi0_plus_Bi_h1_eps1@300",
    "what": "B1 WDW case B1_Ai_chi0_plus_Bi_h1_eps1@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -725,7 +725,7 @@
   {
    "id": "b1_full_A_sep_control@1000",
    "what": "B1 WDW case A_sep_control@1000 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -765,7 +765,7 @@
   {
    "id": "b1_full_B1_Ai_chi0_plus_Bi_h1_eps1@1000",
    "what": "B1 WDW case B1_Ai_chi0_plus_Bi_h1_eps1@1000 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -805,7 +805,7 @@
   {
    "id": "b1_full_A_Ai_real_zs5@300",
    "what": "B1 WDW case A_Ai_real_zs5@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -845,7 +845,7 @@
   {
    "id": "b1_full_A_Ai_real_nb512_bmax16@300",
    "what": "B1 WDW case A_Ai_real_nb512_bmax16@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -885,7 +885,7 @@
   {
    "id": "b1_full_A_Ai_real_nb512_bmax12@300",
    "what": "B1 WDW case A_Ai_real_nb512_bmax12@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -925,7 +925,7 @@
   {
    "id": "b1_full_A_Ai_real_quadratic@300",
    "what": "B1 WDW case A_Ai_real_quadratic@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -965,7 +965,7 @@
   {
    "id": "b1_full_B2_eps0.3@300",
    "what": "B1 WDW case B2_eps0.3@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",
@@ -1005,7 +1005,7 @@
   {
    "id": "b1_full_B3_Ai_plus_0.7Bi_same_chi0@300",
    "what": "B1 WDW case B3_Ai_plus_0.7Bi_same_chi0@300 (rows: D_re, D_sh, F_in, ...)",
-   "paper": "PRD Sec. VII D (sec:s-equivalent; TS-01/TS-02)",
+   "paper": "PRD Sec. IV D (sec:s-equivalent); report Sec. 15.5 (TS-01/TS-02)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r3/shape_tier2/run01/b1/b1_cases.json",

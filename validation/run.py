@@ -8,6 +8,10 @@ comparison with the main calculation.
 of this folder, each main number in the archived package outputs (or the report table named), difference within the
 pass criterion; (2) reruns report_checks/rep-A_checks.py and rep-A_checks_part2.py (about 2 s) and compares every
 number of their output with the archived output report_checks/expected/*.out.txt (relative 1e-9, absolute 1e-12).
+(3) from version 1.3.0: reruns size_independent/run.py (the second route to the size problem, about 25 s) and
+takes its result from its own checks.json; (4) from version 1.3.0: the Letter supplement interface
+(supplement_interface/check.py: on a fresh copy of prl_supplement/, its two setup scripts and make_numbers_c170.py
+against this package; a few seconds).
 The blind codes themselves are archived outputs: they are not rerun here (they need their own builds of mr, SMDR and
 TSIL and hours of DMC/hazard runs; see README.md).  Record: output/validation/run_<mode>.json; exit 1 on a failure.
 --record rewrites report_checks/expected/*.out.txt from a fresh run.
@@ -70,6 +74,33 @@ def main():
         print("%-4s %-22s %s (%.1f s)" % ("PASS" if good else "FAIL", n, why, dt))
         res["steps"].append(dict(step=n, rc=rc, seconds=dt, passed=good, detail=why))
         ok &= good
+    # version 1.3.0: the second route to the size problem is rerun (about 25 s) and checked by its own checks.json
+    t0 = time.time()
+    p = subprocess.run([sys.executable, "-B", os.path.join(HERE, "size_independent", "run.py"), "--" + mode],
+                       env=dict(os.environ, PYTHONIOENCODING="utf-8"), capture_output=True)
+    out = p.stdout.decode("utf-8", "replace")
+    tail = [ln for ln in out.splitlines() if "checks passed" in ln]
+    good = p.returncode == 0 and bool(tail) and tail[-1].split(":")[-1].split()[0].split("/")[0] == \
+        tail[-1].split(":")[-1].split()[0].split("/")[1]
+    print("%-4s %-22s %s (%.1f s)" % ("PASS" if good else "FAIL", "size_independent", tail[-1].strip() if tail else
+                                      "rc=%d" % p.returncode, time.time() - t0))
+    res["steps"].append(dict(step="size_independent", rc=p.returncode, seconds=round(time.time() - t0, 1), passed=good))
+    ok &= good
+    # version 1.3.0: the Letter supplement interface (the frozen arXiv copy of the Letter's Supplemental Material must
+    # keep working with this release: 28 modules, 24 archived E4 inputs, table1_rebuild.json; see its docstring)
+    t0 = time.time()
+    p = subprocess.run([sys.executable, "-B", os.path.join(HERE, "supplement_interface", "check.py")],
+                       env=dict(os.environ, PYTHONIOENCODING="utf-8"), capture_output=True)
+    out = p.stdout.decode("utf-8", "replace")
+    good = p.returncode == 0
+    for ln in out.splitlines():
+        if ln.startswith(("PASS", "FAIL")):
+            print("     " + ln)
+    print("%-4s %-22s %s (%.1f s)" % ("PASS" if good else "FAIL", "supplement_interface",
+                                      (out.strip().splitlines() or ["rc=%d" % p.returncode])[-1], time.time() - t0))
+    res["steps"].append(dict(step="supplement_interface", rc=p.returncode, seconds=round(time.time() - t0, 1),
+                             passed=good))
+    ok &= good
     res["all_pass"] = ok
     p = P.out("validation", "run_%s.json" % mode, mkdir=True)
     with open(p, "w", encoding="utf-8") as f:

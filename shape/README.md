@@ -1,7 +1,8 @@
 # shape/ — emptiness gate, quantum shape at the turn, fossil, nonlinear survival, spectra (DNEC v12)
 
-This chain reproduces PRD Secs. VI (`sec:gate`), VII (`sec:shape`, `sec:quantum`) and VIII A (spectra), App. E (`app:theorem`)
-and report Secs. 13 and 15 (gate, photon pairs, nonlinear survival): the quanta budget Σ|n| < 0.2666 (1−ξ) N_C ("about five" lowest
+This chain reproduces PRD Secs. II C (stationary shapes), III (`sec:gate`), IV (`sec:shape`, `sec:quantum`) and VI A (spectra),
+App. C (`app:theorem`, `app:v13-lp`) and report Secs. 13–16 (gate, photon pairs, entropy, nonlinear survival, survival
+bound, beginnings): the quanta budget Σ|n| < 0.2666 (1−ξ) N_C ("about five" lowest
 bosonic quanta), the reheating coupling 10⁹⁴, the latest natural preparation ≈ 7 e-folds before the turn, the
 closed-form floor σ_floor² = K(κ_E)/X (σ_E ≈ 0.104; 0.0934 at next order), the real-moment theorem and G(t_x), the
 conditional theorem t_*(99%) = 0.237/h and t_*(90%) ≈ 0.35/h, the survival thresholds s₉₉ ≈ 2.8–2.95, the plateau
@@ -16,10 +17,15 @@ shapelib/ ................ C60 Ewald + integrator, C76 (xi = 0.30 model), C142 (
 04_nonlinear_survival .... s50/s90/s99, R1 states, plateau background, next order            (C142, C160_plateau, C153 run02)
 05_moyal_wdw ............. SM Moyal, shear criterion with quantum volume, B1 WDW, B3 lemma     (C160, C141)
 06_primordial_spectra .... n_s, r                                                              (C64)
+07_entropy_bound ......... states and entropy below the emptiness bound                        (E0)
+08_survival_bound ........ region D of surviving outgoing shapes, bound for every time-symmetric state (E2; uses shapelib)
+09_shape_landscape ....... stationary shapes of the AAA Casimir energy (cube, BCC), holonomy    (E8)
+10_beginnings ............ time-symmetric beginnings off the stationary shapes, product solutions (E9; reads 08)
 ```
 Cross-chain inputs: the next-order κ_E comes from `casimir/03`; `02` stages the ensemble layer of `cmb/02` for
 `C153_summary.json`.  `_shape_paths.py` is the path shim (work tree `output/shape/<mode>`, mirror prefixes `r5/` R5
-2026-10-09, `fu/` follow-up 2026-10-11, `r1/ r2/ r3/` v12 research rounds 1–3 2026-10-13/14).
+2026-10-09, `fu/` follow-up 2026-10-11, `r1/ r2/ r3/` v12 research rounds 1–3 2026-10-13/14, `v13/` calculations of
+2026-12-01 added in version 1.3.0).
 `PACKAGE_PATCHES.json` lists every code change (paths, worker caps lifted, package note in docstrings). The one-off
 builder that assembled casimir/, shape/ and cmb/ from the research tree is not part of the release (it is not needed
 to run anything; its substitutions are recorded in each chain's `PACKAGE_PATCHES.json`).
@@ -53,7 +59,12 @@ python shape/04_nonlinear_survival/run.py --full --workers 15
 | 04 | 89 s | 1354 s (C142 6 656 + plateau 2 560 trajectories) | C142 ≈ 40 min (5 processes); plateau 1095 + 2443 s (2 processes) |
 | 05 | 10–16 min | 2483 s | Moyal 111 s, 1D 1057 s, shear 235 s, B1 z_s = 0 1106 s |
 | 06 | 1–6 min | 137 s | — |
-Full runs: 2026-10-15, `--workers 10`, concurrently with `cmb/01 --full` on 5 workers. Every recomputed trajectory
+| 07 | 1 s | 1 s | — |
+| 08 | 206 s | 1934 s (2 workers; about 1500 trajectories) | 37 CPU-min fate map on 4 processes + about 10 min eigenvalues |
+| 09 | 157 s | 2129 s (t1 588 s, t2b 1048 s, t4 324 s; shared machine) | t1 ~8 min, t2b ~6 min, t4 218 s |
+| 10 | 168 s | 273 s (3 workers) | about 14 CPU-min |
+Full runs: 2026-10-15, `--workers 10`, concurrently with `cmb/01 --full` on 5 workers (07–10: 2026-12-01, at most 4
+processes, quick runs in a fresh copy of the package). Every recomputed trajectory
 reproduces its archived record and every analysis its archived summary (tolerance 1e-9 relative); the full-mode
 comparisons exclude wall-time statistics (`runtime_mean_s`, `runtime_max_s`) and were re-evaluated from the full
 outputs once this rule was added (no recomputation; noted in VERIFY.json).
@@ -68,6 +79,10 @@ outputs once this rule was added (no recomputation; noted in VERIFY.json).
 | shape/04_nonlinear_survival | 13/13 | - | 9/9 |
 | shape/05_moyal_wdw | 9/9 | - | 23/23 |
 | shape/06_primordial_spectra | 5/5 | - | 5/5 |
+| shape/07_entropy_bound | 13/13 | - | 13/13 |
+| shape/08_survival_bound | 35/35 | - | 33/33 |
+| shape/09_shape_landscape | 14/14 | - | 18/18 |
+| shape/10_beginnings | 17/17 | - | 17/17 |
 <!-- VERIFY-SUMMARY-END -->
 
 ## Notation warnings

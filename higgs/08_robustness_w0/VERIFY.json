@@ -18,7 +18,7 @@
    {
     "id": "core_test_l0",
     "what": "scale-shifted solver at l = 0 reproduces the run02 base roots (dQ, rel. gamma ~1e-12)",
-    "paper": "PRD App. D 2 (method check)",
+    "paper": "PRD App. D 4 (method check)",
     "tol_abs": 1e-10,
     "tol_rel": null,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "post_tree",
     "what": "background sensitivities, (vi) inflation-scale item, slopes",
-    "paper": "PRD Sec. V D–F; PRL Table I (vi)",
+    "paper": "PRD Table IV, row 'Inflation scale'; report Sec. 11.3",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "w0_B3_tree",
     "what": "B3-rule w0(m_t) and critical masses with P = w0 P1",
-    "paper": "PRD Sec. V D, App. D 2 (w0 0.9945/0.9907/0.9852/0.9801)",
+    "paper": "PRD Sec. V B, Eq. eq:h-w0; report Sec. 9.4 (w0 0.9945/0.9907/0.9852/0.9801)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -86,7 +86,7 @@
    {
     "id": "input_dmc_tree",
     "what": "input sensitivities dm_c (vi range, r = 1e-4 tail, dlnI/dlam_b)",
-    "paper": "PRL Table I (vi) +-0.035/+-0.067/+-0.112",
+    "paper": "PRD Table IV, row 'Inflation scale' +-0.035/+-0.067/+-0.112",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -103,7 +103,7 @@
    {
     "id": "mc_w0_tree",
     "what": "m_c(w0) table and B3 critical masses 172.4819/172.9473/173.4076",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B, Eq. eq:h-w0; report Sec. 9.4",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -159,7 +159,7 @@
    {
     "id": "core_test_l0",
     "what": "scale-shifted solver at l = 0 reproduces the run02 base roots (dQ, rel. gamma ~1e-12)",
-    "paper": "PRD App. D 2 (method check)",
+    "paper": "PRD App. D 4 (method check)",
     "tol_abs": 1e-10,
     "tol_rel": null,
     "mode": "tree",
@@ -175,7 +175,7 @@
    {
     "id": "post_tree",
     "what": "background sensitivities, (vi) inflation-scale item, slopes",
-    "paper": "PRD Sec. V D–F; PRL Table I (vi)",
+    "paper": "PRD Table IV, row 'Inflation scale'; report Sec. 11.3",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -191,7 +191,7 @@
    {
     "id": "w0_B3_tree",
     "what": "B3-rule w0(m_t) and critical masses with P = w0 P1",
-    "paper": "PRD Sec. V D, App. D 2 (w0 0.9945/0.9907/0.9852/0.9801)",
+    "paper": "PRD Sec. V B, Eq. eq:h-w0; report Sec. 9.4 (w0 0.9945/0.9907/0.9852/0.9801)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -223,7 +223,7 @@
    {
     "id": "input_dmc_tree",
     "what": "input sensitivities dm_c (vi range, r = 1e-4 tail, dlnI/dlam_b)",
-    "paper": "PRL Table I (vi) +-0.035/+-0.067/+-0.112",
+    "paper": "PRD Table IV, row 'Inflation scale' +-0.035/+-0.067/+-0.112",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -239,7 +239,7 @@
    {
     "id": "mc_w0_tree",
     "what": "m_c(w0) table and B3 critical masses 172.4819/172.9473/173.4076",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B, Eq. eq:h-w0; report Sec. 9.4",
     "tol_abs": 1e-09,
     "tol_rel": 1e-07,
     "mode": "tree",
@@ -255,7 +255,7 @@
    {
     "id": "full_shard_D-0.3147_u2.5",
     "what": "one recomputed scale-shifted node shard (r-family)",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.4",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",

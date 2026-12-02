@@ -18,7 +18,7 @@
    {
     "id": "mc_P0.9",
     "what": "critical m_t^pole, P1 = 0.9, alpha_s = 0.1180",
-    "paper": "PRL Table I (172.50)",
+    "paper": "PRL 'Top-quark criterion' (172.50); PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -32,7 +32,7 @@
    {
     "id": "mc_P0.5",
     "what": "critical m_t^pole, P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL core sentence (172.96)",
+    "paper": "PRL Eq. (7) (172.96)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -46,7 +46,7 @@
    {
     "id": "mc_P0.1",
     "what": "critical m_t^pole, P1 = 0.1, alpha_s = 0.1180",
-    "paper": "PRL Table I (173.42)",
+    "paper": "PRL 'Top-quark criterion' (173.42); PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -60,7 +60,7 @@
    {
     "id": "mc_alpha_s_pm",
     "what": "critical m_t at alpha_s = 0.1171 and 0.1189",
-    "paper": "PRL Fig. 2(a) (172.156/172.611/173.069; 172.849/173.308/173.768)",
+    "paper": "PRL Fig. 3(a); report Sec. 8.6 (172.156/172.611/173.069; 172.849/173.308/173.768)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -77,7 +77,7 @@
    {
     "id": "lam_c_P0.5",
     "what": "lam_c(mu_b) hazard equivalent, P1 = 0.5",
-    "paper": "PRL headline (-0.0121)",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); PRD Eq. (36) (-0.0121)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -91,7 +91,7 @@
    {
     "id": "lam_c_all",
     "what": "lam_c(mu_b), P1 = 0.9/0.5/0.1",
-    "paper": "PRL (-0.0091/-0.0121/-0.0152)",
+    "paper": "PRL (about -0.012); report Sec. 9.2 (-0.0091/-0.0121/-0.0152)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "tree",
@@ -108,7 +108,7 @@
    {
     "id": "P1_172p60",
     "what": "P1(172.60)",
-    "paper": "PRL (0.843)",
+    "paper": "PRL (0.84)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -122,7 +122,7 @@
    {
     "id": "P1_172p52",
     "what": "P1(172.52) (ATLAS+CMS)",
-    "paper": "PRD Sec. V E–F (0.891)",
+    "paper": "report Sec. 10.4 (0.891)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -136,7 +136,7 @@
    {
     "id": "P1_grid_173p40",
     "what": "P1(173.4) from the hazard table (production integration of the node widths)",
-    "paper": "PRL Fig. 2(a) (0.1093)",
+    "paper": "PRL Fig. 3(a) (0.1093)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -150,7 +150,7 @@
    {
     "id": "independent_quadrature",
     "what": "max |m_c(adaptive quadrature of the same ln-gamma spline, PCHIP root) - m_c(production Simpson/spline)| over 9 values",
-    "paper": "numerical systematics (Table 1 'numerics' 0.002)",
+    "paper": "numerical systematics (PRD Table IV, zero-mode model row; 'numerics' 0.002)",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -192,7 +192,7 @@
    {
     "id": "mbar_run05",
     "what": "mbar_t(mbar_t) at the critical pole masses (4-loop QCD)",
-    "paper": "PRL Table I mbar form (162.73/163.16/163.60)",
+    "paper": "PRD Table IV mbar form (162.73/163.16/163.60); PRL Eq. (7) (163.16)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -209,7 +209,7 @@
    {
     "id": "conv_2D_direct_R14",
     "what": "convergence table: 2D direct (R14) P1 = 0.5 row",
-    "paper": "PRD Table V; report Table 19 (173.014)",
+    "paper": "report Table 19 (173.014)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -304,7 +304,7 @@
    {
     "id": "mc_P0.9",
     "what": "critical m_t^pole, P1 = 0.9, alpha_s = 0.1180",
-    "paper": "PRL Table I (172.50)",
+    "paper": "PRL 'Top-quark criterion' (172.50); PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -318,7 +318,7 @@
    {
     "id": "mc_P0.5",
     "what": "critical m_t^pole, P1 = 0.5, alpha_s = 0.1180",
-    "paper": "PRL core sentence (172.96)",
+    "paper": "PRL Eq. (7) (172.96)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -332,7 +332,7 @@
    {
     "id": "mc_P0.1",
     "what": "critical m_t^pole, P1 = 0.1, alpha_s = 0.1180",
-    "paper": "PRL Table I (173.42)",
+    "paper": "PRL 'Top-quark criterion' (173.42); PRD Table IV",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",
@@ -346,7 +346,7 @@
    {
     "id": "mc_alpha_s_pm",
     "what": "critical m_t at alpha_s = 0.1171 and 0.1189",
-    "paper": "PRL Fig. 2(a) (172.156/172.611/173.069; 172.849/173.308/173.768)",
+    "paper": "PRL Fig. 3(a); report Sec. 8.6 (172.156/172.611/173.069; 172.849/173.308/173.768)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "tree",
@@ -362,7 +362,7 @@
    {
     "id": "lam_c_P0.5",
     "what": "lam_c(mu_b) hazard equivalent, P1 = 0.5",
-    "paper": "PRL headline (-0.0121)",
+    "paper": "PRL 'Top-quark criterion' (about -0.012); PRD Eq. (36) (-0.0121)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -376,7 +376,7 @@
    {
     "id": "lam_c_all",
     "what": "lam_c(mu_b), P1 = 0.9/0.5/0.1",
-    "paper": "PRL (-0.0091/-0.0121/-0.0152)",
+    "paper": "PRL (about -0.012); report Sec. 9.2 (-0.0091/-0.0121/-0.0152)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "tree",
@@ -392,7 +392,7 @@
    {
     "id": "P1_172p60",
     "what": "P1(172.60)",
-    "paper": "PRL (0.843)",
+    "paper": "PRL (0.84)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -406,7 +406,7 @@
    {
     "id": "P1_172p52",
     "what": "P1(172.52) (ATLAS+CMS)",
-    "paper": "PRD Sec. V E–F (0.891)",
+    "paper": "report Sec. 10.4 (0.891)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "scalar",
@@ -420,7 +420,7 @@
    {
     "id": "P1_grid_173p40",
     "what": "P1(173.4) from the hazard table (production integration of the node widths)",
-    "paper": "PRL Fig. 2(a) (0.1093)",
+    "paper": "PRL Fig. 3(a) (0.1093)",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -434,7 +434,7 @@
    {
     "id": "independent_quadrature",
     "what": "max |m_c(adaptive quadrature of the same ln-gamma spline, PCHIP root) - m_c(production Simpson/spline)| over 9 values",
-    "paper": "numerical systematics (Table 1 'numerics' 0.002)",
+    "paper": "numerical systematics (PRD Table IV, zero-mode model row; 'numerics' 0.002)",
     "tol_abs": 1e-05,
     "tol_rel": null,
     "mode": "scalar",
@@ -476,7 +476,7 @@
    {
     "id": "mbar_run05",
     "what": "mbar_t(mbar_t) at the critical pole masses (4-loop QCD)",
-    "paper": "PRL Table I mbar form (162.73/163.16/163.60)",
+    "paper": "PRD Table IV mbar form (162.73/163.16/163.60); PRL Eq. (7) (163.16)",
     "tol_abs": 0.0001,
     "tol_rel": null,
     "mode": "tree",
@@ -492,7 +492,7 @@
    {
     "id": "conv_2D_direct_R14",
     "what": "convergence table: 2D direct (R14) P1 = 0.5 row",
-    "paper": "PRD Table V; report Table 19 (173.014)",
+    "paper": "report Table 19 (173.014)",
     "tol_abs": 0.001,
     "tol_rel": null,
     "mode": "scalar",

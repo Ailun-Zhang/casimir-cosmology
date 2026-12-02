@@ -1,0 +1,17 @@
+conv: 12 specs, 12 todo
+  8/12  25 s
+conv done in 36 s wall
+dep: 96 specs, 96 todo
+  8/96  5 s
+  16/96  11 s
+  24/96  17 s
+  32/96  21 s
+  40/96  25 s
+  48/96  30 s
+  56/96  34 s
+  64/96  38 s
+  72/96  42 s
+  80/96  91 s
+  88/96  118 s
+  96/96  223 s
+dep done in 223 s wall

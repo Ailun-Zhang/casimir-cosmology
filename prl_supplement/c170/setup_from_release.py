@@ -1,6 +1,8 @@
-"""Copy the unchanged production modules used by C170 from the code release v1.0.0 into ./c170_modules and verify
-their SHA-256 against the list below (the same hashes as in the release's SHA256SUMS.txt).  Set DNEC_RELEASE to the
-release folder first.
+"""Copy the production modules used by C170 from the code release (Zenodo 10.5281/zenodo.23434067, version 1.0.0 or
+later) into ./c170_modules and verify their SHA-256 against the list below (the hashes of the release's
+SHA256SUMS.txt).  These 28 Python modules are byte-identical in versions 1.0.0 to 1.3.0 of the release, and later
+versions keep them unchanged (the release's self-test checks these hashes).  Set DNEC_RELEASE to the release folder
+first.
 Usage: python -B setup_from_release.py
 """
 import hashlib
@@ -98,10 +100,6 @@ MODULES = [
   "09e09cac06748dd61cdd23ef1e7c365e545f25effd2a6a325b2a328df7b311bb"
  ],
  [
-  "higgs/zmlib/PACKAGE_PATCHES.json",
-  "986fa802953f9e802ac6054712c05dc2aab9c582e13bb86c4325abc09dc78b7c"
- ],
- [
   "higgs/zmlib/qcd.py",
   "5ccd826bac49f3f335a909d0729c2bbedeac37ce0830cc585f3f9bc4b694f4ba"
  ],
@@ -118,10 +116,6 @@ MODULES = [
   "d909eadc9a0099b5017afef4595467766027f290d87bb4d2f0c2482674eecd12"
  ],
  [
-  "higgs/zmlib/README.md",
-  "2e0654a25cd3f25a5eed200d6180fbc97de528fda5fab30911da7e6e5aa3c7cd"
- ],
- [
   "higgs/zmlib/sm_provider.py",
   "03ec7b4278987722f0f0f9ed57d9726af01f927c242f987f4d582a545ca863c0"
  ],
@@ -134,7 +128,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DST = os.path.join(os.path.dirname(HERE), "c170_modules")
 REL = os.environ.get("DNEC_RELEASE", "")
 if not REL or not os.path.isdir(REL):
-    sys.exit("set DNEC_RELEASE to the folder of the code release v1.0.0 (Zenodo 10.5281/zenodo.23434068)")
+    sys.exit("set DNEC_RELEASE to the folder of the code release (Zenodo 10.5281/zenodo.23434067, version 1.0.0 or later)")
 bad = 0
 for rel, h in MODULES:
     src = os.path.join(REL, *rel.split("/"))

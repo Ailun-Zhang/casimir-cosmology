@@ -43,6 +43,14 @@ FIGS = [
     ("fig_rep_v11_kappa.py", []),
     ("fig_rep_v11_abelian_width.py", []),
     ("fig_rep_v11_abelian_threshold.py", []),
+    # version 1.3.0: Letter Fig. 1 of the 2026-12 Letter (zero-point barrier, lifetime race, top-quark ladder;
+    # data in data/higgs/prl_fig1_story)
+    ("fig_prl_fig1_story.py", []),
+    # version 1.3.0: single-column figures of the December 2026 papers (each redraws panels of the scripts above
+    # with their data; fig_prd_v13_xi.py also reads higgs/15_scope/expected/v13/E5_scope/results.json)
+    ("fig_prl_v13_singles.py", []),             # Letter Figs. 1, 2: prl_v13_fig1_mechanism, prl_v13_fig2_race
+    ("fig_prd_v13_singles.py", []),             # paper Figs. 1-6 except 7: prd_v13_landscape ... prd_v13_hazard
+    ("fig_prd_v13_xi.py", []),                  # paper Fig. 7: prd_v13_xi
 ]
 
 

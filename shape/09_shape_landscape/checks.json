@@ -1,0 +1,421 @@
+{
+ "step": "09_shape_landscape",
+ "checks": [
+  {
+   "id": "results",
+   "what": "summary of t1-t4 (stationary points, verification, sign, zero modes, holonomy)",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/results.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/results.json",
+    "key": ""
+   },
+   "tol_abs": 1e-10,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "t2_search",
+   "what": "multistart search, symmetric families, zero level",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t2_search.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t2_search.json",
+    "key": ""
+   },
+   "tol_abs": 1e-10,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "t3_zero_modes",
+   "what": "zero-mode numbers at the cube and BCC, BCC floor geometry",
+   "paper": "PRD Secs. IV B, VII",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t3_zero_modes.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t3_zero_modes.json",
+    "key": ""
+   },
+   "tol_abs": 1e-10,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "t5_shear_holonomy",
+   "what": "AAA twist as the minimum of Z_2 on sheared shapes",
+   "paper": "PRD Sec. II C; App. B",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t5_shear_holonomy.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t5_shear_holonomy.json",
+    "key": ""
+   },
+   "tol_abs": 1e-09,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "t1_verify_bcc",
+   "what": "three methods at cube and BCC",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t1_verify_bcc.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t1_verify_bcc.json",
+    "key": ""
+   },
+   "tol_abs": 1e-09,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "t2b_sign",
+   "what": "sign of Z_eff over random shapes",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t2b_sign.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t2b_sign.json",
+    "key": ""
+   },
+   "tol_abs": 1e-09,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "t4_holonomy",
+   "what": "holonomy bound, cone, centre scan, local maxima",
+   "paper": "PRD Sec. II C",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t4_holonomy.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/t4_holonomy.json",
+    "key": ""
+   },
+   "tol_abs": 1e-09,
+   "tol_rel": 1e-08,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "explore",
+   "what": "exploratory scan that preceded E8",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/explore/landscape_explore.json",
+    "key": ""
+   },
+   "expected": {
+    "file": "expected/v13/E8_shape_landscape/explore/landscape_explore.json",
+    "key": ""
+   },
+   "tol_abs": 1e-09,
+   "tol_rel": 1e-07,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "n_starts",
+   "what": "1200 starting shapes",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/results.json",
+    "key": "multistart/n_starts"
+   },
+   "expected": {
+    "value": 1200
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  },
+  {
+   "id": "n_classes",
+   "what": "exactly two stationary shapes (cube and BCC)",
+   "paper": "PRD Sec. II C (sec:pa-image); Sec. VII",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/derived_E8.json",
+    "key": "n_classes"
+   },
+   "expected": {
+    "value": 2
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  },
+  {
+   "id": "n_families",
+   "what": "nine symmetric families of lattices",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/derived_E8.json",
+    "key": "n_families"
+   },
+   "expected": {
+    "value": 9
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  },
+  {
+   "id": "NC_BCC",
+   "what": "N_C = 22.25 at BCC",
+   "paper": "PRD Sec. II C (sec:pa-image); Sec. VII",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/results.json",
+    "key": "stationary_points/1/N_C"
+   },
+   "expected": {
+    "value": 22.25
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "kappa_BCC_free",
+   "what": "three shears unstable with kappa = 8.78 (free fields)",
+   "paper": "PRD Sec. II C (sec:pa-image)",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/results.json",
+    "key": "stationary_points/1/kappa/4"
+   },
+   "expected": {
+    "value": 8.78
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "kappa_BCC_zm",
+   "what": "kappa = 13.4 with the zero-mode energy",
+   "paper": "PRD Sec. IV B",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t3_zero_modes.json",
+    "key": "BCC/modes/2/kappa"
+   },
+   "expected": {
+    "value": 13.4
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "gain_BCC",
+   "what": "gain 210 through the turn",
+   "paper": "PRD Secs. IV B, VII",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t3_zero_modes.json",
+    "key": "BCC/modes/2/gain"
+   },
+   "expected": {
+    "value": 210
+   },
+   "tol_abs": 0.5000000005,
+   "tol_rel": null
+  },
+  {
+   "id": "angle_rms_BCC",
+   "what": "conventional-cell angles deviate by 5.8 deg rms",
+   "paper": "PRD Sec. VII",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/t3_zero_modes.json",
+    "key": "BCC_floor_geometry/conventional_angle_dev_rms_deg"
+   },
+   "expected": {
+    "value": 5.8
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "holonomy_cube",
+   "what": "AAA twist is the minimum for shears |beta| <= 0.25 of the cube",
+   "paper": "PRD Sec. II C",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/derived_E8.json",
+    "key": "AAA_min_largest_beta_cube"
+   },
+   "expected": {
+    "value": 0.25
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  },
+  {
+   "id": "holonomy_BCC",
+   "what": "AAA twist is the minimum for shears |beta| <= 0.25 of BCC",
+   "paper": "PRD Sec. II C",
+   "computed": {
+    "file": "WORK:v13/E8_shape_landscape/derived_E8.json",
+    "key": "AAA_min_largest_beta_BCC"
+   },
+   "expected": {
+    "value": 0.25
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  }
+ ]
+}

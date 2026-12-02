@@ -18,7 +18,8 @@ real-time 0.22%); P₁ is a conditional result (Gamow/B3
 preparation, single branch, ξ_H = 1/6, w₀ ≈ 1). Numerics: the adaptive quadrature agrees with the production
 integration to < 10⁻¹² GeV; monotone PCHIP interpolants (less accurate than the production cubic splines) move m_c by
 ≤ 0.0002 GeV (in u) and ≤ 0.0025 GeV (in m_t, 0.2 GeV grid) — an upper bound on interpolation sensitivity, compatible
-with the ±0.002 GeV 'numerics' row of PRL Table 1.
+with the ±0.002 GeV 'numerics' row of the error budget (report Table 20; in PRD Table IV part of the zero-mode model
+row).
 
 **Run.**
 ```
@@ -40,11 +41,11 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL Table I; core sentence | m_c^pole 172.5024/172.9595/173.4184 | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit/0.1180` | `04_cross_terms/expected/r3/holonomy_cross/run05/C149_run05_summary.json` |
-| PRL Fig. 2(a) | m_c at α_s 0.1171/0.1189; slope dm_c/dα_s ≈ 387 GeV | same : `crit` | same |
-| PRL headline | λ_c −0.0091/−0.0121/−0.0152 | same : `lam_c` | same |
-| PRL text; PRD Sec. V E | P₁(172.60) 0.8426; P₁(172.52) 0.8909; P₁(172.2) 0.9850; P₁(173.0) 0.4549 | same : `P1` | same |
-| PRL Fig. 2(a) | P₁(m_t) grid and I(m_t) | `r3/hazard_criterion/hazard_table.json` : `P1/0.1180`, `I/0.1180` | run05 `P1_grid` |
-| PRL Table I (m̄ form) | m̄_t 162.7281/163.1637/163.6012 | `r3/sm_mapping/run02/R3_mbar_run05.json` : `new_central` | `01_sm_mapping/expected/…/R3_mbar_run05.json` |
-| report Sec. 11.1 (Table 14) | MU → … → 2D direct (R14) → +NNLO → +cross (run02) → run04 → run05 | `r3/hazard_criterion/hazard_table.json` : `convergence_table_0p1180` | C150 run01/run02, C149 run02/run04/run05 summaries |
+| Letter Eq. (7), 'Top-quark criterion'; PRD Sec. V B, Table IV | m_c^pole 172.5024/172.9595/173.4184 | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit/0.1180` | `04_cross_terms/expected/r3/holonomy_cross/run05/C149_run05_summary.json` |
+| Letter Fig. 3(a), 'Top-quark criterion' (±0.35 GeV); report Sec. 10.4 (387 GeV) | m_c at α_s 0.1171/0.1189; slope dm_c/dα_s ≈ 387 GeV | same : `crit` | same |
+| Letter, 'Top-quark criterion' (about −0.012); PRD Sec. V B (−0.0121) | λ_c −0.0091/−0.0121/−0.0152 | same : `lam_c` | same |
+| Letter, 'A universe that begins small' (0.84); PRD Sec. V B (0.84); report Secs. 9.2, 10.4 | P₁(172.60) 0.8426; P₁(172.52) 0.8909; P₁(172.2) 0.9850; P₁(173.0) 0.4549 | same : `P1` | same |
+| PRL Fig. 3(a) | P₁(m_t) grid and I(m_t) | `r3/hazard_criterion/hazard_table.json` : `P1/0.1180`, `I/0.1180` | run05 `P1_grid` |
+| Letter Eq. (7) (163.16); PRD Table IV | m̄_t 162.7281/163.1637/163.6012 | `r3/sm_mapping/run02/R3_mbar_run05.json` : `new_central` | `01_sm_mapping/expected/…/R3_mbar_run05.json` |
+| report Sec. 11.1 (Table 19) | MU → … → 2D direct (R14) → +NNLO → +cross (run02) → run04 → run05 | `r3/hazard_criterion/hazard_table.json` : `convergence_table_0p1180` | C150 run01/run02, C149 run02/run04/run05 summaries |
 | numerics | quadrature / interpolation sensitivity | `hazard_table.json` : `max_abs_diff_*` | — (new check) |

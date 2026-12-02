@@ -4,7 +4,7 @@
   {
    "id": "S2_trace_8_3",
    "what": "shape-Laplacian eigenvalue at p = -2: 8/3 (trace identity)",
-   "paper": "PRD Eq. eq:s-Hesstrace; App. E 1",
+   "paper": "PRD Eq. eq:s-Hesstrace; App. C 1",
    "computed": {
     "file": "WORK:fu/C73/C73_symbolic.json",
     "key": "S2/values/-2"
@@ -19,7 +19,7 @@
   {
    "id": "S2_general_p",
    "what": "eigenvalue 4p(2p+3)/3",
-   "paper": "PRD App. E 1",
+   "paper": "PRD App. C 1",
    "computed": {
     "file": "WORK:fu/C73/C73_symbolic.json",
     "key": [
@@ -40,7 +40,7 @@
   {
    "id": "S5_DeltaU",
    "what": "Delta U = (8/3)[U - Q - 3N/2] (residual 0)",
-   "paper": "PRD Eq. eq:s-nogo; App. E 1",
+   "paper": "PRD Eq. eq:s-nogo; App. C 1",
    "computed": {
     "file": "WORK:fu/C73/C73_symbolic.json",
     "key": [
@@ -61,7 +61,7 @@
   {
    "id": "S5_sum_kappa",
    "what": "sum kappa = 8/(1 - xi)",
-   "paper": "PRD Sec. VII C",
+   "paper": "PRD Sec. IV B",
    "computed": {
     "file": "WORK:fu/C73/C73_symbolic.json",
     "key": [
@@ -103,7 +103,7 @@
   {
    "id": "C73_gain",
    "what": "gain closed form / 2F1 / ODE and guaranteed lower bounds",
-   "paper": "PRD Sec. VII B (Eq. eq:s-gain)",
+   "paper": "PRD Sec. IV B (Eq. eq:s-gain)",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C73/C73_gain.json"
@@ -131,7 +131,7 @@
   {
    "id": "gain_lower_bound",
    "what": "guaranteed aspect gain 4.500465 (free fields)",
-   "paper": "PRD Sec. VII B (NOGO-11)",
+   "paper": "PRD Sec. IV B (NOGO-11)",
    "computed": {
     "file": "WORK:fu/C73/C73_gain.json",
     "key": "lower_bounds/0/G via ODE"
@@ -146,7 +146,7 @@
   {
    "id": "C83",
    "what": "next-order shape Hessian and stiffnesses",
-   "paper": "PRD Sec. IV B; App. B 2; App. E 1",
+   "paper": "PRD Sec. II C; App. B 2; App. C 1",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C83/C83_results.json"
@@ -174,7 +174,7 @@
   {
    "id": "kappaE_LO",
    "what": "kappa_E = 19.324 (xi = 0.2999)",
-   "paper": "PRD App. B 2 (NOGO-05)",
+   "paper": "PRD Sec. IV C, Table II (NOGO-05); report Sec. 4.8",
    "computed": {
     "file": "WORK:fu/C83/C83_results.json",
     "key": "next_order/gauss/cases/LO/kappa_E"
@@ -189,7 +189,7 @@
   {
    "id": "kappaE_next",
    "what": "next-order kappa_E = 18.04",
-   "paper": "PRD Sec. IV B; App. B 2 (NOGO-07)",
+   "paper": "PRD Sec. II C; App. B 2 (NOGO-07)",
    "computed": {
     "file": "WORK:fu/C83/C83_results.json",
     "key": "next_order/gauss/cases/both/kappa_E"
@@ -219,7 +219,7 @@
   {
    "id": "C73_thermo",
    "what": "Gibbs / fixed-entropy shape Laplacian tests",
-   "paper": "PRD Eq. eq:s-nogo; App. E 1",
+   "paper": "PRD Eq. eq:s-nogo; App. C 1",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C73/C73_thermo.json"
@@ -250,7 +250,7 @@
   {
    "id": "C73_zeta",
    "what": "Z_G(1;theta), s=1 Laplacian eigenvalues, C57 s=2 cross-check",
-   "paper": "PRD App. E 1",
+   "paper": "PRD App. C 1",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C73/C73_zeta.json"
@@ -281,7 +281,7 @@
   {
    "id": "C73_abelian_ratio",
    "what": "abelian zero-point Laplacian ratio (mpmath string, must match)",
-   "paper": "PRD App. E 1",
+   "paper": "PRD App. C 1",
    "computed": {
     "file": "WORK:fu/C73/C73_abelian_zeropoint.json",
     "key": [
@@ -303,7 +303,7 @@
   {
    "id": "C73_abelian_trW",
    "what": "Delta trW / trW = -4/3 (mpmath string)",
-   "paper": "PRD App. E 1",
+   "paper": "PRD App. C 1",
    "computed": {
     "file": "WORK:fu/C73/C73_abelian_zeropoint.json",
     "key": [
@@ -325,7 +325,7 @@
   {
    "id": "C73_toy",
    "what": "four-level toy reproduction",
-   "paper": "PRD App. E 1",
+   "paper": "PRD App. C 1",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C73/C73_codex_toy_repro.json"

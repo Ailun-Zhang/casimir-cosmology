@@ -1,0 +1,982 @@
+{
+ "v13/E2_survival_bound/A_conv.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/A_conv.csv",
+  "sha256": "ccffea00cb6a2046fab017a2baac11bc90ce5dc8f88661a4656975cc3c2167ec",
+  "bytes": 945
+ },
+ "v13/E2_survival_bound/A_dep.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/A_dep.csv",
+  "sha256": "c2637d3d92fd58aafe98abdc8c93e727c9c403c1782e9f330f601021115739b2",
+  "bytes": 7094
+ },
+ "v13/E2_survival_bound/A_fatemap.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/A_fatemap.csv",
+  "sha256": "10f5aa0d39e89ef17d4b21ffe2eedae46ee50e0db160b04be10fe7757882c60d",
+  "bytes": 2095
+ },
+ "v13/E2_survival_bound/B_disk_checks.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/B_disk_checks.csv",
+  "sha256": "6d8e2576dc17a448cc4a0021339dc41d4786da1a97a26ebf4d69c0205a4a7ae7",
+  "bytes": 570
+ },
+ "v13/E2_survival_bound/B_lambda0.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/B_lambda0.csv",
+  "sha256": "689cdc51638ef5d74416690c3303e708e84188a8fe32d0d56ac2a3c10ce23ba6",
+  "bytes": 10272
+ },
+ "v13/E2_survival_bound/B_lambda0.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/B_lambda0.json",
+  "sha256": "bc7ca3e5f122225943495175dc51efd174774478651567da92df3fa8a13e1224",
+  "bytes": 38796
+ },
+ "v13/E2_survival_bound/B_lowG.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/B_lowG.json",
+  "sha256": "04729669a62a7e49cd51491a66bdab63148205903a1843fa6e16b2a7682e6fbe",
+  "bytes": 1586
+ },
+ "v13/E2_survival_bound/C_B_vs_tx.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/C_B_vs_tx.csv",
+  "sha256": "1e1e94cd63aa94f202564463b5e6e99f2bb2c22ddba1b26814ee3541de34bd44",
+  "bytes": 6089
+ },
+ "v13/E2_survival_bound/C_thresholds_and_D.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/C_thresholds_and_D.csv",
+  "sha256": "88fec773cc64f768e350749e46982137e8396ed2448305941faa761ba8cd710b",
+  "bytes": 424
+ },
+ "v13/E2_survival_bound/D_archived_draws.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/D_archived_draws.csv",
+  "sha256": "2c653c3ad5abdaf99bf84ec969ba5f40827c363da964429216a3a24c9c4c58c8",
+  "bytes": 701
+ },
+ "v13/E2_survival_bound/D_archived_run01.csv": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/D_archived_run01.csv",
+  "sha256": "1bb3cac9dc9cb775c102b605d6ab62398f7e20d0a6de9bc9833072459c3c717c",
+  "bytes": 992
+ },
+ "v13/E2_survival_bound/README.md": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/README.md",
+  "sha256": "85c70a80bf96f6d0578f76a0e8361e7c5e153780a7dd75f17d269730991c52df",
+  "bytes": 5399
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_00.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_00.json",
+  "sha256": "d0073ae7f24a708b4cdc6ccc7acf66140df4f5d171fadc9a4406f23db8067fcc",
+  "bytes": 3306
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_01.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_01.json",
+  "sha256": "e16d63a0637d2370b2c88c34512f5211fa8319627500e589ae051504b503e03a",
+  "bytes": 3298
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_02.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_02.json",
+  "sha256": "41361eac7279e747921f93d235ebe63d556f6481081a3341a9db829faca338e8",
+  "bytes": 3334
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_03.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_03.json",
+  "sha256": "033664a53d46be0afc09a6ac41a931c93a2b7215db6bc47ebb29c7cf6857347f",
+  "bytes": 3295
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_04.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_04.json",
+  "sha256": "73f913a0ae71be5b3967d280e02f64218bb085dd48695ed476814103ca4d1532",
+  "bytes": 3367
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_05.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_05.json",
+  "sha256": "bd071afa0c83770d98f988b8b415d1b4846695c1307da3a52a4b40f687c14ce2",
+  "bytes": 3278
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_06.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_06.json",
+  "sha256": "27b8663bf5f44b20c291dc1f7229ed2f21e9bcda476cc9ec59e3a3f8ea859015",
+  "bytes": 3329
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_07.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_07.json",
+  "sha256": "91daeac6a10c8a8415fc9307c090ecce377901f316db36ee13f4b61018ad514f",
+  "bytes": 3282
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_08.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_08.json",
+  "sha256": "9167a5a6430657bc6a7a1324f2e5b5d81e3ed2027c5b8758aab1f4ffd6f1d120",
+  "bytes": 3333
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_09.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_09.json",
+  "sha256": "9409931dcaf2778c7f5638302d87b07b2a4869ed4058160a03d84410127452e0",
+  "bytes": 3306
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_10.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_10.json",
+  "sha256": "7a8c210d36e51fd5ac3d7c9d76c5adc901a02560fc20921e7090091e838866dc",
+  "bytes": 3323
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_11.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_11.json",
+  "sha256": "0cd229dbb2b58fcbe8c5a657c1caefedfe582d63d2e841df843debd37435463a",
+  "bytes": 3312
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_12.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_12.json",
+  "sha256": "802dc5e0633a1eca3c69fe1afcf8ef156d0d5ed00cd6e16eebfc91890c5cebdb",
+  "bytes": 3351
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_13.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_13.json",
+  "sha256": "03cb4951db94fceb9d5c31a2c08bea0dd5d982834428b62e8c18b571efa310d4",
+  "bytes": 3310
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_14.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_14.json",
+  "sha256": "7ec7a7f99c548810acbd1c3d81db5b9e1bf292377ec013e2078a5f620f43f1d7",
+  "bytes": 3361
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_15.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_15.json",
+  "sha256": "f7f8374e4f052a2d95bead62553b34ed25018436cd4ef5f6c149bbf0cb1b5c6e",
+  "bytes": 3284
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_16.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_16.json",
+  "sha256": "ee7b846953e4f24fbcca69a5313be968051195bafbce30fac63adc71888d6338",
+  "bytes": 3338
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_17.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_17.json",
+  "sha256": "68acd585bfac46f844091bdd44282a2ce345ade52b9f3d90836f2a9c5ac37d15",
+  "bytes": 3305
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_18.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_18.json",
+  "sha256": "ce03d538f5f9af8f87b7643074bc58e1fe73b2405eb56185f65f7fdd6f614027",
+  "bytes": 3299
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_19.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_19.json",
+  "sha256": "94a1594a1f1a9c767031ea08c49c42b95f6e226c3ddbef587e7e164911ba225c",
+  "bytes": 3257
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_20.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_20.json",
+  "sha256": "0980c0372a4c3b67b7a11643de45c76b17236743d3362f3e4abd7f4893cda5a0",
+  "bytes": 3355
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_21.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_21.json",
+  "sha256": "7639ce64a3e08a49e8e7ff1497687f066e6f1eebf55810c298cc389e294f92c5",
+  "bytes": 3276
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_22.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_22.json",
+  "sha256": "2bfd63d9f316997817a862b882b2d61f67bbf5a79e8c2582f230b20541255737",
+  "bytes": 3330
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_23.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_23.json",
+  "sha256": "b3aeb63f96e452f5e2fa92497ea4b545f906c32db3c755fc5239bae2a766fde4",
+  "bytes": 3333
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_24.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_24.json",
+  "sha256": "d1d004ecb53aa78370d9a66f34997f4761f376695357e85fb690e785f645107b",
+  "bytes": 3344
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_25.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_25.json",
+  "sha256": "1da7bc729086502d50ea03816f10c7d3eb84cb09d76d786f772d3cb5d15f3252",
+  "bytes": 3291
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_26.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_26.json",
+  "sha256": "86ff877b9ad5c4787b17d13626a69f0b7f48213f3a4d3f4bb752828a9594b675",
+  "bytes": 3396
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_27.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_27.json",
+  "sha256": "d7b23f464d918cbaff97514b315579e6fd4d1889853d7bcae3a15e020caf51c8",
+  "bytes": 3294
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_28.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_28.json",
+  "sha256": "7104493cfe40fa746ca64fffa089ddf877a7a1b8692dd8fe27b667be744b908d",
+  "bytes": 3357
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_29.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_29.json",
+  "sha256": "533ad32c8c6b307fad27d3654f8c8feaefde4bf998a51dc31d7b2136e3811f1b",
+  "bytes": 3292
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_30.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_30.json",
+  "sha256": "0698a215a159cb7ace90d1249d9de5a5a3ac2e62f552ee2fcd6fbe6f033df499",
+  "bytes": 3390
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_31.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_31.json",
+  "sha256": "d8c3edbea40cd581dd0919068526c54a84c9d8e82d94335a0c7d9fc70dbe8bee",
+  "bytes": 3347
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_32.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_32.json",
+  "sha256": "5f61d1440bf5830994e0457c00f9b3e96b561fdbf168b3a379a31c3a6498a754",
+  "bytes": 3355
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_33.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_33.json",
+  "sha256": "0ec4962cd3c2b6dc7d33b2b325390a6e95704d55f660946085a6fc27db788c4d",
+  "bytes": 3327
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_34.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_34.json",
+  "sha256": "1c2877a68f57cb762edb732830a2aa20bc6ffb90e94c0f39ff718ab9a4281d98",
+  "bytes": 3310
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_35.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_35.json",
+  "sha256": "59fa2e9d8f4d1f1971832a7176c340f7487d36ef8957ee28f6e910e4d4d70002",
+  "bytes": 3277
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_36.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_36.json",
+  "sha256": "91713794fef8fe0599a7ce08be3adf848bced7224768dee56c81b520f09d9d65",
+  "bytes": 3408
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_37.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_37.json",
+  "sha256": "6b5240eecc230dac4bf740708fc47f7c1092b536fb4e21b3ffe9cb2b6f7fdb85",
+  "bytes": 3271
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_38.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_38.json",
+  "sha256": "2b3cd870976dc137d2ae1223d0486d1ac453e3e46e02c0c0b795d85992c95180",
+  "bytes": 3317
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_39.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_39.json",
+  "sha256": "1f13d627b26d7509a390b87b7e97407f29d05d4b0a88fba69cd06bcdb156afc4",
+  "bytes": 3324
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_40.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_40.json",
+  "sha256": "7396bfa158095fe1f979ae6c0211ee8e842ef18a18046d6eade44959bfcaa8cf",
+  "bytes": 3337
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_41.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_41.json",
+  "sha256": "9f7bae2ffefb275a37b059effd8f6270f6307714979dad4500fd23977f814e0d",
+  "bytes": 3314
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_42.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_42.json",
+  "sha256": "b03ad43122816e6173162680b0dbe741817fe9e232522f148b58e05dedf15359",
+  "bytes": 3387
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_43.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_43.json",
+  "sha256": "353fc57709507a656ed28b78ecc3b70412e2d542906afe6c9b2190d208de3df9",
+  "bytes": 3304
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_44.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_44.json",
+  "sha256": "1fe0ed7e5897abd5b8e936f4f466a5ba5b039c8fe87bc0588211f4c268da7282",
+  "bytes": 3381
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_45.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_45.json",
+  "sha256": "2bfba715dc1a7a70620d6a324b4c5da90c724e731afd00a85e2c53b12e48a901",
+  "bytes": 3294
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_46.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_46.json",
+  "sha256": "2918413319000e421d473f805a80a4e87f6f1785c763c68bb6c11aa5c3bd79e9",
+  "bytes": 3381
+ },
+ "v13/E2_survival_bound/fatemap/bisect/dir_47.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/bisect/dir_47.json",
+  "sha256": "2c0293d2448a156b1cbe4d424c7a755f205aafdb6db5e00e70bf00ed0baf537d",
+  "bytes": 3305
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_00_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_00_cut60.json",
+  "sha256": "1816645a26508510a5fa7fdb6433e6339f6e22f62cd77d36b8e966c16aea1199",
+  "bytes": 2673
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_00_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_00_rtol9.json",
+  "sha256": "eb4f1deb2af454b63e0e91106fd351550d054460cad8530540b3ef7bfc9c6486",
+  "bytes": 2674
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_08_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_08_cut60.json",
+  "sha256": "20a3e6d8bfd945d23469f25ccf59b0cf1350a5e7aeb11e68349bb7d574138af5",
+  "bytes": 2684
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_08_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_08_rtol9.json",
+  "sha256": "47eba88f80368b68ad66a36d133445c3b65dce79d61e4d53680e20e2a5a5d823",
+  "bytes": 2702
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_16_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_16_cut60.json",
+  "sha256": "1b786e6ba7b5918baca3fedb708fe2f0253b6c5543aa076a8394cdbc1df72d35",
+  "bytes": 2707
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_16_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_16_rtol9.json",
+  "sha256": "af360120b6590770373720c8dde0eccfde1d7aed0f06f65eea15f964f758814e",
+  "bytes": 2726
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_24_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_24_cut60.json",
+  "sha256": "2d17874665888280d41cf75f46ee7f8a6d15d27cc5defa9358d017b7752e674a",
+  "bytes": 2687
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_24_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_24_rtol9.json",
+  "sha256": "a6f2bdc88f2c957bc6a5640a9f06934c8a33e21446ef11753962e8ad0dd77720",
+  "bytes": 2703
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_32_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_32_cut60.json",
+  "sha256": "d2f443180b4a13d3a07595340b0cb0c3abce775ce8b385493a8a3df595b81371",
+  "bytes": 2685
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_32_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_32_rtol9.json",
+  "sha256": "f497c7dc6f21ffb1abf432dd93a0c1dcf780ce3cee429f5cefea4435876ab9c9",
+  "bytes": 2706
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_40_cut60.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_40_cut60.json",
+  "sha256": "2b543c8fe7b3af110def58846d6fe357a98e1d672b5a01662e8e7779c5dc13cf",
+  "bytes": 2697
+ },
+ "v13/E2_survival_bound/fatemap/conv/dir_40_rtol9.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/conv/dir_40_rtol9.json",
+  "sha256": "083656f9bbc9d7ce9f314b45626d07b8c4f0705a0209934fd3135017d77e6719",
+  "bytes": 2681
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_ang0_x1.json",
+  "sha256": "ae93d8992b96bc5a3fd4f1b16ce2b532c7b8c5e4ec0b8024360afa1737618a89",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_ang0_x3.json",
+  "sha256": "3c060865e2839d9ab1afdc1801c06fa021312e0f86ce219d41cdb6f9fc07f9b2",
+  "bytes": 1015
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_ang1_x1.json",
+  "sha256": "f7563dff2fe5402edbf7d4c257368e6084cfcb13952e0dec4e600151f7885cdf",
+  "bytes": 1030
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_ang1_x3.json",
+  "sha256": "4d7644b2eb88a4a2b4d7f5f95aae25fb22a011c9e229c6e9d19512c3f0be6bc2",
+  "bytes": 3983
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmpar+1.json",
+  "sha256": "8dfb7bb4ba71237916a58f1794b04163a465237c5390e43bd23d85c3eac68fd8",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmpar+3.json",
+  "sha256": "0208cfbea1025db285b643bec2610d9e3be65d71a99d070820d1f9676065caad",
+  "bytes": 826
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmpar-1.json",
+  "sha256": "5b872a518a074889eec1b946422a19f31bce8aba705c34c5cc799d2280d8872f",
+  "bytes": 847
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmpar-3.json",
+  "sha256": "9cb708651f846b1a37d72e56df1d9134f6c0f7e4568302a08fa13fe54c4d29a0",
+  "bytes": 847
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmperp+1.json",
+  "sha256": "e8a282ad60eea1f4b111a3e9a1069e7df24821790b823b5d96818ec949982318",
+  "bytes": 845
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmperp+3.json",
+  "sha256": "88689da1b7d6ea9c2cd16607b8c9fff1654dfaf26466b50d69f40ffef9f95d53",
+  "bytes": 844
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmperp-1.json",
+  "sha256": "110187e7c4eb66291fee05089c31712c17f1afe1914505ad51eb596432ab642f",
+  "bytes": 845
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_00_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_00_bmperp-3.json",
+  "sha256": "bc53af08b6160ed4a57560241b30445bf479ab0ad8cc10e22a07e8d09143a059",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_ang0_x1.json",
+  "sha256": "8d75f6b56d16e0a42f7bb536894d9d7c02aece1598e695ae623c6df54a71d870",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_ang0_x3.json",
+  "sha256": "e610534b1f4b62856571db27f753cf54630223fb475dedc46fd12622899c249b",
+  "bytes": 1026
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_ang1_x1.json",
+  "sha256": "9cd23df3b007a1b15b1b5b949ccb6c2679c2ac6eaa4b4157151dc7bc0a78dc8a",
+  "bytes": 1030
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_ang1_x3.json",
+  "sha256": "92a4a17da4ed38319b74a1dd38b465d66f1413391150919a898b45581de9d5e4",
+  "bytes": 1039
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmpar+1.json",
+  "sha256": "546c26d10f664deaaf4d8aa7a73a02c11972024f1f30bde887a5630698f963bb",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmpar+3.json",
+  "sha256": "dd49812b9fc514a2b677bff9b34f716b880de88c0a4403735770cd3c266b21d5",
+  "bytes": 875
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmpar-1.json",
+  "sha256": "15acf8b98704bb1322dea6214f9515fb786d3b6f12b7c813cbc64ee4a6379930",
+  "bytes": 861
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmpar-3.json",
+  "sha256": "e03f6f59bcb4e1c319d7d8cc11e52485472304d2762e5efe92dbd083164cf580",
+  "bytes": 875
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmperp+1.json",
+  "sha256": "9062b9359f683ebcce60e8c486073105e6401b83ea0db8f8c75e7d780ca20a0e",
+  "bytes": 862
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmperp+3.json",
+  "sha256": "2599f62f5a67d01a0a35bfab011d7034886829690d0dfc9a5ecd01743f260858",
+  "bytes": 875
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmperp-1.json",
+  "sha256": "d1bdd0d4bbb8419e1b6d09a3b9c9cc6ede88ef0801a7e7b1c6dedb84a575af5b",
+  "bytes": 863
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_06_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_06_bmperp-3.json",
+  "sha256": "5c6fa275c581ec91d13bf7477134dd7849b56ab83ef660f976c30bef7a8c2d34",
+  "bytes": 861
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_ang0_x1.json",
+  "sha256": "6e392bf23134f4df7920c2cecf52da33bf47607ce30bd5d119f423cec08c0e3f",
+  "bytes": 1050
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_ang0_x3.json",
+  "sha256": "1b481236a37781802d724cd7238da97e2d55f98f0b974883764bc8770588231d",
+  "bytes": 1034
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_ang1_x1.json",
+  "sha256": "34c26381db2be5f38077773c8917ebdf43022d213928b96927e83324b310d2d7",
+  "bytes": 1035
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_ang1_x3.json",
+  "sha256": "9604c707951cf47c0ec0f6dc9ea4711e2908b2840c7f7364ef7dadaa6185dbe5",
+  "bytes": 1032
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmpar+1.json",
+  "sha256": "e9f76d8224991c431b8812a0007f5ae6a66e6d1ee02892730e177b8c902e05f3",
+  "bytes": 884
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmpar+3.json",
+  "sha256": "77114bf715121fcb5f68161e35d893bb41db7f71261a7f00c1696a20596f253a",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmpar-1.json",
+  "sha256": "4b1d5c8944d3db409a52fb8e5698cd5f9f1c4bbd172ae80ef71229dcefaf8fbe",
+  "bytes": 865
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmpar-3.json",
+  "sha256": "8b13793ac624d09dad983f57aa2f7bbca118c7a120752e520d0b6721db8d9092",
+  "bytes": 845
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmperp+1.json",
+  "sha256": "b0ff123fd3e44eaaac92881110f50bc78b7a2e5b86845cd6753c74cc247e5bf5",
+  "bytes": 877
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmperp+3.json",
+  "sha256": "f11ae7afb449be2dc1b43e07d368ddde134640719314e493c5d19a82b0324bfd",
+  "bytes": 881
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmperp-1.json",
+  "sha256": "32a4e82162e9a47dd99cd4de20b272b30746a73658566a0cdfcf4b360dfb37e0",
+  "bytes": 885
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_12_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_12_bmperp-3.json",
+  "sha256": "6f2f8472db454f617defbc406f27f41cd8f046a5920966f7f3c3c5ca8868c660",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_ang0_x1.json",
+  "sha256": "2c9bc62669130e2012107047654a96b53608bab063f7992047ba059eb615a7a5",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_ang0_x3.json",
+  "sha256": "b6ffb3f9abfd6f2f7e598e5b43b90b0048e9dea6f28decff4c0d906bd2ae8916",
+  "bytes": 1027
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_ang1_x1.json",
+  "sha256": "805a4bc06656840dd543b648903941ce8bb4606283ff7b2477c8a88d663cb7c1",
+  "bytes": 1028
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_ang1_x3.json",
+  "sha256": "c2949d9d81302b81feaa7c42b9f72bbcf22dc58f47958b61bd88fd4150d2204f",
+  "bytes": 1026
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmpar+1.json",
+  "sha256": "8e1868b6805eb9e18f04be344108bc789a0342d5f130506f2d7efc01f8759411",
+  "bytes": 863
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmpar+3.json",
+  "sha256": "52168d2d570f64363f68258dadc957e93b5a17e7371d3c4555829fdbbe4efeea",
+  "bytes": 861
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmpar-1.json",
+  "sha256": "1e5386f3f182482e39664beb3ff7c627354997156a93de047a8bc21db56b0a3c",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmpar-3.json",
+  "sha256": "446af769c013506f91c35acb79579e392b24f7165a6c16b1daf9c9a87533d048",
+  "bytes": 877
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmperp+1.json",
+  "sha256": "d6ae3ba17f1fc2e3914c56dbb045168020ba20ad875fe8a47ec6b8396d939459",
+  "bytes": 863
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmperp+3.json",
+  "sha256": "a2fdd4fcef39897f1f3292c85d59aea82f1a477768ca6d37cd88f26ceaeca2a6",
+  "bytes": 862
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmperp-1.json",
+  "sha256": "a2c75e2042b56b47d4d991d8cfec3d1301b248cbcd3316614404afe167072201",
+  "bytes": 861
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_18_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_18_bmperp-3.json",
+  "sha256": "52494135a48aee1bdc3e090a0e27504baac964fd94354e89b1d8a73f31e2d64d",
+  "bytes": 875
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_ang0_x1.json",
+  "sha256": "dc9578ab8c5c53a118546a8179b0037dcf020d163490d93c7f4f1a9f04e3ba21",
+  "bytes": 1045
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_ang0_x3.json",
+  "sha256": "41216d96c9bb156f9598a27b63c266349a38eb5da26ff0f24e1684151b0fe6fe",
+  "bytes": 1045
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_ang1_x1.json",
+  "sha256": "904c54931d28439bcf37f56fc1290bfaaac316c946605ebaf5c7105285767ace",
+  "bytes": 1043
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_ang1_x3.json",
+  "sha256": "ff7709fbb9b90e4e6885a8ec0afad4ab54b348787bdd692b96b5b2203844e949",
+  "bytes": 1040
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmpar+1.json",
+  "sha256": "1082eb268113706e215a1a595f730a1b93c6f2cc3851934cce2fa82373ef56a0",
+  "bytes": 875
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmpar+3.json",
+  "sha256": "0fb250d6890e08c1ee55e3949d5104ebde244a8f5b422c4772240c27902903b9",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmpar-1.json",
+  "sha256": "dbd075b7967f35806362e610e9a2e9b95b0092ed5c27593594590537942bf89e",
+  "bytes": 859
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmpar-3.json",
+  "sha256": "e6bf0bc83fc292a14ade414a0088b60692dec3043f929d6c9288d4129a00f8db",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmperp+1.json",
+  "sha256": "8b3c5d7ad632f88bef77efa52ff39fa4d5fdb1fa331e166ada60450d7cd93751",
+  "bytes": 862
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmperp+3.json",
+  "sha256": "6ff5c815f044c668bec937363c022a3cccae9867dc3c786d147fac661ac8f988",
+  "bytes": 856
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmperp-1.json",
+  "sha256": "c0e1d43ffaf597fa4b4b8dc5b5db78ef33248f37dfa4ca5700389a5a9eb43f26",
+  "bytes": 862
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_24_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_24_bmperp-3.json",
+  "sha256": "0817fc085725cbd784706c6bb1ef20febb1dd8dfa0f5a03c53486f3c4ef1af92",
+  "bytes": 860
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_ang0_x1.json",
+  "sha256": "5ff8bda9e515621975543cbc5f88af8eb4e5f0dafadec059a6e7bbff0077f881",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_ang0_x3.json",
+  "sha256": "885e08f6f905ff64fde8559973f0368807a5d40a53da5289fc6f2443d6c24c00",
+  "bytes": 1028
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_ang1_x1.json",
+  "sha256": "afa3bb3710d9d996f35719783b15ed330fb81d697c46fa1597453f6da309e9fa",
+  "bytes": 1033
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_ang1_x3.json",
+  "sha256": "4e32a86e63dc33acb63f30c8ed774bd2a7ae640bf15ad533bc658d956b6a12d5",
+  "bytes": 1030
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmpar+1.json",
+  "sha256": "f693d7191ba07b85304ef73db3c72b35f0c6a1606c8aa952e8ac72108003ed8d",
+  "bytes": 877
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmpar+3.json",
+  "sha256": "4c3fd44413e8d4dc233e5e1c28b10880d8e731d866428d036c7c8ada5cbbae35",
+  "bytes": 842
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmpar-1.json",
+  "sha256": "67e1b8c5a4f6c4ada0884c2673a9a6ec326be0564746179c2521617b7da727d5",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmpar-3.json",
+  "sha256": "2104a50c1991338a7c01421eec0de7c76d62b4489f4e480d573d0d41440efc6d",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmperp+1.json",
+  "sha256": "43bd6083ffd8b9753585142443b934d9116944fd8f8a70527cc5c4a2bfc94841",
+  "bytes": 866
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmperp+3.json",
+  "sha256": "670e1231a58b560084045dd94cad932863e5cc87b5e6e86963390451885dc36b",
+  "bytes": 878
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmperp-1.json",
+  "sha256": "f2c641cc6323fd7ded26571ae6a19e4a7690943e9d543285abf0b0c0ce44f066",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_30_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_30_bmperp-3.json",
+  "sha256": "412a49d26738a3e3e2d1529d7148278a85a54a809191364e95c5350aa1cd8cdf",
+  "bytes": 881
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_ang0_x1.json",
+  "sha256": "2ccba4bcce14ffbb7b0fb9899a15873b07af2977182f2b8cfd673e44e82ad70e",
+  "bytes": 1027
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_ang0_x3.json",
+  "sha256": "56982f92d3b97ba8197d549e285c5df7269f3a4175227b996f83587d4a36200e",
+  "bytes": 3893
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_ang1_x1.json",
+  "sha256": "6158384538394161be83afd48a6509f58c04b7e1b0d49e1bea3c6caf47d9e8e3",
+  "bytes": 1024
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_ang1_x3.json",
+  "sha256": "e7ae0395d9a9e4da3819ab91d6c578e1f4c2145d9b6fb7341d5de5a11c69eae5",
+  "bytes": 3906
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmpar+1.json",
+  "sha256": "251eda03629f0a88eaab6c0f9c0a2de5f783b1959cf40d80b0afefb93663ee32",
+  "bytes": 858
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmpar+3.json",
+  "sha256": "a8bae119c323bece93a4ba379ea31ec48f116c329e8356d197c0e4a839045d38",
+  "bytes": 3658
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmpar-1.json",
+  "sha256": "e66612cf7568fbd32cb3bad75bb65d9f240bc5d878ca9b88af02303862207ff9",
+  "bytes": 874
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmpar-3.json",
+  "sha256": "b2e9e59d827d757e285f6e3ba42d22a9ebf22039305a704de0a5b073a259a11a",
+  "bytes": 3593
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmperp+1.json",
+  "sha256": "4043cd759fa633ae138190b22c0fc8918deea9a4c0e113b5ca869cf739657ba4",
+  "bytes": 3637
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmperp+3.json",
+  "sha256": "671317f7b7c2d593b1bade02b8c0eb028908c1ee239f662a209bc22456d7feb8",
+  "bytes": 3580
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmperp-1.json",
+  "sha256": "9a1c0ce7af16d66df78c5020218a50bb8800e7d65b394ccfec558736aadb3b4c",
+  "bytes": 3578
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_36_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_36_bmperp-3.json",
+  "sha256": "489d2be05cbb917be8444b173f245594e32f99090921dbf60262a0a9e2460af0",
+  "bytes": 3564
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_ang0_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_ang0_x1.json",
+  "sha256": "7849e4b74a6a444e0a997fa163ab19e2ddef1cda09a19ee39a44d08cfc9f4628",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_ang0_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_ang0_x3.json",
+  "sha256": "89becf5d7882e299a782514ccc13c7d13cd5ffa11056784614ef4f8f7280d019",
+  "bytes": 1032
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_ang1_x1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_ang1_x1.json",
+  "sha256": "1664c13056ffd75b87a4982b868a5d78f03b93e7eb32a55beeec678730978b2a",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_ang1_x3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_ang1_x3.json",
+  "sha256": "8e69f218662db92063580a3237ed249ee36e8ac23cde81859753d5a834602456",
+  "bytes": 1031
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmpar+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmpar+1.json",
+  "sha256": "514c493e3112f573665e4a2e99b2b570ad5ddc1c39ba1e534571e7a987394a1c",
+  "bytes": 876
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmpar+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmpar+3.json",
+  "sha256": "c850cfa0eebe5683d02783b8ab2c9b272b6ecb4245b9f9bbe69703027e9bd075",
+  "bytes": 862
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmpar-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmpar-1.json",
+  "sha256": "4ecfdb9489f61a8d185df02cd9b0083ee697c4d048900769cfb4767b0f067621",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmpar-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmpar-3.json",
+  "sha256": "16bab8f47fb5fdb889ab6e1acf21b1f8b7607ca5807dea370880376f5be65fb4",
+  "bytes": 861
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmperp+1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmperp+1.json",
+  "sha256": "3ab1be536c6eb102f424920e8fa32ffbc173fd272bd6fcf739e06c7aadbee429",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmperp+3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmperp+3.json",
+  "sha256": "4af18f84abb3096cd382991109a6e6d0496913ad617c363172ce5bc1313381b3",
+  "bytes": 880
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmperp-1.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmperp-1.json",
+  "sha256": "c4801b0a563d974616b8169548bf7d37ca9ada8ba97b56a79e41838e008e84aa",
+  "bytes": 864
+ },
+ "v13/E2_survival_bound/fatemap/dep/dir_42_bmperp-3.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/dep/dir_42_bmperp-3.json",
+  "sha256": "53a4c708c8f9815da51d22ed6000ba4f2a41a376ae43e383360f333a25334139",
+  "bytes": 879
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_00.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_00.json",
+  "sha256": "39822731a7b0737217ab2ab366d95f129c5eb24c5f28d46fc662bc0a2ad17d2f",
+  "bytes": 3098
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_01.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_01.json",
+  "sha256": "f9f588a19af17c7b8931e994a8ad98146637efaef456a8880773ac745ac40dd2",
+  "bytes": 3091
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_02.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_02.json",
+  "sha256": "5cc6117cdf5225fdcd3fb14ebf82a9fa3eef603c03b01f58ef5782a9d42055bc",
+  "bytes": 3120
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_03.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_03.json",
+  "sha256": "c201ee5eddc22e46e45d45cfafc673e52a415eb33b7492a2742f2d89ddaab984",
+  "bytes": 3126
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_04.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_04.json",
+  "sha256": "775e384a8f9bcc4a645b36e2301c4bc1260cebb4fc9ff36465abde019fe42030",
+  "bytes": 3069
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_05.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_05.json",
+  "sha256": "9050fc40f46bf3764db03e4f4512f6c80330af5de5df5e29dc0805ad3184cbea",
+  "bytes": 3116
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_06.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_06.json",
+  "sha256": "be34f337cb2b1932484f101939ed57ee22ebd3bcd88b9f6e4a7e1d0a9171c18b",
+  "bytes": 3053
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_07.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_07.json",
+  "sha256": "b2c6691138a99f17d486d3722144578352a5f2debc814cd9b58456c4655b77d9",
+  "bytes": 3034
+ },
+ "v13/E2_survival_bound/fatemap/refine/ref_08.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/ref_08.json",
+  "sha256": "ee71a6e1f8a1665dc8ef6ed4227929422a6b51187476fa62515c3a7ba4621827",
+  "bytes": 3132
+ },
+ "v13/E2_survival_bound/fatemap/refine/refsym_00.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/refsym_00.json",
+  "sha256": "5221ded5eb3872635e74cd58bc482fd1a6ea24f57b3923fb89304a5b2c6044be",
+  "bytes": 3100
+ },
+ "v13/E2_survival_bound/fatemap/refine/refsym_01.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/refsym_01.json",
+  "sha256": "0a873f05d62876e90aa929959ce2d1b6d086c2f8a9cbba29bd7f988239186425",
+  "bytes": 3018
+ },
+ "v13/E2_survival_bound/fatemap/refine/refsym_02.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/refine/refsym_02.json",
+  "sha256": "17ed4147cb7ba64abff336e75caee25de8e07630417b547a3f84d65ace89c94e",
+  "bytes": 3067
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_00.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_00.json",
+  "sha256": "8b45735b06a9c24466b036bd8ab04c8382bba788fbf5b843199a074950d91423",
+  "bytes": 10929
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_01.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_01.json",
+  "sha256": "0d7ceec082b172c69c421a2a7e96f69ccec48314030d2ff3a0f02be781322997",
+  "bytes": 11295
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_02.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_02.json",
+  "sha256": "bc1f15757f3fc12e3f4cd227779b16c3bd054c7e11bb4d070f3f8cc49fde01ba",
+  "bytes": 10875
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_03.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_03.json",
+  "sha256": "c4ffdad3bef0bfb2c0256316fb9270ca0c1f0cf6b0ce4fbc4ef8a93730d8fe4d",
+  "bytes": 10771
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_04.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_04.json",
+  "sha256": "4658b8f20ae8d3dcd42b85d925a5c82e8f9f4d603e6199e6e85a1b59e01afeb0",
+  "bytes": 10870
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_05.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_05.json",
+  "sha256": "111662a9c563f1ce0a21b2ce63938e51dc06a3aff5d76f05f25fdbff0a4df116",
+  "bytes": 11258
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_06.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_06.json",
+  "sha256": "c3cbcb59f611f4039af6204211583a98ab6ec080f4b7e553b6084bf4d4ecaf4a",
+  "bytes": 10908
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_07.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_07.json",
+  "sha256": "0ba5dad3a1a6f72a0025e1a0bbbef92f38ba9326f324ce3c24672f7aa2d7d0f2",
+  "bytes": 10781
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_08.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_08.json",
+  "sha256": "a164cd048fb77edaadd0062ec12ff13ad71947ec0f8ac265ddb3bc7836bc6240",
+  "bytes": 10921
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_09.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_09.json",
+  "sha256": "7d6cbd826ef69c4c03f981b469092210ffd9e6cc261bdf8bdb4cb13ced0451ed",
+  "bytes": 11308
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_10.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_10.json",
+  "sha256": "cda1543d48b324e546630d32dabdc9a8546468b7b6c99a175e79864669713470",
+  "bytes": 10880
+ },
+ "v13/E2_survival_bound/fatemap/scan/scan_11.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/fatemap/scan/scan_11.json",
+  "sha256": "b680e625bc30183d6d301d8a8e79676902c3e4b6fdd92ffdada7c99bdf26a62e",
+  "bytes": 10774
+ },
+ "v13/E2_survival_bound/log_A1.txt": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/log_A1.txt",
+  "sha256": "74c196d8dc1d1b9a4b4727a3a02e0d00b320b0642712f1fad14e476ae6ae9e9a",
+  "bytes": 210
+ },
+ "v13/E2_survival_bound/log_A23.txt": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/log_A23.txt",
+  "sha256": "1194b582922c0ff80e77a8956f022a3d79e22b72403fe019d0e7449f162c94e7",
+  "bytes": 291
+ },
+ "v13/E2_survival_bound/log_B.txt": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/log_B.txt",
+  "sha256": "3246cd7d3c6db6d66a69bf635d5a9c491865cfe2773ec3624e8e6a79db27b1bd",
+  "bytes": 12340
+ },
+ "v13/E2_survival_bound/results.json": {
+  "source": "04_calculations/results/20261201_restructure/E2_survival_bound/results.json",
+  "sha256": "171740ed1aa3a1ae0acfd63fa76d61969c0d9df818291d2a3b0cbf4a47bb57b3",
+  "bytes": 53977
+ }
+}

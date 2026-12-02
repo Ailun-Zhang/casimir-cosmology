@@ -1,0 +1,12 @@
+   nonlinear: R=1.1031 dP_nl=4.840e-04 | light cone: dP_obs=4.866e-04 dP_nl_obs=4.704e-04
+best65 xi=0.0700 1L: yb=12.076 s+=0.4824 sig=0.2896 Emax=1.275 | rho=3.219e-04 W_in(1)=3.785e-04 W_out(1)=2.788e-04 | dP=5.023e-04 (centres 4.944e-04, lin 4.104e-04) | P_prod=0.834250 P_f2=0.834249 P_sm=0.834257 | nband=14602  3.4s
+   nonlinear: R=1.1290 dP_nl=9.446e-04 | light cone: dP_obs=9.547e-04 dP_nl_obs=9.160e-04
+best65 xi=0.0700 rg: yb=9.901 s+=0.4958 sig=0.2909 Emax=1.264 | rho=6.371e-04 W_in(1)=7.264e-04 W_out(1)=5.040e-04 | dP=9.884e-04 (centres 9.699e-04, lin 8.053e-04) | P_prod=0.832865 P_f2=0.832813 P_sm=0.832827 | nband=14834  6.5s
+   nonlinear: R=1.0841 dP_nl=2.102e-04 | light cone: dP_obs=2.116e-04 dP_nl_obs=2.041e-04
+best65 xi=0.0800 1L: yb=12.910 s+=0.5420 sig=0.2964 Emax=1.235 | rho=1.541e-04 W_in(1)=1.722e-04 W_out(1)=1.375e-04 | dP=2.187e-04 (centres 2.122e-04, lin 1.903e-04) | P_prod=0.836542 P_f2=0.836542 P_sm=0.836549 | nband=12850  3.3s
+   nonlinear: R=1.1054 dP_nl=4.003e-04 | light cone: dP_obs=4.048e-04 dP_nl_obs=3.876e-04
+best65 xi=0.0800 rg: yb=10.563 s+=0.5566 sig=0.2985 Emax=1.228 | rho=2.863e-04 W_in(1)=3.199e-04 W_out(1)=2.480e-04 | dP=4.195e-04 (centres 4.197e-04, lin 3.516e-04) | P_prod=0.835816 P_f2=0.835786 P_sm=0.835787 | nband=13067  5.9s
+   nonlinear: R=- dP_nl=- | light cone: dP_obs=9.667e-07 dP_nl_obs=-
+best65 xi=0.1667 1L: yb=18.633 s+=1.0000 sig=0.4339 Emax=1.369 | rho=7.517e-07 W_in(1)=6.964e-07 W_out(1)=6.530e-07 | dP=1.009e-06 (centres 9.871e-07, lin 1.029e-06) | P_prod=0.842974 P_f2=0.842976 P_sm=0.842976 | nband=5779  1.7s
+   nonlinear: R=- dP_nl=- | light cone: dP_obs=1.537e-06 dP_nl_obs=-
+best65 xi=0.1667 rg: yb=15.085 s+=1.0228 sig=0.4451 Emax=1.392 | rho=9.190e-07 W_in(1)=9.607e-07 W_out(1)=9.619e-07 | dP=1.601e-06 (centres 1.605e-06, lin 1.279e-06) | P_prod=0.842967 P_f2=0.842969 P_sm=0.842969 | nband=5899  3.8s

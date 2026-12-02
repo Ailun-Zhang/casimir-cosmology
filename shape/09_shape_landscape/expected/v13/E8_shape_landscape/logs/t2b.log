@@ -1,0 +1,68 @@
+cube [(np.float64(0.5), np.float64(298.942)), (np.float64(0.6), np.float64(249.226)), (np.float64(0.7), np.float64(194.132)), (np.float64(0.8), np.float64(134.369)), (np.float64(0.9), np.float64(42.967)), (np.float64(1.0), np.float64(-87.0)), (np.float64(1.1), np.float64(-262.239)), (np.float64(1.2), np.float64(-500.564))] radius 0.9364183580495893
+BCC [(np.float64(0.5), np.float64(232.281)), (np.float64(0.6), np.float64(167.801)), (np.float64(0.7), np.float64(83.549)), (np.float64(0.8), np.float64(-27.714)), (np.float64(0.9), np.float64(-176.366)), (np.float64(1.0), np.float64(-376.962)), (np.float64(1.1), np.float64(-649.751)), (np.float64(1.2), np.float64(-1022.818))] radius 0.7776275297987627
+{
+ "n": 6000,
+ "min_ratio_with_negative_Z": 14.542411227541695,
+ "frac_negative_with_chi_plus": 1.0,
+ "frac_chi_plus_overall": 0.15266666666666667,
+ "frac_negative_by_ratio": [
+  {
+   "lo": 1,
+   "hi": 3,
+   "n": 1779,
+   "frac_neg": 0.0,
+   "frac_neg_given_chi_plus": null,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 3,
+   "hi": 6,
+   "n": 1165,
+   "frac_neg": 0.0,
+   "frac_neg_given_chi_plus": 0.0,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 6,
+   "hi": 10,
+   "n": 802,
+   "frac_neg": 0.0,
+   "frac_neg_given_chi_plus": 0.0,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 10,
+   "hi": 15,
+   "n": 692,
+   "frac_neg": 0.001445086705202312,
+   "frac_neg_given_chi_plus": 0.005405405405405406,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 15,
+   "hi": 20,
+   "n": 454,
+   "frac_neg": 0.015418502202643172,
+   "frac_neg_given_chi_plus": 0.04895104895104895,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 20,
+   "hi": 30,
+   "n": 639,
+   "frac_neg": 0.057902973395931145,
+   "frac_neg_given_chi_plus": 0.167420814479638,
+   "frac_neg_given_chi_minus": 0.0
+  },
+  {
+   "lo": 30,
+   "hi": 40,
+   "n": 469,
+   "frac_neg": 0.0767590618336887,
+   "frac_neg_given_chi_plus": 0.22085889570552147,
+   "frac_neg_given_chi_minus": 0.0
+  }
+ ],
+ "zero_radius_cube": 0.9364183580495893,
+ "zero_radius_BCC": 0.7776275297987627
+}

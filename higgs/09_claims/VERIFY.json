@@ -18,7 +18,7 @@
    {
     "id": "Pbar_direct_run05",
     "what": "P1bar, direct (172.60 +- 0.27), equal-mass split, run05 centre",
-    "paper": "PRL claim sentence (~0.73)",
+    "paper": "PRL 'Present data and FCC-ee' (macro PbarOne, ~0.73); PRD Sec. V B",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -32,7 +32,7 @@
    {
     "id": "marginal_run05",
     "what": "P1bar for all m_t definitions, both splits; quantiles, P(P1 >= 0.5), BKPV/FJ variant",
-    "paper": "PRL (0.50-0.86); PRD Sec. V F",
+    "paper": "PRL 'Present data and FCC-ee', End Matter B; PRD Sec. V B",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -49,7 +49,7 @@
    {
     "id": "bayes_run05",
     "what": "Bayes factors B_ex, B_sel for all definitions and priors",
-    "paper": "PRL one sentence (|ln B| <= 0.75); PRD Sec. V F",
+    "paper": "PRL End Matter B (0.61-0.97); report Sec. 11.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -66,7 +66,7 @@
    {
     "id": "HLLHC_run05",
     "what": "HL-LHC discriminating power (corrected inputs)",
-    "paper": "PRD Sec. V F (1.7-2.5 sigma)",
+    "paper": "PRD Sec. VI C; report Sec. 11.7 (1.7-2.5 sigma)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -83,7 +83,7 @@
    {
     "id": "core_run05",
     "what": "C154 core: critical m_t (incl. P1 = 0.05), relative form, model composite, exclusion, future reach, figure data",
-    "paper": "PRL Fig. 2, exclusion 173.7; PRD Sec. V F",
+    "paper": "PRL Fig. 3(b), 'Present data and FCC-ee' (exclusion 173.7); report Sec. 11.7",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -100,7 +100,7 @@
    {
     "id": "Pbar_independent_MC",
     "what": "independent seeded direct Monte Carlo of P1bar (11 definitions)",
-    "paper": "PRD Sec. V F (cross-check <= 0.003)",
+    "paper": "PRD Sec. V B; report Sec. 11.5 (cross-check <= 0.003)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -117,7 +117,7 @@
    {
     "id": "MC_vs_quadrature",
     "what": "max |P1bar(MC) - P1bar(quadrature)| over the definitions",
-    "paper": "PRD Sec. V F",
+    "paper": "PRD Sec. V B; report Sec. 11.5",
     "tol_abs": 0.003,
     "tol_rel": null,
     "mode": "scalar",
@@ -131,7 +131,7 @@
    {
     "id": "crit_variants_run05",
     "what": "two-branch P2 and B3-w0 critical masses at run05 (172.380/172.764/173.131; 172.486/172.953/173.414)",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -148,7 +148,7 @@
    {
     "id": "table1_rebuild",
     "what": "Table 1 rebuilt at run05 (items, composite, matching detail)",
-    "paper": "PRL Table I",
+    "paper": "PRD Table IV",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -165,7 +165,7 @@
    {
     "id": "t1new_marginal",
     "what": "claims with the rebuilt Table 1 composite (t1new)",
-    "paper": "PRL claim sentence (rebuilt Table I composite, t1new)",
+    "paper": "PRL 'Present data and FCC-ee' (rebuilt error-budget composite, t1new)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -213,7 +213,7 @@
    {
     "id": "fcc_exclusion",
     "what": "FCC-ee exclusion strength (R18 DA-01): central P1 and B_ex = Pbar at mhat = 173.68 GeV, one-Gaussian cross-check, replication of the archived FCCee_base values",
-    "paper": "PRL End Matter B; PRD Sec. V F (PoneAtExclFCC, BexFCC)",
+    "paper": "PRL End Matter B (BexFCC); report Sec. 11.7 (PoneAtExclFCC, BexFCC)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -230,7 +230,7 @@
    {
     "id": "fcc_exclusion_P1_literal",
     "what": "central P1 at the FCC-ee exclusion threshold vs the macro value 0.023",
-    "paper": "PRL End Matter B; PRD Sec. V F (PoneAtExclFCC)",
+    "paper": "report Sec. 11.7 (PoneAtExclFCC)",
     "tol_abs": 0.0005,
     "tol_rel": null,
     "mode": "scalar",
@@ -244,7 +244,7 @@
    {
     "id": "fcc_exclusion_Bex_literal",
     "what": "B_ex at the FCC-ee exclusion threshold vs the macro value 0.033",
-    "paper": "PRL End Matter B; PRD Sec. V F (BexFCC)",
+    "paper": "PRL End Matter B; report Sec. 11.7 (BexFCC)",
     "tol_abs": 0.0005,
     "tol_rel": null,
     "mode": "scalar",
@@ -320,7 +320,7 @@
    {
     "id": "Pbar_direct_run05",
     "what": "P1bar, direct (172.60 +- 0.27), equal-mass split, run05 centre",
-    "paper": "PRL claim sentence (~0.73)",
+    "paper": "PRL 'Present data and FCC-ee' (macro PbarOne, ~0.73); PRD Sec. V B",
     "tol_abs": 1e-06,
     "tol_rel": null,
     "mode": "scalar",
@@ -334,7 +334,7 @@
    {
     "id": "marginal_run05",
     "what": "P1bar for all m_t definitions, both splits; quantiles, P(P1 >= 0.5), BKPV/FJ variant",
-    "paper": "PRL (0.50-0.86); PRD Sec. V F",
+    "paper": "PRL 'Present data and FCC-ee', End Matter B; PRD Sec. V B",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -350,7 +350,7 @@
    {
     "id": "bayes_run05",
     "what": "Bayes factors B_ex, B_sel for all definitions and priors",
-    "paper": "PRL one sentence (|ln B| <= 0.75); PRD Sec. V F",
+    "paper": "PRL End Matter B (0.61-0.97); report Sec. 11.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -366,7 +366,7 @@
    {
     "id": "HLLHC_run05",
     "what": "HL-LHC discriminating power (corrected inputs)",
-    "paper": "PRD Sec. V F (1.7-2.5 sigma)",
+    "paper": "PRD Sec. VI C; report Sec. 11.7 (1.7-2.5 sigma)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -382,7 +382,7 @@
    {
     "id": "core_run05",
     "what": "C154 core: critical m_t (incl. P1 = 0.05), relative form, model composite, exclusion, future reach, figure data",
-    "paper": "PRL Fig. 2, exclusion 173.7; PRD Sec. V F",
+    "paper": "PRL Fig. 3(b), 'Present data and FCC-ee' (exclusion 173.7); report Sec. 11.7",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -398,7 +398,7 @@
    {
     "id": "Pbar_independent_MC",
     "what": "independent seeded direct Monte Carlo of P1bar (11 definitions)",
-    "paper": "PRD Sec. V F (cross-check <= 0.003)",
+    "paper": "PRD Sec. V B; report Sec. 11.5 (cross-check <= 0.003)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -414,7 +414,7 @@
    {
     "id": "MC_vs_quadrature",
     "what": "max |P1bar(MC) - P1bar(quadrature)| over the definitions",
-    "paper": "PRD Sec. V F",
+    "paper": "PRD Sec. V B; report Sec. 11.5",
     "tol_abs": 0.003,
     "tol_rel": null,
     "mode": "scalar",
@@ -428,7 +428,7 @@
    {
     "id": "crit_variants_run05",
     "what": "two-branch P2 and B3-w0 critical masses at run05 (172.380/172.764/173.131; 172.486/172.953/173.414)",
-    "paper": "PRD Sec. V D, App. D 2",
+    "paper": "PRD Sec. V B; report Sec. 9.6",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -444,7 +444,7 @@
    {
     "id": "table1_rebuild",
     "what": "Table 1 rebuilt at run05 (items, composite, matching detail)",
-    "paper": "PRL Table I",
+    "paper": "PRD Table IV",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -460,7 +460,7 @@
    {
     "id": "t1new_marginal",
     "what": "claims with the rebuilt Table 1 composite (t1new)",
-    "paper": "PRL claim sentence (rebuilt Table I composite, t1new)",
+    "paper": "PRL 'Present data and FCC-ee' (rebuilt error-budget composite, t1new)",
     "tol_abs": 1e-10,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -522,7 +522,7 @@
    {
     "id": "full_mu_scan",
     "what": "matching-scale scan recomputed (66 node jobs)",
-    "paper": "PRL Table I 'one-loop matching'",
+    "paper": "PRL End Matter A; PRD App. D 2 (one-loop matching)",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",

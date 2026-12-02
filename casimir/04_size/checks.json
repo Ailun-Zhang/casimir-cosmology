@@ -1,0 +1,450 @@
+{
+ "step": "04_size",
+ "checks": [
+  {
+   "id": "log s1_background.py",
+   "what": "every number of the section 's1_background.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s1_background.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s1_background.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log s2_barrier_filter.py",
+   "what": "every number of the section 's2_barrier_filter.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s2_barrier_filter.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s2_barrier_filter.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log casimir_massive.py",
+   "what": "every number of the section 'casimir_massive.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/casimir_massive.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/casimir_massive.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log s5_stationary.py",
+   "what": "every number of the section 's5_stationary.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s5_stationary.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s5_stationary.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log s7_summary_numbers.py",
+   "what": "every number of the section 's7_summary_numbers.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s7_summary_numbers.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s7_summary_numbers.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log s8_shape_regular.py 30",
+   "what": "every number of the section 's8_shape_regular.py 30' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s8_shape_regular.py 30"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s8_shape_regular.py 30"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "log s4_trap.py",
+   "what": "every number of the section 's4_trap.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s4_trap.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s4_trap.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "log s5b_threshold.py",
+   "what": "every number of the section 's5b_threshold.py' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s5b_threshold.py"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s5b_threshold.py"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "log s6_wdw_trap.py 200 30",
+   "what": "every number of the section 's6_wdw_trap.py 200 30' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s6_wdw_trap.py 200 30"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s6_wdw_trap.py 200 30"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "log s6_wdw_trap.py 30 20",
+   "what": "every number of the section 's6_wdw_trap.py 30 20' vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "sections/s6_wdw_trap.py 30 20"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "sections/s6_wdw_trap.py 30 20"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ],
+   "modes": [
+    "full"
+   ]
+  },
+  {
+   "id": "named",
+   "what": "the quoted numbers vs the archived log",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "mode": "tree",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named"
+   },
+   "expected": {
+    "file": "WORK:v13/SIZE_problem/fable/archived_run_log_numbers.json",
+    "key": "named"
+   },
+   "tol_abs": 0,
+   "tol_rel": 1e-09,
+   "ignore": [
+    "code_sha256",
+    "source_sha256",
+    "script",
+    "created",
+    "wall_s",
+    "runtime_s",
+    "time_s",
+    "elapsed_s",
+    "seconds",
+    "description",
+    "wall_seconds",
+    "cpu_seconds",
+    "wall",
+    "t_wall",
+    "runtime_per_traj_s"
+   ]
+  },
+  {
+   "id": "S_E",
+   "what": "barrier action S_E = 1.2e4",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named/S_E"
+   },
+   "expected": {
+    "value": 12000.0
+   },
+   "tol_abs": 500.00000050000006,
+   "tol_rel": null
+  },
+  {
+   "id": "slope",
+   "what": "prior ~ L_0^-1.8 near the window",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named/alpha_HH"
+   },
+   "expected": {
+    "value": 1.8
+   },
+   "tol_abs": 0.05000000005000001,
+   "tol_rel": null
+  },
+  {
+   "id": "P_cond",
+   "what": "P_cond ~ 7%",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named/P_cond"
+   },
+   "expected": {
+    "value": 0.07
+   },
+   "tol_abs": 0.0050000000050000005,
+   "tol_rel": null
+  },
+  {
+   "id": "N_jordan",
+   "what": "about 1e3 e-folds before the end of inflation (Jordan frame)",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named/N_s"
+   },
+   "expected": {
+    "value": 1000
+   },
+   "tol_abs": null,
+   "tol_rel": 0.5000000005
+  },
+  {
+   "id": "N_hilltop",
+   "what": "on a hilltop the observed tilt requires more than 250",
+   "paper": "PRD Sec. VI B (size of the torus)",
+   "computed": {
+    "file": "WORK:v13/SIZE_problem/fable/run_log_numbers.json",
+    "key": "named/N_hilltop_gt_250"
+   },
+   "expected": {
+    "value": true
+   },
+   "tol_abs": 0,
+   "tol_rel": null
+  }
+ ]
+}

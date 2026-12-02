@@ -1,0 +1,81 @@
+{
+ "SM_f0_0.30": {
+  "budget": 4.761409477103126,
+  "n_states_nonzero": 5276533929880,
+  "ln_n_states": 29.294290545413077,
+  "gibbs_nonzero_only": {
+   "T": 0.17058124637322222,
+   "S_total": 33.1434186842001,
+   "U_nonzero": 4.761409477094594,
+   "S_nonzero": 33.1434186842001,
+   "U_zero": 0.0,
+   "S_zero": 0.0
+  },
+  "gibbs_with_zero_mode_oscillators": {
+   "gap_x0.5": {
+    "T": 0.14611162477703799,
+    "S_total": 55.20706228763845,
+    "U_nonzero": 1.929611752521324,
+    "S_nonzero": 15.366231747039704,
+    "U_zero": 2.8317977245807127,
+    "S_zero": 39.840830540598745
+   },
+   "gap_x1.0": {
+    "T": 0.15410567392727684,
+    "S_total": 43.66986727117923,
+    "U_nonzero": 2.6664535174533355,
+    "S_nonzero": 20.271198970095483,
+    "U_zero": 2.09495595964979,
+    "S_zero": 23.39866830108374
+   },
+   "gap_x2.0": {
+    "T": 0.16279261122707636,
+    "S_total": 36.63438146505672,
+    "U_nonzero": 3.667255220192552,
+    "S_nonzero": 26.582666546770948,
+    "U_zero": 1.0941542569107112,
+    "S_zero": 10.051714918285771
+   }
+  }
+ },
+ "free_fields": {
+  "budget": 6.802203964629691,
+  "n_states_nonzero": 343846254367853436,
+  "ln_n_states": 40.37897101740171,
+  "gibbs_nonzero_only": {
+   "T": 0.18231984795227216,
+   "S_total": 44.6979658965136,
+   "U_nonzero": 6.802203964629673,
+   "S_nonzero": 44.6979658965136,
+   "U_zero": 0.0,
+   "S_zero": 0.0
+  },
+  "gibbs_with_zero_mode_oscillators": {
+   "gap_x0.5": {
+    "T": 0.16184116980107863,
+    "S_total": 68.43474300189564,
+    "U_nonzero": 3.5467522804950424,
+    "S_nonzero": 25.840279660535693,
+    "U_zero": 3.255451684134394,
+    "S_zero": 42.594463341359955
+   },
+   "gap_x1.0": {
+    "T": 0.1679515884829319,
+    "S_total": 56.325099874315626,
+    "U_nonzero": 4.370015134250719,
+    "S_nonzero": 30.83125011627037,
+    "U_zero": 2.432188830378971,
+    "S_zero": 25.493849758045258
+   },
+   "gap_x2.0": {
+    "T": 0.17512808575780106,
+    "S_total": 48.69965994167642,
+    "U_nonzero": 5.493508794760599,
+    "S_nonzero": 37.3781034429374,
+    "U_zero": 1.3086951698687381,
+    "S_zero": 11.321556498739021
+   }
+  }
+ },
+ "note": "No momentum or charge constraint imposed, so the count is an upper bound. Zero-mode part is an oscillator estimate with the quoted gaps; the entropy of the observable universe today is of order 1e88-1e90 in radiation."
+}

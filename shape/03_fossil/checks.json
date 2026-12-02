@@ -4,7 +4,7 @@
   {
    "id": "C58",
    "what": "turning-point states, floor, gain",
-   "paper": "PRD Sec. VII C",
+   "paper": "PRD Sec. IV C",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C58_turning_point_states/C58_results.json"
@@ -32,7 +32,7 @@
   {
    "id": "C62",
    "what": "pivot calibration",
-   "paper": "PRD Sec. IV C (`sec:turning`)",
+   "paper": "PRD Sec. II D (`sec:turning`)",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C62_SM_pivot/C62_results.json"
@@ -60,7 +60,7 @@
   {
    "id": "C63",
    "what": "rolling plateau fossil",
-   "paper": "PRD Sec. VII E",
+   "paper": "PRD Sec. IV E",
    "mode": "tree",
    "computed": {
     "file": "WORK:r5/C63_rolling_fossil/C63_results.json"
@@ -88,7 +88,7 @@
   {
    "id": "C77",
    "what": "preparation-time sensitivity",
-   "paper": "PRD Sec. VII E",
+   "paper": "PRD Sec. IV E",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C77/C77_results.json"
@@ -116,7 +116,7 @@
   {
    "id": "C82",
    "what": "fossil vs xi, median coefficient, side difference",
-   "paper": "PRD Sec. VII E, Table III",
+   "paper": "PRD Sec. IV E, Table III",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C82/C82_results.json"
@@ -159,7 +159,7 @@
   {
    "id": "median_coeff",
    "what": "median ln(Lmax/Lmin)/sigma_E = 1.588",
-   "paper": "PRD Sec. VII E (FOS-04)",
+   "paper": "PRD Sec. IV E (FOS-04)",
    "computed": {
     "file": "WORK:fu/C82/C82_results.json",
     "key": "median_coeff"
@@ -174,7 +174,7 @@
   {
    "id": "C143",
    "what": "observable relations",
-   "paper": "PRD Sec. VII E",
+   "paper": "PRD Sec. IV E",
    "mode": "tree",
    "computed": {
     "file": "WORK:r2/observables/run01/C143_observables.json"
@@ -215,7 +215,7 @@
   {
    "id": "K_19p32_C143",
    "what": "K(19.32) = 24.5501",
-   "paper": "PRD App. E 2 (FLOOR-01)",
+   "paper": "PRD App. C 2 (FLOOR-01)",
    "computed": {
     "file": "WORK:r2/observables/run01/C143_observables.json",
     "key": "F_kappaE"
@@ -230,7 +230,7 @@
   {
    "id": "dlnsigma",
    "what": "dln sigma_E/dln kappa_E = 1.366",
-   "paper": "PRD Sec. VII E (FOS-14)",
+   "paper": "PRD Sec. IV E (FOS-14)",
    "computed": {
     "file": "WORK:r2/observables/run01/C143_observables.json",
     "key": "dlnsigma_dlnkappa"
@@ -286,7 +286,7 @@
   {
    "id": "C76_summary",
    "what": "xi = 0.30 ensemble statistics",
-   "paper": "PRD Sec. VII E (FOS-07)",
+   "paper": "report Sec. 15.6 (FOS-07)",
    "mode": "tree",
    "computed": {
     "file": "WORK:fu/C76/C76_summary.json"

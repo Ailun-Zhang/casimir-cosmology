@@ -50,13 +50,13 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | Number | Package output (work tree) : key | Archived source |
 |---|---|---|---|
-| PRL Table I; PRD Sec. V E–F | m_c^pole 172.5024/172.9595/173.4184 (α_s 0.1180) | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit/0.1180/P1=*` | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit.0.1180` |
-| PRL Fig. 2(a); Table I | α_s 0.1171: 172.156/172.611/173.069; 0.1189: 172.849/173.308/173.768 | same : `crit/0.1171`, `crit/0.1189` | same |
-| PRL text | P₁(172.60) = 0.8426; P₁(172.52) = 0.8909 | same : `P1/172.6`, `P1/172.52` | same |
-| PRL Fig. 2(a) | P₁ grid 172.0…173.8 | same : `P1_grid` | same |
-| PRL headline | λ_c(μ_b) −0.0091339/−0.0121415/−0.0151849 | same : `lam_c` | same |
-| PRL Table I (cross-term row) | −0.0802/−0.1180/−0.1600 vs no cross term | same : `shift_vs_T14b/0.1180` | same |
-| PRD Sec. V C, App. C 4 | RG closure 0.994/0.973/0.993/0.990 | `r3/holonomy_cross/run05/C149_coulomb_check.json` : `<r>/closure_Z` | same archived file |
-| PRD Sec. V C, App. C 4 | top chiral G(m_t²), B/(q_Φ² m²) | `r3/holonomy_cross/run04/C149_top_chiral.json` | same archived file |
-| PRD Sec. V C–D, App. C 4 | node widths γ(m_t, u) with cross terms | `r3/holonomy_cross/run05/shards/X_{main,als}_u*.json` : `cols/*/gamma` | same archived shards |
-| PRL main text and End Matter A (field-by-field split); PRD Table V, row "Further cross terms"; report Sec. 8.6 | split of the run05 cross-term shift: total −0.0802/−0.1180/−0.1600 GeV; SU(3)–top −0.0403, vev mixing + Coulomb +0.0275, top chiral −0.0219 GeV at P₁ = 1/2 (R5-049…053) | `w/claims_run05/run01/cross_decomp/cross_decomp_summary.json` (`cross_decomp.py post`) | `expected/w/claims_run05/run01/cross_decomp/` (+ 66 node shards; C161 step 6) |
+| Letter Eq. (7), 'Top-quark criterion'; PRD Sec. V B, Table IV | m_c^pole 172.5024/172.9595/173.4184 (α_s 0.1180) | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit/0.1180/P1=*` | `r3/holonomy_cross/run05/C149_run05_summary.json` : `crit.0.1180` |
+| Letter Fig. 3(a), 'Top-quark criterion' (±0.35 GeV); report Sec. 8.6 | α_s 0.1171: 172.156/172.611/173.069; 0.1189: 172.849/173.308/173.768 | same : `crit/0.1171`, `crit/0.1189` | same |
+| Letter, 'A universe that begins small' and 'Present data and FCC-ee' (0.84); report Sec. 10.4 (0.891) | P₁(172.60) = 0.8426; P₁(172.52) = 0.8909 | same : `P1/172.6`, `P1/172.52` | same |
+| PRL Fig. 3(a) | P₁ grid 172.0…173.8 | same : `P1_grid` | same |
+| Letter, 'Top-quark criterion' (about −0.012); PRD Sec. V B (−0.0121) | λ_c(μ_b) −0.0091339/−0.0121415/−0.0151849 | same : `lam_c` | same |
+| Letter End Matter A (−0.12 GeV); PRD App. D 3 | −0.0802/−0.1180/−0.1600 vs no cross term | same : `shift_vs_T14b/0.1180` | same |
+| PRD App. D 3 (97–99 %); report Sec. 6.8 | RG closure 0.994/0.973/0.993/0.990 | `r3/holonomy_cross/run05/C149_coulomb_check.json` : `<r>/closure_Z` | same archived file |
+| PRD App. D 3 | top chiral G(m_t²), B/(q_Φ² m²) | `r3/holonomy_cross/run04/C149_top_chiral.json` | same archived file |
+| PRD Sec. V B; App. D 3 | node widths γ(m_t, u) with cross terms | `r3/holonomy_cross/run05/shards/X_{main,als}_u*.json` : `cols/*/gamma` | same archived shards |
+| Letter End Matter A (field-by-field split); PRD App. D 3; report Sec. 8.6 | split of the run05 cross-term shift: total −0.0802/−0.1180/−0.1600 GeV; SU(3)–top −0.0403, vev mixing + Coulomb +0.0275, top chiral −0.0219 GeV at P₁ = 1/2 (R5-049…053) | `w/claims_run05/run01/cross_decomp/cross_decomp_summary.json` (`cross_decomp.py post`) | `expected/w/claims_run05/run01/cross_decomp/` (+ 66 node shards; C161 step 6) |

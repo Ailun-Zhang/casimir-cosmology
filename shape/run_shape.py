@@ -13,7 +13,8 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = ['01_emptiness_gate', '02_realtime_theorem', '03_fossil', '04_nonlinear_survival', '05_moyal_wdw', '06_primordial_spectra']
+STEPS = ['01_emptiness_gate', '02_realtime_theorem', '03_fossil', '04_nonlinear_survival', '05_moyal_wdw', '06_primordial_spectra',
+         '07_entropy_bound', '08_survival_bound', '09_shape_landscape', '10_beginnings']  # 07-10: version 1.3.0
 REDUCED = []
 
 

@@ -13,7 +13,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = ['01_sm_casimir_weight', '02_zero_mode_energy', '03_shape_hessian']
+STEPS = ['01_sm_casimir_weight', '02_zero_mode_energy', '03_shape_hessian', '04_size']  # 04: version 1.3.0
 REDUCED = []
 
 

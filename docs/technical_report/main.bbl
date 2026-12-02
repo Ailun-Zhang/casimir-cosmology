@@ -21,6 +21,12 @@ Alan Zhang.
   2026.
 \newblock {N}ot independently peer reviewed.
 
+\bibitem{Zhang:2026gva}
+Alan Zhang and Ye~Zhou.
+\newblock {How much averaged null energy must an anisotropic bounce violate?},
+  8 2026.
+\newblock \href {https://arxiv.org/abs/2608.29556} {\path{arXiv:2608.29556}}.
+
 \bibitem{Degrassi:2012ry}
 Giuseppe Degrassi, Stefano Di~Vita, Joan Elias-Miro, Jose~R. Espinosa, Gian~F.
   Giudice, Gino Isidori, and Alessandro Strumia.
@@ -56,6 +62,15 @@ Anders Andreassen, William Frost, and Matthew~D. Schwartz.
 \newblock \href {https://arxiv.org/abs/1707.08124} {\path{arXiv:1707.08124}},
   \href {https://doi.org/10.1103/PhysRevD.97.056006}
   {\path{doi:10.1103/PhysRevD.97.056006}}.
+
+\bibitem{Bars:2013vba}
+Itzhak Bars, Paul~J. Steinhardt, and Neil Turok.
+\newblock Cyclic cosmology, conformal symmetry and the metastability of the
+  {Higgs}.
+\newblock {\em Phys. Lett. B}, 726:50, 2013.
+\newblock \href {https://arxiv.org/abs/1307.8106} {\path{arXiv:1307.8106}},
+  \href {https://doi.org/10.1016/j.physletb.2013.08.071}
+  {\path{doi:10.1016/j.physletb.2013.08.071}}.
 
 \bibitem{Espinosa:2007qp}
 J.~R. Espinosa, G.~F. Giudice, and A.~Riotto.
@@ -142,6 +157,30 @@ S.~Dubovsky, T.~Gregoire, A.~Nicolis, and R.~Rattazzi.
   {https://doi.org/10.1088/1126-6708/2006/03/025}
   {\path{doi:10.1088/1126-6708/2006/03/025}}.
 
+\bibitem{Deffayet:2010qz}
+Cedric Deffayet, Oriol Pujolas, Ignacy Sawicki, and Alexander Vikman.
+\newblock {Imperfect Dark Energy from Kinetic Gravity Braiding}.
+\newblock {\em JCAP}, 2010(10):026, 2010.
+\newblock \href {https://arxiv.org/abs/1008.0048} {\path{arXiv:1008.0048}},
+  \href {https://doi.org/10.1088/1475-7516/2010/10/026}
+  {\path{doi:10.1088/1475-7516/2010/10/026}}.
+
+\bibitem{Easson:2011zy}
+Damien~A. Easson, Ignacy Sawicki, and Alexander Vikman.
+\newblock {G-Bounce}.
+\newblock {\em JCAP}, 2011(11):021, 2011.
+\newblock \href {https://arxiv.org/abs/1109.1047} {\path{arXiv:1109.1047}},
+  \href {https://doi.org/10.1088/1475-7516/2011/11/021}
+  {\path{doi:10.1088/1475-7516/2011/11/021}}.
+
+\bibitem{Ijjas:2016tpn}
+Anna Ijjas and Paul~J. Steinhardt.
+\newblock {Classically stable nonsingular cosmological bounces}.
+\newblock {\em Phys. Rev. Lett.}, 117(12):121304, 2016.
+\newblock \href {https://arxiv.org/abs/1606.08880} {\path{arXiv:1606.08880}},
+  \href {https://doi.org/10.1103/PhysRevLett.117.121304}
+  {\path{doi:10.1103/PhysRevLett.117.121304}}.
+
 \bibitem{Kobayashi:2016xpl}
 Tsutomu Kobayashi.
 \newblock {Generic instabilities of nonsingular cosmologies in Horndeski
@@ -151,13 +190,14 @@ Tsutomu Kobayashi.
   \href {https://doi.org/10.1103/PhysRevD.94.043511}
   {\path{doi:10.1103/PhysRevD.94.043511}}.
 
-\bibitem{Ijjas:2016tpn}
-Anna Ijjas and Paul~J. Steinhardt.
-\newblock {Classically stable nonsingular cosmological bounces}.
-\newblock {\em Phys. Rev. Lett.}, 117(12):121304, 2016.
-\newblock \href {https://arxiv.org/abs/1606.08880} {\path{arXiv:1606.08880}},
-  \href {https://doi.org/10.1103/PhysRevLett.117.121304}
-  {\path{doi:10.1103/PhysRevLett.117.121304}}.
+\bibitem{Dobre:2017pnt}
+David~A. Dobre, Andrei~V. Frolov, Jos{\'e}~T. G{\'a}lvez~Ghersi, Sabir
+  Ramazanov, and Alexander Vikman.
+\newblock {Unbraiding the Bounce: Superluminality around the Corner}.
+\newblock {\em JCAP}, 2018(03):020, 2018.
+\newblock \href {https://arxiv.org/abs/1712.10272} {\path{arXiv:1712.10272}},
+  \href {https://doi.org/10.1088/1475-7516/2018/03/020}
+  {\path{doi:10.1088/1475-7516/2018/03/020}}.
 
 \bibitem{DeWitt:1979dd}
 Bryce~S. DeWitt, Charles~F. Hart, and Christopher~J. Isham.
@@ -521,12 +561,6 @@ Ryota Himeno, Atsushi~J. Nishizawa, and Kiyotomo Ichiki.
   Topology}, 10 2026.
 \newblock \href {https://arxiv.org/abs/2610.05960} {\path{arXiv:2610.05960}}.
 
-\bibitem{Zhou:2026szo}
-Ye~Zhou and Alan Zhang.
-\newblock {Null Completeness and Directional Rigidity in Bianchi I Spacetimes},
-  8 2026.
-\newblock \href {https://arxiv.org/abs/2608.29556} {\path{arXiv:2608.29556}}.
-
 \bibitem{Kiefer:1994gp}
 C.~Kiefer and H.~D. Zeh.
 \newblock Arrow of time in a recollapsing quantum universe.
@@ -576,6 +610,14 @@ Werner Rodejohann and He~Zhang.
 \newblock \href {https://arxiv.org/abs/1203.3825} {\path{arXiv:1203.3825}},
   \href {https://doi.org/10.1007/JHEP06(2012)022}
   {\path{doi:10.1007/JHEP06(2012)022}}.
+
+\bibitem{Branchina:2013jra}
+Vincenzo Branchina and Emanuele Messina.
+\newblock {Stability, Higgs Boson Mass and New Physics}.
+\newblock {\em Phys. Rev. Lett.}, 111:241801, 2013.
+\newblock \href {https://arxiv.org/abs/1307.5193} {\path{arXiv:1307.5193}},
+  \href {https://doi.org/10.1103/PhysRevLett.111.241801}
+  {\path{doi:10.1103/PhysRevLett.111.241801}}.
 
 \bibitem{Hoang:2020iah}
 Andr{\'e}~H. Hoang.
@@ -730,6 +772,13 @@ Sidney~R. Coleman and Erick~J. Weinberg.
 \newblock {\em Phys. Rev. D}, 7:1888--1910, 1973.
 \newblock \href {https://doi.org/10.1103/PhysRevD.7.1888}
   {\path{doi:10.1103/PhysRevD.7.1888}}.
+
+\bibitem{ORaifeartaigh:1986hi}
+L.~O'Raifeartaigh, A.~Wipf, and H.~Yoneyama.
+\newblock The constraint effective potential.
+\newblock {\em Nucl. Phys. B}, 271:653, 1986.
+\newblock \href {https://doi.org/10.1016/S0550-3213(86)80031-1}
+  {\path{doi:10.1016/S0550-3213(86)80031-1}}.
 
 \bibitem{Kosztin:1996fh}
 Ioan Kosztin, Byron Faber, and Klaus Schulten.
@@ -1211,6 +1260,38 @@ Arvind Borde, Alan~H. Guth, and Alexander Vilenkin.
 \newblock \href {https://doi.org/10.1103/PhysRevLett.90.151301}
   {\path{doi:10.1103/PhysRevLett.90.151301}}.
 
+\bibitem{Egan:2009yy}
+Chas~A. Egan and Charles~H. Lineweaver.
+\newblock {A Larger Estimate of the Entropy of the Universe}.
+\newblock {\em Astrophys. J.}, 710:1825--1834, 2010.
+\newblock \href {https://arxiv.org/abs/0909.3983} {\path{arXiv:0909.3983}},
+  \href {https://doi.org/10.1088/0004-637X/710/2/1825}
+  {\path{doi:10.1088/0004-637X/710/2/1825}}.
+
+\bibitem{Penrose:1980ge}
+Roger Penrose.
+\newblock {Singularities and time-asymmetry}.
+\newblock In S.~W. Hawking and W.~Israel, editors, {\em General Relativity: An
+  Einstein Centenary Survey}, pages 581--638. Cambridge University Press,
+  Cambridge, 1979.
+
+\bibitem{Hartle:2011rb}
+James Hartle and Thomas Hertog.
+\newblock {Arrows of Time in the Bouncing Universes of the No-boundary Quantum
+  State}.
+\newblock {\em Phys. Rev. D}, 85:103524, 2012.
+\newblock \href {https://arxiv.org/abs/1104.1733} {\path{arXiv:1104.1733}},
+  \href {https://doi.org/10.1103/PhysRevD.85.103524}
+  {\path{doi:10.1103/PhysRevD.85.103524}}.
+
+\bibitem{Vilenkin:2013rza}
+Alexander Vilenkin.
+\newblock {Arrows of time and the beginning of the universe}.
+\newblock {\em Phys. Rev. D}, 88:043516, 2013.
+\newblock \href {https://arxiv.org/abs/1305.3836} {\path{arXiv:1305.3836}},
+  \href {https://doi.org/10.1103/PhysRevD.88.043516}
+  {\path{doi:10.1103/PhysRevD.88.043516}}.
+
 \bibitem{Obers:1999um}
 N.~A. Obers and B.~Pioline.
 \newblock {Eisenstein series and string thresholds}.
@@ -1361,6 +1442,29 @@ G.~W. Gibbons and J.~B. Hartle.
 \newblock {\em Phys. Rev. D}, 42:2458--2468, 1990.
 \newblock \href {https://doi.org/10.1103/PhysRevD.42.2458}
   {\path{doi:10.1103/PhysRevD.42.2458}}.
+
+\bibitem{Louko:1989up}
+Jorma Louko and Peter~J. Ruback.
+\newblock {Spatially flat quantum cosmology}.
+\newblock {\em Class. Quant. Grav.}, 8:91--122, 1991.
+\newblock \href {https://doi.org/10.1088/0264-9381/8/1/013}
+  {\path{doi:10.1088/0264-9381/8/1/013}}.
+
+\bibitem{LandauPollak1961}
+H.~J. Landau and H.~O. Pollak.
+\newblock {Prolate spheroidal wave functions, Fourier analysis and uncertainty.
+  II}.
+\newblock {\em Bell Syst. Tech. J.}, 40:65--84, 1961.
+\newblock \href {https://doi.org/10.1002/j.1538-7305.1961.tb03977.x}
+  {\path{doi:10.1002/j.1538-7305.1961.tb03977.x}}.
+
+\bibitem{Slepian1964}
+David Slepian.
+\newblock {Prolate spheroidal wave functions, Fourier analysis and uncertainty.
+  IV: Extensions to many dimensions; generalized prolate spheroidal functions}.
+\newblock {\em Bell Syst. Tech. J.}, 43:3009--3057, 1964.
+\newblock \href {https://doi.org/10.1002/j.1538-7305.1964.tb01037.x}
+  {\path{doi:10.1002/j.1538-7305.1964.tb01037.x}}.
 
 \bibitem{SPT-3G:2025bzu}
 E.~Camphuis et~al.

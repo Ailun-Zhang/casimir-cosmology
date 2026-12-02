@@ -1,0 +1,20 @@
+{
+ "tables/U_table_eff_mt172.20.npz": {
+  "source": "04_calculations/results/20261015_claude_v12_writing/claims_run05/run01/xi_run05/tables/U_table_eff_mt172.20.npz",
+  "sha256": "57da52fbe695bcb65d338593fa8af2c8517de60714b40174ce6a645fb2596187",
+  "bytes": 1716010,
+  "note": "run05 potential table (higgs/07_realtime_xi --full, nm_model.py tables)"
+ },
+ "tables/U_table_eff_mt172.60.npz": {
+  "source": "04_calculations/results/20261015_claude_v12_writing/claims_run05/run01/xi_run05/tables/U_table_eff_mt172.60.npz",
+  "sha256": "97df40c3446ecfbde80ebc5c875fd781cca27ee27b01f479e5f43fa61e622bc9",
+  "bytes": 1715950,
+  "note": "run05 potential table (higgs/07_realtime_xi --full, nm_model.py tables)"
+ },
+ "tables/U_table_eff_mt172.96.npz": {
+  "source": "04_calculations/results/20261015_claude_v12_writing/claims_run05/run01/xi_run05/tables/U_table_eff_mt172.96.npz",
+  "sha256": "a5f466b7926d0886e768a73bf51fcf055dc8181fc9f5a8e3b6c313fc3bea6163",
+  "bytes": 1715914,
+  "note": "run05 potential table (higgs/07_realtime_xi --full, nm_model.py tables)"
+ }
+}

@@ -1,6 +1,7 @@
 # cmb/ — reading the shape fossil in the CMB (DNEC v12)
 
-This chain reproduces PRD Sec. VIII B (s10_sky.tex) and the appendices on the CMB covariance and the conditional evidence:
+This chain reproduces PRD Sec. VI B (`sec:sky`) and report Secs. 17 and 21 (the CMB covariance, an appendix of the earlier
+paper versions, and the conditional evidence):
 the T+E harmonic covariance of a three-torus, the shape Fisher information and exact Gaussian KL divergences
 (ideal full sky), the E-plane fossil ensemble with the universal read edge u_max ≈ 1.02–1.04 d_LSS, the joint
 readability P(read ∧ no circles | L₀) (peak 0.344 at L₀ = 1.075 d_LSS, ≥ 0.1 for [1.018, 1.183], integrated measure

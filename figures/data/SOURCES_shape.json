@@ -220,6 +220,46 @@
    "figures": [
     "prd_primordial"
    ]
+  },
+  "shape/E2/A_fatemap.csv": {
+   "source": "04_calculations/results/20261201_restructure/E2_survival_bound/A_fatemap.csv",
+   "sha256": "10f5aa0d39e89ef17d4b21ffe2eedae46ee50e0db160b04be10fe7757882c60d",
+   "bytes": 2095,
+   "use": "E2: fate map, eigenvalue table, B(h|t_x|) and results.json (B_table, C_thresholds, A)",
+   "figures": [
+    "prd_nonlinear_survival"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "shape/E2/B_lambda0.csv": {
+   "source": "04_calculations/results/20261201_restructure/E2_survival_bound/B_lambda0.csv",
+   "sha256": "689cdc51638ef5d74416690c3303e708e84188a8fe32d0d56ac2a3c10ce23ba6",
+   "bytes": 10272,
+   "use": "E2: fate map, eigenvalue table, B(h|t_x|) and results.json (B_table, C_thresholds, A)",
+   "figures": [
+    "prd_nonlinear_survival"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "shape/E2/C_B_vs_tx.csv": {
+   "source": "04_calculations/results/20261201_restructure/E2_survival_bound/C_B_vs_tx.csv",
+   "sha256": "1e1e94cd63aa94f202564463b5e6e99f2bb2c22ddba1b26814ee3541de34bd44",
+   "bytes": 6089,
+   "use": "E2: fate map, eigenvalue table, B(h|t_x|) and results.json (B_table, C_thresholds, A)",
+   "figures": [
+    "prd_nonlinear_survival"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
+  },
+  "shape/E2/results.json": {
+   "source": "04_calculations/results/20261201_restructure/E2_survival_bound/results.json",
+   "sha256": "171740ed1aa3a1ae0acfd63fa76d61969c0d9df818291d2a3b0cbf4a47bb57b3",
+   "bytes": 53977,
+   "use": "E2: fate map, eigenvalue table, B(h|t_x|) and results.json (B_table, C_thresholds, A)",
+   "figures": [
+    "prd_nonlinear_survival"
+   ],
+   "added": "package version 1.3.0 (2026-12-01)"
   }
  }
 }

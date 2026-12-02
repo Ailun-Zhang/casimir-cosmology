@@ -18,7 +18,7 @@
    {
     "id": "C57_all",
     "what": "all C57 numbers (Z_2 sums, N_C of eight spin structures, Hessians, kappa, gains)",
-    "paper": "PRD Sec. IV B; App. B 1, Table IV",
+    "paper": "PRD Sec. II C; App. B 1, Table V",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "NC_AAA",
     "what": "N_C(AAA) = +25.515",
-    "paper": "PRD Eq. eq:pa-NC; Sec. IV (BKG-10)",
+    "paper": "PRD Eq. eq:pa-NC; Sec. II C (BKG-10)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -49,7 +49,7 @@
    {
     "id": "NC_PPP",
     "what": "N_C(PPP) = -30",
-    "paper": "PRD Sec. IV A text",
+    "paper": "PRD Sec. II C text",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -77,7 +77,7 @@
    {
     "id": "C68_all",
     "what": "all C68 numbers (holonomy sectors, preparation rows)",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "PRD App. B 1; report Sec. 3.5",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -94,7 +94,7 @@
    {
     "id": "PPP_centre",
     "what": "PPP + SU(3) centre (1,1,1): N_C = 11.2",
-    "paper": "PRD Sec. IV B (sec:pa-spin)",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -108,7 +108,7 @@
    {
     "id": "PPP_Ymax",
     "what": "PPP hypercharge maximum N_C = 17.8",
-    "paper": "PRD Sec. IV B",
+    "paper": "PRD App. B 1",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -122,7 +122,7 @@
    {
     "id": "AAA_centre111",
     "what": "AAA centre on three cycles: 9.86",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -136,7 +136,7 @@
    {
     "id": "AAA_centre100",
     "what": "AAA centre on one cycle: 22.74",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -187,7 +187,7 @@
    {
     "id": "C57_all",
     "what": "all C57 numbers (Z_2 sums, N_C of eight spin structures, Hessians, kappa, gains)",
-    "paper": "PRD Sec. IV B; App. B 1, Table IV",
+    "paper": "PRD Sec. II C; App. B 1, Table V",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -203,7 +203,7 @@
    {
     "id": "NC_AAA",
     "what": "N_C(AAA) = +25.515",
-    "paper": "PRD Eq. eq:pa-NC; Sec. IV (BKG-10)",
+    "paper": "PRD Eq. eq:pa-NC; Sec. II C (BKG-10)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -217,7 +217,7 @@
    {
     "id": "NC_PPP",
     "what": "N_C(PPP) = -30",
-    "paper": "PRD Sec. IV A text",
+    "paper": "PRD Sec. II C text",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -245,7 +245,7 @@
    {
     "id": "C68_all",
     "what": "all C68 numbers (holonomy sectors, preparation rows)",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "PRD App. B 1; report Sec. 3.5",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -261,7 +261,7 @@
    {
     "id": "PPP_centre",
     "what": "PPP + SU(3) centre (1,1,1): N_C = 11.2",
-    "paper": "PRD Sec. IV B (sec:pa-spin)",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -275,7 +275,7 @@
    {
     "id": "PPP_Ymax",
     "what": "PPP hypercharge maximum N_C = 17.8",
-    "paper": "PRD Sec. IV B",
+    "paper": "PRD App. B 1",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -289,7 +289,7 @@
    {
     "id": "AAA_centre111",
     "what": "AAA centre on three cycles: 9.86",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -303,7 +303,7 @@
    {
     "id": "AAA_centre100",
     "what": "AAA centre on one cycle: 22.74",
-    "paper": "PRD Sec. IV B; App. B 1",
+    "paper": "report Sec. 3.5",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",

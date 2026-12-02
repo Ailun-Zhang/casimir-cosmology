@@ -35,7 +35,7 @@
    {
     "id": "C72_analysis",
     "what": "C72 analysis parts A-E",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "C72_summary",
     "what": "C72 summary (r band, Higgs cost, fossil table)",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -69,7 +69,7 @@
    {
     "id": "xi_dmc_lam001",
     "what": "zero-mode fraction xi (exact-local DMC, lambda = 0.01) = 0.2999",
-    "paper": "PRD Sec. IV B; App. B 2 (BKG-11)",
+    "paper": "PRD Sec. II C; App. B 2 (BKG-11)",
     "tol_abs": null,
     "tol_rel": 1e-06,
     "mode": "scalar",
@@ -111,7 +111,7 @@
    {
     "id": "C78",
     "what": "next-order holonomy curvature, dQ, dr",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -128,7 +128,7 @@
    {
     "id": "C81",
     "what": "Higgs zero-mode mass, r_first_order = 0.2826",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -145,7 +145,7 @@
    {
     "id": "xi_next",
     "what": "next-order xi = 0.2826 (about 0.28)",
-    "paper": "PRD Sec. IV B (BKG-11 next order)",
+    "paper": "PRD Sec. II C (BKG-11 next order)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -199,7 +199,7 @@
    {
     "id": "C72_dmc_full",
     "what": "production DMC energies, extrapolated per case (rows are stored in completion order)",
-    "paper": "PRD App. B 2",
+    "paper": "PRD App. B 2; report Sec. 4.4",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -215,7 +215,7 @@
    {
     "id": "C72_analysis",
     "what": "C72 analysis parts A-E",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -231,7 +231,7 @@
    {
     "id": "C72_summary",
     "what": "C72 summary (r band, Higgs cost, fossil table)",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-09,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -247,7 +247,7 @@
    {
     "id": "xi_dmc_lam001",
     "what": "zero-mode fraction xi (exact-local DMC, lambda = 0.01) = 0.2999",
-    "paper": "PRD Sec. IV B; App. B 2 (BKG-11)",
+    "paper": "PRD Sec. II C; App. B 2 (BKG-11)",
     "tol_abs": null,
     "tol_rel": 1e-06,
     "mode": "scalar",
@@ -289,7 +289,7 @@
    {
     "id": "C78",
     "what": "next-order holonomy curvature, dQ, dr",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -305,7 +305,7 @@
    {
     "id": "C81",
     "what": "Higgs zero-mode mass, r_first_order = 0.2826",
-    "paper": "PRD Sec. IV B; App. B 2",
+    "paper": "PRD Sec. II C; App. B 2",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -321,7 +321,7 @@
    {
     "id": "xi_next",
     "what": "next-order xi = 0.2826 (about 0.28)",
-    "paper": "PRD Sec. IV B (BKG-11 next order)",
+    "paper": "PRD Sec. II C (BKG-11 next order)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",

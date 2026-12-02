@@ -28,6 +28,9 @@ explicit ξ_H; plateau cosh background); see the derivations D108–D132 named i
 10_universality .......... |λ_c| scaling with transit duration and couplings; spin-structure and flux sectors
 11_inflation_stability ... MMR2021-type all-mode bound ξ_inf during inflation
 12_two_branch ............ both branches: GH interference, P₂ = P₁²/w₀, Fréchet bounds
+13_lifetime .............. half-life N* of static boxes, effective duration N_eff, later starts (reads 04, 09, zmlib)
+14_joint_modes ........... non-zero modes across the Hubble exit: further loss, shift of ξ_c (reads 07, zmlib)
+15_scope ................. portal / mixed non-minimal coupling, seesaw, singlet: scope of the criterion (reads 04, 07)
 ```
 `zmlib/` holds the shared modules (one canonical copy; code changes listed in `zmlib/PACKAGE_PATCHES.json`),
 `data/` the few archived inputs produced outside this package (round-1 DMC shape spline `S3_prop.json`, round-2
@@ -67,6 +70,9 @@ production code forces single-threaded BLAS and parallelises over node jobs (`--
 | 10 | 82 s | 3543 s (U156_coup is capped at 3 workers inside) | — |
 | 11 | 73 s | 276 s (15): 95-job scan 166 s | — |
 | 12 | 28 s | 410 s (TDSE 359 s, 2 workers inside) | — |
+| 13 | 6 s | = quick | about 10 s |
+| 14 | 31 s | 948 s (one process, 116 commands) | about 23 CPU-min |
+| 15 | 81 s | not rerun (22 node jobs, about 13 min each for δ > 0, 2 processes) | — |
 
 Total `run_higgs.py --full` ≈ 2.6 h on this machine (dominated by 10, 05, 04, 09).
 
@@ -86,6 +92,9 @@ Total `run_higgs.py --full` ≈ 2.6 h on this machine (dominated by 10, 05, 04, 
 | higgs/10_universality | 7/7 | - | 8/8 |
 | higgs/11_inflation_stability | 5/5 | - | 6/6 |
 | higgs/12_two_branch | 3/3 | - | 4/4 |
+| higgs/13_lifetime | 18/18 | - | 18/18 |
+| higgs/14_joint_modes | 20/20 | - | 34/34 |
+| higgs/15_scope | 17/17 | - | - |
 <!-- VERIFY-SUMMARY-END -->
 
 ## Headline numbers → where they are reproduced

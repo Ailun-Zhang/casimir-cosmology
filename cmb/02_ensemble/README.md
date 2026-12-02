@@ -37,13 +37,13 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number (id) | output : key | archived source |
 |---|---|---|---|
-| PRD Sec. VIII B, Fig. 7 (P(read\|L₀)) | P_joint peak 0.3440 at 1.075 (CMB-02) | `ai/cmb_ensemble/run01/results/S3_postcheck.json` : `variants/TE80_grid/modes/mid/{Pj_max,L0_Pj_max}` | `04_calculations/results/20261013_argon_codex_intake/cmb_ensemble/run01/results/S3_postcheck.json` |
-| PRD Sec. VIII B | P_joint ≥ 0.1 for [1.0175, 1.1825]; ≥ 0.3 / 0.2 / 0.05 windows (CMB-03, 04) | same : `.../win_joint/{0.1,0.3,0.2,0.05}` | same |
-| PRD Sec. VIII B | integrated measure 0.04223 (CMB-05); representative window [1.0931, 1.1394] (CMB-06) | same : `.../mean_span`, `.../rep_window` | same |
-| PRD Sec. VIII B | P_cond ≥ 0.5 up to 1.090 (CMB-07) | same : `.../win_cond/0.5` | same |
-| PRD Sec. VIII B | read edge u_max 1.021–1.039 (CMB-01) | same : `variants/TE80_grid/edges` | same |
-| PRD Sec. VIII B | noise 0.313 / 0.0384; T only 0.286 / 0.0352 (CMB-10, 11) | same : `variants/{noise_TE80_grid,T80_grid}/modes/mid/*` | same |
-| PRD Sec. VIII B | next order 0.377 at 1.065; [1.015, 1.1675]; 0.0421; rep window [1.082, 1.128] (CMB-14..17) | `r3/shape_hardening/run01/ensemble/C153_ensemble.json` : `results/0.0940/variants/TE80_grid/mid/*` | `.../20261014_claude_v12_r3/shape_hardening/run01/ensemble/C153_ensemble.json` |
-| PRD Sec. VIII B, Fig. 7 (mechanism: D_prof vs u) | 55 fossils (columns: xi = sin 3θ, s = L₀/d_LSS, u) | `r3/cleanup_t12/run01/fossil_table_v2.csv` | `.../cleanup_t12/run01/fossil_table_v2.csv` |
-| PRD Sec. VIII B | near-window packet 1.7 %, α = 17.6 for P = 0.5 (CMB-12, 13) | `ai/cmb_ensemble/run01/priors/priors_summary.json`, `P4_size_prior_ens.json` | `.../cmb_ensemble/run01/priors/` |
-| PRD App. F | KL table, profiles (TE30/40/80, T80, fixed/profiled), Brent, convergence | `ai/cmb_ensemble/run01/results/{kl_table,S2_profiles,S2_brent,S4_convergence,S4_noise,S3_analysis}.json` (archived; `--full` recomputes) | `.../cmb_ensemble/run01/results/` |
+| PRD Sec. VI B, Fig. 8 (P(read\|L₀)) | P_joint peak 0.3440 at 1.075 (CMB-02) | `ai/cmb_ensemble/run01/results/S3_postcheck.json` : `variants/TE80_grid/modes/mid/{Pj_max,L0_Pj_max}` | `04_calculations/results/20261013_argon_codex_intake/cmb_ensemble/run01/results/S3_postcheck.json` |
+| PRD Sec. VI B | P_joint ≥ 0.1 for [1.0175, 1.1825]; ≥ 0.3 / 0.2 / 0.05 windows (CMB-03, 04) | same : `.../win_joint/{0.1,0.3,0.2,0.05}` | same |
+| PRD Sec. VI B | integrated measure 0.04223 (CMB-05); representative window [1.0931, 1.1394] (CMB-06) | same : `.../mean_span`, `.../rep_window` | same |
+| PRD Sec. VI B | P_cond ≥ 0.5 up to 1.090 (CMB-07) | same : `.../win_cond/0.5` | same |
+| PRD Sec. VI B | read edge u_max 1.021–1.039 (CMB-01) | same : `variants/TE80_grid/edges` | same |
+| report Sec. 17.5 | noise 0.313 / 0.0384; T only 0.286 / 0.0352 (CMB-10, 11) | same : `variants/{noise_TE80_grid,T80_grid}/modes/mid/*` | same |
+| PRD Sec. VI B | next order 0.377 at 1.065; [1.015, 1.1675]; 0.0421; rep window [1.082, 1.128] (CMB-14..17) | `r3/shape_hardening/run01/ensemble/C153_ensemble.json` : `results/0.0940/variants/TE80_grid/mid/*` | `.../20261014_claude_v12_r3/shape_hardening/run01/ensemble/C153_ensemble.json` |
+| PRD Sec. VI B, Fig. 8 (mechanism: D_prof vs u) | 55 fossils (columns: xi = sin 3θ, s = L₀/d_LSS, u) | `r3/cleanup_t12/run01/fossil_table_v2.csv` | `.../cleanup_t12/run01/fossil_table_v2.csv` |
+| PRD Sec. VI B | near-window packet 1.7 %, α = 17.6 for P = 0.5 (CMB-12, 13) | `ai/cmb_ensemble/run01/priors/priors_summary.json`, `P4_size_prior_ens.json` | `.../cmb_ensemble/run01/priors/` |
+| report Secs. 17.3, 17.5 | KL table, profiles (TE30/40/80, T80, fixed/profiled), Brent, convergence | `ai/cmb_ensemble/run01/results/{kl_table,S2_profiles,S2_brent,S4_convergence,S4_noise,S3_analysis}.json` (archived; `--full` recomputes) | `.../cmb_ensemble/run01/results/` |

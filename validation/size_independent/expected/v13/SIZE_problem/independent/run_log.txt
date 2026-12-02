@@ -1,0 +1,255 @@
+################ python calc_baseline_and_2dwdw.py
+=== 1. Baseline Starobinsky Verification ===
+phi_b=  4.900000  Lb= 725.249  N_post= 38.0951  y=-30.2962  res=5.56e-13
+phi_b=  5.300000  Lb= 723.373  N_post= 53.7892  y=-14.6021  res=1.64e-14
+phi_b=  5.500000  Lb= 722.645  N_post= 63.7993  y= -4.5920  res=1.18e-13
+phi_b=  5.579357  Lb= 722.388  N_post= 68.2500  y= -0.1413  res=2.66e-13
+phi_b=  5.583630  Lb= 722.375  N_post= 68.4980  y= +0.1067  res=6.40e-14
+phi_b=  5.700000  Lb= 722.028  N_post= 75.5971  y= +7.2058  res=1.56e-13
+phi_b=  5.900000  Lb= 721.506  N_post= 89.4996  y=+21.1083  res=6.16e-15
+phi_b=  6.300000  Lb= 720.688  N_post=125.1788  y=+56.7875  res=4.46e-14
+
+Ref phi_b = 5.579357:
+  A = 57.9325 (D119: 57.9325)
+  B = 0.0150928 (D119: 0.0150928)
+  sigma_N_floor = 0.93508 (D119: 0.93508)
+  tau0 * Heff = 0.599070, analytic B = A * tau0/Lb^3 = 0.0152128
+
+=== 2. Exact 2D Euclidean Solution in L < L_b ===
+phi_b= 4.500000  S_1D=12054.4860  S_2D=11745.6150  dS=-308.87098  P_phi(0)= 127.1983  phi(1e-4Lb)= 19.42  kin/Cas=5.10e+04  res=4.21e-16
+phi_b= 4.900000  S_1D=12011.0103  S_2D=11789.6245  dS=-221.38576  P_phi(0)=  90.9471  phi(1e-4Lb)= 19.02  kin/Cas=2.63e+04  res=2.15e-15
+phi_b= 5.300000  S_1D=11979.9385  S_2D=11820.9697  dS=-158.96879  P_phi(0)=  65.1911  phi(1e-4Lb)= 18.63  kin/Cas=1.36e+04  res=1.29e-16
+phi_b= 5.579357  S_1D=11963.6285  S_2D=11837.3872  dS=-126.24128  P_phi(0)=  51.7222  phi(1e-4Lb)= 18.35  kin/Cas=8.57e+03  res=2.03e-16
+phi_b= 5.900000  S_1D=11949.0218  S_2D=11852.0693  dS= -96.95257  P_phi(0)=  39.6895  phi(1e-4Lb)= 18.03  kin/Cas=5.06e+03  res=3.42e-16
+phi_b= 6.300000  S_1D=11935.4708  S_2D=11865.6725  dS= -69.79825  P_phi(0)=  28.5514  phi(1e-4Lb)= 17.63  kin/Cas=2.62e+03  res=6.55e-16
+################ python calc_cigar_cap.py
+Reference V0 = 1.098699e-10, Lb_ref = 722.388
+2*pi*Lb_ref^2 = 3.2788e+06
+
+=== Scanning b0 = B0 / L_s for pure R^2 x T^2 Casimir stress ===
+      b0    r(Fp=0)    b(Fp=0)    bp(Fp=0)    F(Fp=0)    r(bp=0)    Fp(bp=0)       I_dim   f_eq/B_eq
+   0.100    0.02665    0.19989    +4.99883    0.06282    1.85744    -0.01909     -0.0628      48.845
+   0.200    0.10545    0.39649    +2.49075    0.25080        nan        +nan     -0.2513      98.305
+   0.300    0.22774    0.57637    +1.63646    0.55977        nan        +nan     -0.5655     150.936
+   0.400    0.37290    0.72156    +1.18324    0.97662    2.04205    -0.67599     -1.0053     210.348
+   0.500    0.52032    0.82692    +0.88241    1.47849    2.09600    -1.16397     -1.5708     277.871
+   0.600    0.65963    0.89940    +0.65367    2.03847    2.14132    -1.80055     -2.2619     352.237
+   0.700    0.78788    0.94771    +0.46396    2.63163    2.17680    -2.59755     -3.0788     431.555
+   0.800    0.90515    0.97817    +0.29715    3.23829    2.20192    -3.57837     -4.0212     514.500
+   0.900    1.01238    0.99481    +0.14433    3.84477    2.21667    -4.78453     -5.0894     600.644
+   0.950    1.06259    0.99873    +0.07137    4.14519    2.22027    -5.49186     -5.6706     645.035
+   0.990    1.10125    0.99995    +0.01417    4.38358    2.22140    -6.11757     -6.1581     681.297
+################ python calc_final_checks.py
+=== 1. Exact Cigar Cap S^2_+ x T^2 Analysis ===
+  Free SM (c2 = 73/3 * G):
+    B0 = 671.12/M (mu = 3.63e+15 GeV), R_S2 = 67459.8/M, f_eq = 423862.6/M
+    f_eq / B0 = 631.6
+    I_E = -2.8300e+06, alpha_cap = 2*|I_E|*eps_b = 851.2
+    Quantum breathing scale sig_u ~ 4.20e-04
+    After roll-off into 4D dS: frozen aspect ratio f/B = 1.54e+04 (extra boost 2.44e+01x)!
+  Zero-mode reduced (0.70*c2):
+    B0 = 613.87/M (mu = 3.97e+15 GeV), R_S2 = 67459.8/M, f_eq = 423862.6/M
+    f_eq / B0 = 690.5
+    I_E = -2.3677e+06, alpha_cap = 2*|I_E|*eps_b = 712.2
+    Quantum breathing scale sig_u ~ 4.60e-04
+    After roll-off into 4D dS: frozen aspect ratio f/B = 1.61e+04 (extra boost 2.33e+01x)!
+
+=== 2. Route III-B: Exact Convolution with Theta-Gaussian (sigma_N = 0.96) ===
+  SDC lam=sqrt(2/3), M_UV=1.00 M         | N_pk=59.50 (mean=59.40+-1.90) | raw: P(nc)=5.67e-07, P_c=10.98% | conv(0.96): P(nc)=8.13e-06, P_j=0.00%, P_c= 8.80%
+  SDC lam=sqrt(2/3), M_UV=1.10 M         | N_pk=64.75 (mean=64.65+-2.14) | raw: P(nc)=3.60e-02, P_c= 4.31% | conv(0.96): P(nc)=5.09e-02, P_j=0.19%, P_c= 3.69%
+  SDC lam=sqrt(2/3), M_UV=1.16 M         | N_pk=67.90 (mean=67.77+-2.28) | raw: P(nc)=3.82e-01, P_c= 1.84% | conv(0.96): P(nc)=3.91e-01, P_j=0.65%, P_c= 1.67%
+  SDC lam=sqrt(2/3), M_UV=1.20 M         | N_pk=69.95 (mean=69.84+-2.38) | raw: P(nc)=7.20e-01, P_c= 0.82% | conv(0.96): P(nc)=7.05e-01, P_j=0.57%, P_c= 0.80%
+  SDC lam=1/sqrt(2), M_UV=0.65 M         | N_pk=71.60 (mean=71.48+-2.64) | raw: P(nc)=8.73e-01, P_c= 0.38% | conv(0.96): P(nc)=8.58e-01, P_j=0.34%, P_c= 0.39%
+  SDC lam=1/sqrt(2), M_UV=0.70 M         | N_pk=77.10 (mean=76.99+-2.93) | raw: P(nc)=9.98e-01, P_c= 0.01% | conv(0.96): P(nc)=9.97e-01, P_j=0.01%, P_c= 0.01%
+  Jordan SU(5) M_GUT=2.5e17 GeV          | N_pk=61.85 (mean=61.84+-2.76) | raw: P(nc)=9.42e-03, P_c= 3.80% | conv(0.96): P(nc)=1.29e-02, P_j=0.05%, P_c= 3.50%
+  Jordan SU(5) M_GUT=2.65e17 GeV         | N_pk=67.60 (mean=67.56+-3.12) | raw: P(nc)=3.82e-01, P_c= 1.33% | conv(0.96): P(nc)=3.87e-01, P_j=0.49%, P_c= 1.27%
+
+=== 3. Route IV-H5: Exact Shape-Marginalized P_joint & P_cond for Hilltop -ln|Z|/lam+ ===
+  |eta0|= 1.0, lam+= 0.791, sig_N=1.404 | opt P_joint= 1.61% (P_nc=68.9%, P_cond= 2.34%) | mode@1.08: P_j= 1.61%, P_c= 2.36%
+  |eta0|= 5.0, lam+= 2.653, sig_N=0.419 | opt P_joint= 5.33% (P_nc=70.7%, P_cond= 7.54%) | mode@1.08: P_j= 5.33%, P_c= 7.77%
+  |eta0|=10.0, lam+= 4.179, sig_N=0.266 | opt P_joint= 8.21% (P_nc=69.6%, P_cond=11.78%) | mode@1.08: P_j= 8.20%, P_c=11.93%
+  |eta0|=25.0, lam+= 7.275, sig_N=0.153 | opt P_joint=13.37% (P_nc=70.3%, P_cond=19.03%) | mode@1.08: P_j=13.37%, P_c=19.35%
+  |eta0|=50.0, lam+=10.806, sig_N=0.103 | opt P_joint=18.04% (P_nc=69.3%, P_cond=26.04%) | mode@1.08: P_j=18.04%, P_c=26.03%
+
+=== 4. Route V with Weak Decay (dN_* = -5.39) ===
+  Monomial p=0.333 (weak decay)    | n_s=0.9769 r=0.0264 | N_c=62.50 Lb=432.8 sigE=0.134 | a_HH= 9.54 | P_cond= 33.1%
+  Monomial p=0.400 (weak decay)    | n_s=0.9762 r=0.0317 | N_c=62.46 Lb=412.9 sigE=0.138 | a_HH=10.93 | P_cond= 36.9%
+  Monomial p=0.500 (weak decay)    | n_s=0.9752 r=0.0396 | N_c=62.41 Lb=389.5 sigE=0.142 | a_HH=12.89 | P_cond= 41.9%
+
+=== 5. Route VI: Exact Holographic & Eternal-Inflation Cutoffs ===
+  Holographic SMBH cutoff       : S_dS=3.31e+122, N_max=     82.03 (y_max=+13.63), P_cond(1/N)=0.3398%
+  Holographic radiation cutoff  : S_dS=3.31e+122, N_max=     93.15 (y_max=+24.76), P_cond(1/N)=0.1999%
+  Eternal inflation cutoff      : S_dS=3.31e+122, N_max=1215953.73 (y_max=+1215885.34), P_cond(1/N)=0.0063%
+  Check S_rad(dLSS^3) = 1.838e+90, S_dS_Lambda = 3.307e+122
+################ python calc_higgs_shift_check.py
+=== 1. Higgs Matching Scale Shift Across Route V Models ===
+  Benchmark Starobinsky     : mu_b=3.37e+15 GeV, lam(mu_b)=-0.00980, g3=0.5358, eta_inf=299.8, |d_mt_crit|~0.000 GeV
+  T-model alpha=9           : mu_b=5.64e+15 GeV, lam(mu_b)=-0.00995, g3=0.5323, eta_inf=179.9, |d_mt_crit|~0.119 GeV
+  Monomial p=0.4            : mu_b=5.73e+15 GeV, lam(mu_b)=-0.00995, g3=0.5322, eta_inf=177.1, |d_mt_crit|~0.123 GeV
+  Monomial p=0.5            : mu_b=6.07e+15 GeV, lam(mu_b)=-0.00997, g3=0.5318, eta_inf=167.7, |d_mt_crit|~0.135 GeV
+  Extra dark d.o.f. (25x D) : mu_b=1.50e+15 GeV, lam(mu_b)=-0.00954, g3=0.5415, eta_inf=134.1, |d_mt_crit|~0.000 GeV
+
+=== 2. T^2 Aspect Hessian on S^2_+ x T^2 Cigar Cap ===
+  |Hess_aspect| / |rho_core| on R^2 x T^2 = 18.01
+  |Hess_shear|  / |rho_core| on R^2 x T^2 = 10.01
+
+=== 3. Non-Gaussian Theta-Squeezed Cat State Check ===
+  dQ=0.021: e^r= 44.5, dQbar= 41.6 e-folds, sig_phi=0.359 M, sig_P= 1379.3, E_kin/|E_C|=  6.09%
+  dQ=0.050: e^r= 18.7, dQbar= 17.5 e-folds, sig_phi=0.151 M, sig_P=  579.3, E_kin/|E_C|=  1.07%
+  dQ=0.100: e^r=  9.4, dQbar=  8.7 e-folds, sig_phi=0.075 M, sig_P=  289.7, E_kin/|E_C|=  0.27%
+################ python calc_route3_jordan_rg.py
+=== 0. CMB Readability Module Validation (TE80, sigma_E=0.1041) ===
+  Peak P_joint = 0.3446 at L0/dLSS = 1.0757 (paper: 0.344 at 1.075)
+  Integrated measure = 0.04224 (paper: 0.0422)
+  alpha for P_cond=0.50: 16.49 (paper: 17.6)
+  P_cond(alpha=1.793) = 7.29% (paper: ~6.1% at l<=30, ~7.3% at l<=80)
+  Gauss(mu=ln(1.13), sig=0.95): P_joint=1.77%, P_cond=3.40% (paper: 3.3%)
+
+=== 1. SM 2-Loop RG Check at mu_b = 3.37e15 GeV ===
+  gY=0.4408 (paper ~0.44), g2=0.5280 (paper ~0.53), g3=0.5358 (paper ~0.54)
+  yt=0.4285, lam=-0.01115 (paper: -0.0098)
+  Calibrated to 3-loop lam(mu_b)=-0.0098 (dyt=-0.00118):
+    log10(mu/GeV)=15.000: gY=0.4363, g2=0.5316, g3=0.5443, yt=0.4355, lam=-0.00938
+    log10(mu/GeV)=15.528: gY=0.4408, g2=0.5280, g3=0.5358, yt=0.4274, lam=-0.00980
+    log10(mu/GeV)=16.000: gY=0.4449, g2=0.5249, g3=0.5285, yt=0.4204, lam=-0.01008
+    log10(mu/GeV)=16.500: gY=0.4493, g2=0.5216, g3=0.5211, yt=0.4133, lam=-0.01029
+    log10(mu/GeV)=17.000: gY=0.4540, g2=0.5184, g3=0.5140, yt=0.4064, lam=-0.01041
+    log10(mu/GeV)=17.500: gY=0.4587, g2=0.5152, g3=0.5072, yt=0.3997, lam=-0.01046
+    log10(mu/GeV)=18.000: gY=0.4636, g2=0.5121, g3=0.5006, yt=0.3932, lam=-0.01044
+    log10(mu/GeV)=19.000: gY=0.4740, g2=0.5061, g3=0.4882, yt=0.3807, lam=-0.01020
+    log10(mu/GeV)=20.000: gY=0.4850, g2=0.5003, g3=0.4767, yt=0.3690, lam=-0.00974
+    log10(mu/GeV)=25.000: gY=0.5549, g2=0.4738, g3=0.4293, yt=0.3181, lam=-0.00495
+
+=== 2. Route III-A: Pure SM in Jordan-Frame Starobinsky R + R^2 ===
+  phi_b     N_post  log10(muJ)     C_eff   lam(muJ)          S_E   d(2SE)/dN
+ 5.0000      41.71      16.412   30.0842   -0.01026   12051.6026     -4.1771
+ 5.5794      68.25      16.516   30.1030   -0.01029   12018.4746     -1.4716
+ 6.0000      97.24      16.591   30.1166   -0.01032   12004.0151     -0.6677
+ 6.5000     147.66      16.681   30.1325   -0.01034   11993.6981     -0.2424
+ 7.0000     223.66      16.770   30.1483   -0.01037   11988.4189     -0.0732
+ 7.5000     338.13      16.858   30.1641   -0.01039   11986.4629     -0.0102
+ 8.0000     510.46      16.947   30.1796   -0.01040   11986.6997     +0.0101
+ 8.5000     769.84      17.036   30.1951   -0.01042   11988.3819     +0.0141
+ 9.0000    1160.15      17.125   30.2105   -0.01043   11991.0144     +0.0126
+10.0000    2630.88      17.302   30.2410   -0.01045   11997.9271     +0.0071
+12.0000   13490.68      17.656   30.3008   -0.01046   12014.3431     +0.0015
+
+Pure SM Jordan-Starobinsky minimum of S_E:
+  phi_min = 7.6762 M,  N_post = 391.0 +- 83.4
+  mu_J = 7.757e+16 GeV, C_eff = 30.1696, lam(mu_J) = -0.01039
+
+Pure SM Jordan-Starobinsky force-free point (d rho_tot / d phi = 0 at turn):
+  phi_ff = 9.0442 M,  N_post = 1203.0,  mu_J = 1.356e+17 GeV, lam(mu_J) = -0.01043
+
+Higgs survival ceiling in Jordan-frame Starobinsky (lam(mu_J) > -0.0121):
+  m_t=172.0 GeV: lam(mu_b)=-0.00593, lam(mu_J@5.58)=-0.00642, lam_min=-0.00660@4.4e+17 -> ALWAYS SAFE
+  m_t=172.3 GeV: lam(mu_b)=-0.00786, lam(mu_J@5.58)=-0.00835, lam_min=-0.00853@4.1e+17 -> ALWAYS SAFE
+  m_t=172.5 GeV: lam(mu_b)=-0.00915, lam(mu_J@5.58)=-0.00965, lam_min=-0.00982@3.9e+17 -> ALWAYS SAFE
+  m_t=172.6 GeV: lam(mu_b)=-0.00980, lam(mu_J@5.58)=-0.01029, lam_min=-0.01046@3.8e+17 -> ALWAYS SAFE
+  m_t=172.8 GeV: lam(mu_b)=-0.01110, lam(mu_J@5.58)=-0.01159, lam_min=-0.01176@3.6e+17 -> ALWAYS SAFE
+
+=== 3. Route III-B: Massive Casimir Wall (Jordan-Frame Heavy States / SDC Tower) ===
+  Check massive Casimir at z=4, 6, 8, 10 (per complex scalar / AAA Weyl):
+    z= 4.0: dC_bos=9.8655e-02, dC_ferm_AAA=7.3738e-02
+    z= 6.0: dC_bos=1.9795e-02, dC_ferm_AAA=1.7383e-02
+    z= 8.0: dC_bos=3.7122e-03, dC_ferm_AAA=3.5044e-03
+    z=10.0: dC_bos=6.6227e-04, dC_ferm_AAA=6.4565e-04
+  SDC tower (lam=1/sqrt(2), M_UV=1 M, 8b+8f):
+    phi_min=6.1517 M, N_post=110.41 +- 4.82, z=m*Lb=9.31, dC/C=6.37e-04
+    y_pred=+42.02, P_cond(at pred)=0.00%, P_cond(if centered on win)=0.70%
+  SDC tower (lam=sqrt(2/3), M_UV=1 M, 8b+8f):
+    phi_min=5.4170 M, N_post=59.49 +- 1.90, z=m*Lb=8.67, dC/C=1.09e-03
+    y_pred=-8.90, P_cond(at pred)=10.37%, P_cond(if centered on win)=1.77%
+  SDC tower (lam=1/sqrt(2), M_UV=0.5 M, 8b+8f):
+    phi_min=5.3261 M, N_post=55.07 +- 1.84, z=m*Lb=8.37, dC/C=1.42e-03
+    y_pred=-13.32, P_cond(at pred)=15.62%, P_cond(if centered on win)=1.82%
+  Jordan SU(5) X,Y bosons (M_GUT=2e17 GeV):
+    phi_min=5.0676 M, N_post=44.19 +- 1.73, z=m*Lb=7.52, dC/C=3.36e-03
+    y_pred=-24.20, P_cond(at pred)=0.00%, P_cond(if centered on win)=1.94%
+  Jordan SU(5) X,Y bosons (M_GUT=3e17 GeV):
+    phi_min=5.7930 M, N_post=81.72 +- 4.06, z=m*Lb=8.35, dC/C=1.65e-03
+    y_pred=+13.33, P_cond(at pred)=0.00%, P_cond(if centered on win)=0.83%
+  Jordan 3 RH neutrinos (M_R=1e17 GeV):
+    phi_min=5.0831 M, N_post=44.78 +- 2.77, z=m*Lb=3.73, dC/C=8.80e-03
+    y_pred=-23.61, P_cond(at pred)=12.35%, P_cond(if centered on win)=1.21%
+  Jordan 3 RH neutrinos (M_R=2e17 GeV):
+    phi_min=5.8711 M, N_post=87.27 +- 5.86, z=m*Lb=5.39, dC/C=2.76e-03
+    y_pred=+18.88, P_cond(at pred)=0.00%, P_cond(if centered on win)=0.57%
+################ python calc_route4_hilltop.py
+=== 1. Quadratic Hilltop Linear Transfer Check ===
+  |eta0|= 0.010: lam+=0.0100, c1= 0.9987, c2= 0.5950, f_floor= 0.7709, f_B3= 1.7059 (ratio=2.2130)
+  |eta0|= 0.017: lam+=0.0169, c1= 0.9979, c2= 0.5922, f_floor= 0.7687, f_B3= 1.4981 (ratio=1.9488)
+  |eta0|= 0.050: lam+=0.0492, c1= 0.9940, c2= 0.5794, f_floor= 0.7589, f_B3= 1.1578 (ratio=1.5256)
+  |eta0|= 0.200: lam+=0.1882, c1= 0.9790, c2= 0.5302, f_floor= 0.7205, f_B3= 0.8529 (ratio=1.1839)
+  |eta0|= 0.500: lam+=0.4365, c1= 0.9580, c2= 0.4602, f_floor= 0.6640, f_B3= 0.7102 (ratio=1.0696)
+  |eta0|= 1.000: lam+=0.7913, c1= 0.9365, c2= 0.3868, f_floor= 0.6019, f_B3= 0.6187 (ratio=1.0279)
+  |eta0|= 5.000: lam+=2.6533, c1= 0.8881, c2= 0.2097, f_floor= 0.4315, f_B3= 0.4324 (ratio=1.0020)
+  |eta0|=10.000: lam+=4.1789, c1= 0.8738, c2= 0.1522, f_floor= 0.3647, f_B3= 0.3649 (ratio=1.0006)
+
+=== 2. Clean 1-Parameter Z2-Symmetric Hilltop Models ===
+H1 Mexican Hat mu=12M          | n_s=0.9399 r=0.01445 | Lb=504.0 sigE=0.125 | N_c= 68.9 | N_med=   207.5 [  180.8,    251.3] | P(nc)=100.0% P_cond~0.00%
+H1 Mexican Hat mu=15M          | n_s=0.9546 r=0.03184 | Lb=406.3 sigE=0.139 | N_c= 69.0 | N_med=   324.9 [  283.4,    393.1] | P(nc)=100.0% P_cond~0.00%
+H1 Mexican Hat mu=18M          | n_s=0.9607 r=0.04772 | Lb=357.9 sigE=0.148 | N_c= 69.0 | N_med=   470.5 [  410.8,    568.6] | P(nc)=100.0% P_cond~0.00%
+H1 Mexican Hat mu=22M          | n_s=0.9641 r=0.06418 | Lb=319.2 sigE=0.157 | N_c= 69.1 | N_med=   708.6 [  619.5,    854.9] | P(nc)=100.0% P_cond~0.00%
+H2 Natural f=5M                | n_s=0.9511 r=0.03574 | Lb=394.5 sigE=0.141 | N_c= 69.1 | N_med=   294.1 [  257.2,    354.8] | P(nc)=100.0% P_cond~0.00%
+H2 Natural f=7M                | n_s=0.9614 r=0.07262 | Lb=309.5 sigE=0.159 | N_c= 69.2 | N_med=   582.0 [  509.9,    700.6] | P(nc)=100.0% P_cond~0.00%
+H2 Natural f=10M               | n_s=0.9645 r=0.10206 | Lb=253.7 sigE=0.176 | N_c= 69.4 | N_med=  1204.7 [ 1057.7,   1446.4] | P(nc)=100.0% P_cond~0.00%
+H2 Natural f=14M               | n_s=0.9652 r=0.11865 | Lb=213.5 sigE=0.192 | N_c= 69.6 | N_med=  2394.4 [ 2106.5,   2867.7] | P(nc)=100.0% P_cond~0.00%
+H3 Quartic mu=3M               | n_s=0.9463 r=0.00006 | Lb=2018.7 sigE=0.062 | N_c= 68.2 | N_med=  7652.4 [ 1753.8,  83336.4] | P(nc)=100.0% P_cond~0.00%
+H3 Quartic mu=6M               | n_s=0.9498 r=0.00075 | Lb=1064.0 sigE=0.086 | N_c= 68.4 | N_med= 31737.5 [ 7274.8, 345411.6] | P(nc)=100.0% P_cond~0.00%
+H3 Quartic mu=10M              | n_s=0.9547 r=0.00400 | Lb=697.3 sigE=0.106 | N_c= 68.6 | N_med= 93503.5 [21429.4, 1018141.2] | P(nc)=100.0% P_cond~0.00%
+H3 Quartic mu=15M              | n_s=0.9595 r=0.01197 | Lb=524.7 sigE=0.122 | N_c= 68.7 | N_med=228123.6 [52296.2, 2482547.7] | P(nc)=100.0% P_cond~0.00%
+H3 Quartic mu=20M              | n_s=0.9628 r=0.02216 | Lb=442.2 sigE=0.133 | N_c= 68.8 | N_med=438270.6 [100467.4, 4772626.5] | P(nc)=100.0% P_cond~0.00%
+H4 Coleman-Weinberg v=10M      | n_s=0.9464 r=0.00418 | Lb=690.3 sigE=0.106 | N_c= 68.7 | N_med= 24116.4 [ 6592.8, 208432.2] | P(nc)=100.0% P_cond~0.00%
+H4 Coleman-Weinberg v=15M      | n_s=0.9552 r=0.01657 | Lb=482.8 sigE=0.127 | N_c= 68.8 | N_med= 55842.8 [15251.6, 483018.0] | P(nc)=100.0% P_cond~0.00%
+H4 Coleman-Weinberg v=20M      | n_s=0.9609 r=0.03294 | Lb=396.6 sigE=0.140 | N_c= 68.9 | N_med=104792.7 [28598.8, 908050.0] | P(nc)=100.0% P_cond~0.00%
+H4 Coleman-Weinberg v=25M      | n_s=0.9638 r=0.04812 | Lb=349.4 sigE=0.150 | N_c= 69.0 | N_med=173412.8 [47243.5, 1504672.5] | P(nc)=100.0% P_cond~0.00%
+
+=== 3. H5: Z2-Symmetric Steep Hilltop-to-Starobinsky Plateau ===
+  phi0=5.60, dh=0.020, w=0.150 -> |eta0|= 1.24, lam+=0.94, sig_N=1.176 | N_med=55.50 [54.72, 56.78]
+  phi0=5.65, dh=0.050, w=0.100 -> |eta0|= 5.18, lam+=2.72, sig_N=0.408 | N_med=56.64 [56.32, 57.10]
+  phi0=5.70, dh=0.100, w=0.080 -> |eta0|=14.76, lam+=5.32, sig_N=0.209 | N_med=56.38 [55.69, 57.12]
+
+=== 4. Exact 2D WDW Shooting (P_phi(0)=0 -> turning point) ===
+  phi(0)=4.9000 -> phi_b=4.913173 (dphi=+1.32e-02), P_phi(Lb)=+90.9271, S_1D=12009.81275, S_2D=12010.12510, dS=+0.31235
+  phi(0)=5.3000 -> phi_b=5.309462 (dphi=+9.46e-03), P_phi(Lb)=+65.1837, S_1D=11979.32183, S_2D=11979.48296, dS=+0.16113
+  phi(0)=5.5790 -> phi_b=5.586517 (dphi=+7.52e-03), P_phi(Lb)=+51.7338, S_1D=11963.25818, S_2D=11963.35988, dS=+0.10170
+  phi(0)=5.9000 -> phi_b=5.905772 (dphi=+5.77e-03), P_phi(Lb)=+39.6879, S_1D=11948.79278, S_2D=11948.85274, dS=+0.05996
+  phi(0)=6.3000 -> phi_b=6.304156 (dphi=+4.16e-03), P_phi(Lb)=+28.5508, S_1D=11935.35213, S_2D=11935.38321, dS=+0.03108
+################ python calc_route5_highr_and_bounds.py
+=== 1. Route V-A: Monomial / Axion Monodromy V(phi) ~ phi^p ===
+Monomial p=0.200               | n_s=0.9804 r=0.0143 | N_c=68.27 Lb=506.9 sigE=0.124 | S_E=   8395 eps_b=7.32e-04 | a_HH=  6.14 sigN=0.506 | P_cond= 22.8%
+Monomial p=0.333               | n_s=0.9793 r=0.0237 | N_c=68.36 Lb=445.2 sigE=0.133 | S_E=   7373 eps_b=1.22e-03 | a_HH=  8.97 sigN=0.418 | P_cond= 31.4%
+Monomial p=0.400               | n_s=0.9787 r=0.0284 | N_c=68.41 Lb=424.9 sigE=0.136 | S_E=   7037 eps_b=1.46e-03 | a_HH= 10.26 sigN=0.391 | P_cond= 35.1%
+Monomial p=0.500               | n_s=0.9779 r=0.0354 | N_c=68.48 Lb=401.2 sigE=0.140 | S_E=   6644 eps_b=1.82e-03 | a_HH= 12.10 sigN=0.360 | P_cond= 39.9%
+Monomial p=0.667               | n_s=0.9765 r=0.0470 | N_c=68.59 Lb=372.2 sigE=0.145 | S_E=   6165 eps_b=2.42e-03 | a_HH= 14.94 sigN=0.324 | P_cond= 46.6%
+Monomial p=1.000               | n_s=0.9737 r=0.0701 | N_c=68.79 Lb=334.3 sigE=0.153 | S_E=   5537 eps_b=3.62e-03 | a_HH= 20.04 sigN=0.280 | P_cond= 56.9%
+
+=== 2. Route V-B: alpha-Attractors (E-model & T-model) ===
+E-model alpha=1.00             | n_s=0.9654 r=0.0034 | N_c=68.39 Lb=727.9 sigE=0.104 | S_E=  12055 eps_b=1.44e-04 | a_HH=  1.72 sigN=0.951 | P_cond=  7.0%
+E-model alpha=2.33             | n_s=0.9663 r=0.0071 | N_c=68.50 Lb=604.6 sigE=0.114 | S_E=  10014 eps_b=3.07e-04 | a_HH=  3.06 sigN=0.714 | P_cond= 12.1%
+E-model alpha=5.00             | n_s=0.9672 r=0.0131 | N_c=68.60 Lb=518.4 sigE=0.123 | S_E=   8586 eps_b=5.76e-04 | a_HH=  4.94 sigN=0.563 | P_cond= 18.8%
+E-model alpha=7.00             | n_s=0.9676 r=0.0168 | N_c=68.65 Lb=486.9 sigE=0.127 | S_E=   8063 eps_b=7.46e-04 | a_HH=  6.00 sigN=0.511 | P_cond= 22.3%
+E-model alpha=9.00             | n_s=0.9678 r=0.0200 | N_c=68.69 Lb=465.6 sigE=0.130 | S_E=   7711 eps_b=8.95e-04 | a_HH=  6.89 sigN=0.477 | P_cond= 25.2%
+T-model alpha=1.00             | n_s=0.9644 r=0.0037 | N_c=68.47 Lb=713.3 sigE=0.105 | S_E=  11814 eps_b=1.55e-04 | a_HH=  1.81 sigN=0.927 | P_cond=  7.4%
+T-model alpha=2.33             | n_s=0.9647 r=0.0082 | N_c=68.62 Lb=583.2 sigE=0.116 | S_E=   9659 eps_b=3.49e-04 | a_HH=  3.36 sigN=0.682 | P_cond= 13.2%
+T-model alpha=5.00             | n_s=0.9649 r=0.0163 | N_c=68.77 Lb=490.0 sigE=0.126 | S_E=   8115 eps_b=7.06e-04 | a_HH=  5.71 sigN=0.524 | P_cond= 21.4%
+T-model alpha=7.00             | n_s=0.9650 r=0.0218 | N_c=68.83 Lb=455.4 sigE=0.131 | S_E=   7542 eps_b=9.49e-04 | a_HH=  7.14 sigN=0.468 | P_cond= 26.0%
+T-model alpha=9.00             | n_s=0.9650 r=0.0267 | N_c=68.88 Lb=432.0 sigE=0.135 | S_E=   7154 eps_b=1.17e-03 | a_HH=  8.39 sigN=0.432 | P_cond= 29.7%
+
+=== 3. Route V-C: Steepening Starobinsky V = 3h^2 [(1-e^{-sqrt(2/3)phi})^2 + c_st * e^{+sqrt(2/3)phi}] ===
+Star + c_st=0e+00 e^(+k phi)   | n_s=0.9654 r=0.0034 | N_c=68.39 Lb=727.9 sigE=0.104 | S_E=  12055 eps_b=1.44e-04 | a_HH=  1.72 sigN=0.951 | P_cond=  7.0%
+Star + c_st=1e-06 e^(+k phi)   | n_s=0.9656 r=0.0034 | N_c=68.39 Lb=727.1 sigE=0.104 | S_E=  12042 eps_b=1.45e-04 | a_HH=  1.73 sigN=0.948 | P_cond=  7.1%
+Star + c_st=3e-06 e^(+k phi)   | n_s=0.9658 r=0.0035 | N_c=68.39 Lb=725.6 sigE=0.104 | S_E=  12017 eps_b=1.47e-04 | a_HH=  1.75 sigN=0.943 | P_cond=  7.1%
+Star + c_st=1e-05 e^(+k phi)   | n_s=0.9668 r=0.0036 | N_c=68.39 Lb=720.2 sigE=0.104 | S_E=  11928 eps_b=1.54e-04 | a_HH=  1.82 sigN=0.926 | P_cond=  7.4%
+Star + c_st=2e-05 e^(+k phi)   | n_s=0.9683 r=0.0037 | N_c=68.39 Lb=712.6 sigE=0.105 | S_E=  11802 eps_b=1.64e-04 | a_HH=  1.92 sigN=0.902 | P_cond=  7.8%
+Star + c_st=3e-05 e^(+k phi)   | n_s=0.9698 r=0.0039 | N_c=68.39 Lb=705.0 sigE=0.105 | S_E=  11676 eps_b=1.74e-04 | a_HH=  2.02 sigN=0.878 | P_cond=  8.2%
+Star + c_st=5e-05 e^(+k phi)   | n_s=0.9728 r=0.0042 | N_c=68.39 Lb=689.9 sigE=0.107 | S_E=  11426 eps_b=1.98e-04 | a_HH=  2.26 sigN=0.832 | P_cond=  9.1%
+
+=== 4. Route V-D: Extra Light Dark Conformal Degrees of Freedom (varying D = C_eff) ===
+Starobinsky, D = 1x D_SM       | n_s=0.9654 r=0.0034 | N_c=68.39 Lb=727.9 sigE=0.104 | S_E=  12055 eps_b=1.44e-04 | a_HH=  1.72 sigN=0.951 | P_cond=  7.0%
+Starobinsky, D = 3x D_SM       | n_s=0.9654 r=0.0034 | N_c=68.12 Lb=958.0 sigE=0.069 | S_E=  27479 eps_b=1.45e-04 | a_HH=  3.98 sigN=0.627 | P_cond= 15.5%
+Starobinsky, D = 10x D_SM      | n_s=0.9654 r=0.0034 | N_c=67.82 Lb=1294.4 sigE=0.044 | S_E=  67791 eps_b=1.47e-04 | a_HH=  9.92 sigN=0.398 | P_cond= 34.2%
+Starobinsky, D = 25x D_SM      | n_s=0.9654 r=0.0034 | N_c=67.59 Lb=1627.7 sigE=0.031 | S_E= 134782 eps_b=1.48e-04 | a_HH= 19.87 sigN=0.281 | P_cond= 56.7%
+
+=== 5. Exact 2D WDW Shooting (P_phi(0)=0 -> turning point L_b, phi_b) ===

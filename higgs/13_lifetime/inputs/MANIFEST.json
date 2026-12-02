@@ -1,0 +1,17 @@
+{
+ "C170/C170_gamma_lambda_boxes.csv": {
+  "source": "04_calculations/results/20261019_prl_independence/C170/C170_gamma_lambda_boxes.csv",
+  "sha256": "23bb4b9582b3e2dfd6a220f63bd37aef806e753c65939214e63f15ddc273ee88",
+  "bytes": 20714
+ },
+ "C170/C170_lambdaSM_Nstar_boxes.csv": {
+  "source": "04_calculations/results/20261019_prl_independence/C170/C170_lambdaSM_Nstar_boxes.csv",
+  "sha256": "350ba789d478a8e98278cc02f2a3bd049e34bdce3a16130f06b7da7b87111044",
+  "bytes": 1478
+ },
+ "C170/S1/C170_S1_summary.json": {
+  "source": "04_calculations/results/20261019_prl_independence/C170/S1/C170_S1_summary.json",
+  "sha256": "3ab67aeb6456bf8badcad45ad7db9d5bf6add87ace2178e7c3f742b675cf7d54",
+  "bytes": 130951
+ }
+}

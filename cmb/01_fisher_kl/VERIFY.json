@@ -18,7 +18,7 @@
    {
     "id": "C59_units",
     "what": "harmonics / half lattice unit checks",
-    "paper": "PRD App. F",
+    "paper": "report Sec. 17.3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "C59_parity",
     "what": "parity-block structure",
-    "paper": "PRD App. F",
+    "paper": "report Sec. 17.3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -52,7 +52,7 @@
    {
     "id": "KL_TE_fresh",
     "what": "exact KL D(T+E), fresh free fossil vs fresh cube, L0 = 1.07 d_LSS, l <= 30",
-    "paper": "PRD Sec. VIII B (v11 window inputs)",
+    "paper": "PRD Sec. VI B (v11 window inputs)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -66,7 +66,7 @@
    {
     "id": "KL_T_fresh",
     "what": "exact KL D(T only), same pair",
-    "paper": "PRD Sec. VIII B",
+    "paper": "PRD Sec. VI B",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -80,7 +80,7 @@
    {
     "id": "C75_summary",
     "what": "v11 window summary",
-    "paper": "PRD Sec. VIII B (v11 values, superseded by cmb/02)",
+    "paper": "PRD Sec. VI B (v11 values, superseded by cmb/02)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -137,7 +137,7 @@
    {
     "id": "C59_units",
     "what": "harmonics / half lattice unit checks",
-    "paper": "PRD App. F",
+    "paper": "report Sec. 17.3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -153,7 +153,7 @@
    {
     "id": "C59_parity",
     "what": "parity-block structure",
-    "paper": "PRD App. F",
+    "paper": "report Sec. 17.3",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -169,7 +169,7 @@
    {
     "id": "C75_summary",
     "what": "v11 window summary",
-    "paper": "PRD Sec. VIII B (v11 values, superseded by cmb/02)",
+    "paper": "PRD Sec. VI B (v11 values, superseded by cmb/02)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-09,
     "mode": "tree",
@@ -180,7 +180,7 @@
    {
     "id": "C59_fisher",
     "what": "shape Fisher / KL tables",
-    "paper": "PRD Sec. VIII B (CMB-23)",
+    "paper": "report Sec. 17.3 (CMB-23)",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",
@@ -196,7 +196,7 @@
    {
     "id": "C75_results",
     "what": "v11 readability window",
-    "paper": "PRD Sec. VIII B",
+    "paper": "PRD Sec. VI B",
     "tol_abs": 1e-12,
     "tol_rel": 1e-06,
     "mode": "tree",

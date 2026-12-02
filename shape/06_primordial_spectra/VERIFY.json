@@ -18,7 +18,7 @@
    {
     "id": "C64",
     "what": "n_s, r vs N_*, initial-state tests",
-    "paper": "PRD Sec. VIII A",
+    "paper": "PRD Sec. VI A",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -35,7 +35,7 @@
    {
     "id": "ns_instant",
     "what": "n_s = 0.96534 (N_* = 55.72)",
-    "paper": "PRD Sec. VIII A (PRIM-01)",
+    "paper": "PRD Sec. VI A (PRIM-01)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -49,7 +49,7 @@
    {
     "id": "r_instant",
     "what": "r = 0.00346",
-    "paper": "PRD Sec. VIII A (PRIM-02)",
+    "paper": "PRD Sec. VI A (PRIM-02)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -63,7 +63,7 @@
    {
     "id": "ns_weak",
     "what": "n_s = 0.96174 (N_* = 50.33)",
-    "paper": "PRD Sec. VIII A (PRIM-03)",
+    "paper": "PRD Sec. VI A (PRIM-03)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -77,7 +77,7 @@
    {
     "id": "r_weak",
     "what": "r = 0.00420",
-    "paper": "PRD Sec. VIII A (PRIM-04)",
+    "paper": "PRD Sec. VI A (PRIM-04)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -127,7 +127,7 @@
    {
     "id": "C64",
     "what": "n_s, r vs N_*, initial-state tests",
-    "paper": "PRD Sec. VIII A",
+    "paper": "PRD Sec. VI A",
     "tol_abs": 1e-12,
     "tol_rel": 1e-08,
     "mode": "tree",
@@ -143,7 +143,7 @@
    {
     "id": "ns_instant",
     "what": "n_s = 0.96534 (N_* = 55.72)",
-    "paper": "PRD Sec. VIII A (PRIM-01)",
+    "paper": "PRD Sec. VI A (PRIM-01)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -157,7 +157,7 @@
    {
     "id": "r_instant",
     "what": "r = 0.00346",
-    "paper": "PRD Sec. VIII A (PRIM-02)",
+    "paper": "PRD Sec. VI A (PRIM-02)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -171,7 +171,7 @@
    {
     "id": "ns_weak",
     "what": "n_s = 0.96174 (N_* = 50.33)",
-    "paper": "PRD Sec. VIII A (PRIM-03)",
+    "paper": "PRD Sec. VI A (PRIM-03)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",
@@ -185,7 +185,7 @@
    {
     "id": "r_weak",
     "what": "r = 0.00420",
-    "paper": "PRD Sec. VIII A (PRIM-04)",
+    "paper": "PRD Sec. VI A (PRIM-04)",
     "tol_abs": null,
     "tol_rel": 1e-09,
     "mode": "scalar",

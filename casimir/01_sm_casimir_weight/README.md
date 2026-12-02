@@ -28,7 +28,7 @@ Machine of record: Intel64 Family 6 Model 204 Stepping 2, GenuineIntel, 16 CPUs,
 ## Results → paper
 | Paper location | number | output (work tree) : key | archived source |
 |---|---|---|---|
-| PRD Sec. IV A–B, Eq. `eq:pa-NC`; Sec. I | N_C(AAA) = +25.515; N_C(PPP) = −30 | `r5/C57_spin_structure/C57_spin_structures.json` : `SM_spin_structures/AAA/N_C_signed`, `.../PPP/N_C_signed` | `04_calculations/results/20261009_claude_R5/C57_spin_structure/C57_spin_structures.json` |
-| PRD App. B 1, Table IV | eigenvalues +1902.24 / −893.20; κ_E = 13.5286, κ_T2 = −6.3524; trace identity 1e-8 | same : `SM_spin_structures/<s>/{Hess_eigs,kappa,trace_over_8_3_Z}` | same |
-| PRD Fig. 1(a), (c); report Fig. 3 | N_C per spin structure; gains | same : `SM_spin_structures/<s>/{N_C_signed,gains_zero_momentum}` | same |
-| PRD Sec. IV B; App. B 1 | PPP centre 11.19; PPP hypercharge max 17.79; AAA centre 22.74 / 9.86 | `r5/C68_holonomy_preparation/C68_results.json` : `PPP_centre_111`, `PPP_Y_iso_scan_max/NC`, `AAA_centre_100`, `AAA_centre_111` | `.../20261009_claude_R5/C68_holonomy_preparation/C68_results.json` |
+| PRD Sec. II C, Eq. `eq:pa-NC`; Sec. I | N_C(AAA) = +25.515; N_C(PPP) = −30 | `r5/C57_spin_structure/C57_spin_structures.json` : `SM_spin_structures/AAA/N_C_signed`, `.../PPP/N_C_signed` | `04_calculations/results/20261009_claude_R5/C57_spin_structure/C57_spin_structures.json` |
+| PRD App. B 1, Table V | eigenvalues +1902.24 / −893.20; κ_E = 13.5286, κ_T2 = −6.3524; trace identity 1e-8 | same : `SM_spin_structures/<s>/{Hess_eigs,kappa,trace_over_8_3_Z}` | same |
+| report Fig. 3(a), (c) | N_C per spin structure; gains | same : `SM_spin_structures/<s>/{N_C_signed,gains_zero_momentum}` | same |
+| PRD App. B 1 (17.79); report Sec. 3.5 | PPP centre 11.19; PPP hypercharge max 17.79; AAA centre 22.74 / 9.86 | `r5/C68_holonomy_preparation/C68_results.json` : `PPP_centre_111`, `PPP_Y_iso_scan_max/NC`, `AAA_centre_100`, `AAA_centre_111` | `.../20261009_claude_R5/C68_holonomy_preparation/C68_results.json` |
